@@ -409,6 +409,7 @@ function renderShell({ title, description, activeNav, bodyHtml, includeChartJs =
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="ktSzks1HymHdFCnF9GVnLK0xmaMKnyvLZ0QTAnZO7iE" />
   <meta name="theme-color" content="#09090B" />
   <title>${esc(fullTitle)}</title>
   <meta name="description" content="${esc(description)}" />
