@@ -1,0 +1,6 @@
+{
+  "name": "Public Accountability Hub",
+  "description": "Independent civic-tech data portal visualizing official DARPG CPGRAMS Monthly Report – July 2026 (Report No. 51) performance data across 90 Central Ministries and Departments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

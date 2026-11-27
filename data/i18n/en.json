@@ -1,0 +1,159 @@
+{
+  "langCode": "en",
+  "langName": "English",
+  "siteName": "Public Accountability Hub",
+  "sourceLine": "Source: DARPG CPGRAMS Monthly Report – July 2026 (Report No. 51)",
+  "disclaimer": "Independent public-interest data project. Not affiliated with or endorsed by the Government of India. Data sourced from public DARPG monthly reports.",
+  "nav": {
+    "home": "Overview",
+    "leaderboard": "Leaderboard",
+    "compare": "Compare",
+    "trends": "Friction & Trends",
+    "methodology": "Methodology",
+    "future": "Future Modules",
+    "about": "About",
+    "privacy": "Privacy",
+    "corrections": "Corrections",
+    "contact": "Contact"
+  },
+  "lang": {
+    "label": "Language",
+    "moreSoon": "More Indian languages coming soon"
+  },
+  "hero": {
+    "kicker": "Central Ministries & Departments · July 2026 (Report No. 51)",
+    "title": "Official Government Performance & Public Grievance Data — Simplified, Visualized, Verifiable",
+    "subtitle": "Explore verified CPGRAMS Grievance Redressal and Assessment Index (GRAI) rankings, 11 performance indicators, 2026 monthly trends, and 4-year citizen friction patterns across all 90 Central Ministries and Departments.",
+    "searchPlaceholder": "Search any of the 90 Central Ministries or Departments (e.g., Posts, Railways, Banking, UIDAI)...",
+    "searchEmpty": "No matching ministry or department found. Try searching by name or short code (e.g., MoR, DoP, CBDT)."
+  },
+  "kpi": {
+    "sectionTitle": "July 2026 National Snapshot",
+    "received": "Grievances Received",
+    "disposed": "Grievances Disposed",
+    "disposedNote": "Disposals < Received in July · 49th consecutive month > 1 lakh",
+    "pending": "Total Pending",
+    "pendingNote": "~69% pending for less than 21 days",
+    "avgTime": "Avg. Redressal Time",
+    "daysUnit": "Days",
+    "avgTimeNote": "Mandated ceiling: 21 days (DARPG 2024 Guidelines)",
+    "newUsers": "New Users Added",
+    "newUsersNote": "Highest in 2026 · Top states: UP 17,819, West Bengal 12,982, Maharashtra 10,156 (38%)"
+  },
+  "charts": {
+    "monthlyTrendTitle": "2026 Monthly National Trend (Jan – Jul 2026)",
+    "monthlyTrendDesc": "Monthly grievances received, disposed, and end-of-month pendency across Central Ministries/Departments.",
+    "appealsTrendTitle": "Appeals Volume & Pendency (Jan – Jul 2026)",
+    "cscTrendTitle": "Grievances Filed via Common Service Centres (CSCs)",
+    "stateUsersTitle": "State & UT New User Registrations — July 2026"
+  },
+  "spotlight": {
+    "sectionTitle": "Top Performers vs. High-Volume Ministries",
+    "groupATop": "Group A Top 3 (≥ 500 Grievances)",
+    "groupBTop": "Group B Top 3 (< 500 Grievances)",
+    "highVolume": "Highest Volume Ministries (July 2026)",
+    "highVolumeNote": "Together these 3 departments received 33% of accounted portal grievances in July 2026 (Key Highlights gross portal totals; GRAI tables use post-deduplication inputs)."
+  },
+  "friction": {
+    "sectionTitle": "Where Citizens Hit Friction (2022–2025)",
+    "subtitle": "Chapter 5 of the July 2026 report examines the next set of 10 recurring high-volume grievance categories accounting for 1,44,334 grievances across four years, grounded in Action Taken Reports (ATRs).",
+    "caveatTitle": "Important 2025 Taxonomy Note",
+    "exploreAll": "Explore all 2022–2026 Trends & Annexures"
+  },
+  "leaderboard": {
+    "title": "Ministries & Departments Leaderboard",
+    "subtitle": "Compare all 90 Central Ministries and Departments using official July 2026 GRAI rankings, 4 weighted dimensions, resolution speed, and Jan–Jul 2026 cumulative pending records.",
+    "groupA": "Group A (44 Ministries, ≥500)",
+    "groupB": "Group B (46 Ministries, <500)",
+    "all90": "All 90 Ministries",
+    "filterPlaceholder": "Filter ministries by name or code...",
+    "downloadCsv": "Download CSV",
+    "copyCitation": "Copy Citation",
+    "copied": "Citation copied to clipboard",
+    "csvDownloaded": "CSV exported",
+    "colRank": "Official GRAI Rank",
+    "colMinistry": "Ministry / Department",
+    "colScore": "Official GRAI Score",
+    "colReceipts": "July Receipts",
+    "colPending": "Cumulative Pending (Jan–Jul)*",
+    "colAvgDays": "Avg Closing Days",
+    "colWithin21": "% Resolved w/ ATR (≤21d)",
+    "colAppeals": "% Appeals Filed",
+    "naLabel": "Data not published / N/A",
+    "under1000Note": "<1,000 (not listed in Annexure 1.3)"
+  },
+  "detail": {
+    "backToLeaderboard": "Back to Leaderboard",
+    "downloadPng": "Download PNG Card",
+    "copyCitation": "Copy Citation",
+    "compareThis": "Compare with Another Ministry",
+    "dimensionsTitle": "Four GRAI Dimensions (July 2026)",
+    "indicatorsTitle": "All 11 GRAI Indicators — Plain-English Breakdown",
+    "annexureTitle": "Jan–Jul 2026 Cumulative & Governance Context",
+    "pngDownloaded": "PNG share card downloaded"
+  },
+  "compare": {
+    "title": "Side-by-Side Ministry Comparison",
+    "subtitle": "Select any two Central Ministries or Departments to compare their July 2026 GRAI score, 4 weighted dimensions, speed, workload, and all 11 indicators.",
+    "selectA": "First Ministry / Department",
+    "selectB": "Second Ministry / Department",
+    "swap": "Swap",
+    "copyLink": "Copy Comparison Link"
+  },
+  "guide": {
+    "buttonLabel": "Ask Data Guide",
+    "title": "Ask Data Guide",
+    "subtitle": "Tier 1 Instant Local JSON · Tier 2 Gemini Reasoning Hook",
+    "placeholder": "Ask or navigate (e.g., Show Railways pendency, Compare Posts vs Banking)...",
+    "send": "Ask",
+    "welcome": "Ask for any ministry metric, side-by-side comparison, or say 'Open Friction' or 'Show Railways pendency' for verified numbers and 1-click navigation."
+  },
+  "hub": {
+    "sectionTitle": "Explore Verified Datasets",
+    "sectionHint": "Hover or hold any card to inspect contents · Tap to open",
+    "askButton": "Ask",
+    "searchPlaceholder": "Search 90 ministries or ask a question (e.g., Railways pendency, Compare Posts vs Banking)...",
+    "leaderboardTitle": "Ministries Leaderboard",
+    "compareTitle": "Side-by-Side Compare",
+    "frictionTitle": "Citizen Friction (2022–2025)",
+    "trendsTitle": "2026 Trends, Appeals & States",
+    "methodologyTitle": "Methodology & Caveats",
+    "futureTitle": "Upcoming Modules"
+  },
+  "problemStrip": {
+    "label": "Find by your problem:",
+    "defaultHint": "Tap any everyday issue to jump to the department that handles it",
+    "bankUpi": "Bank / UPI",
+    "pfSalary": "PF / Salary",
+    "trainRailway": "Train / Railway",
+    "flightRefund": "Flight Refund",
+    "rationCard": "Ration Card",
+    "incomeTax": "Income Tax",
+    "postIppb": "Post / IPPB",
+    "aadhaar": "Aadhaar"
+  },
+  "simpleGuide": {
+    "toggle": "New here? Understand CPGRAMS & GRAI in 30 seconds",
+    "grievanceTitle": "What is a Grievance (CPGRAMS)?",
+    "grievanceDesc": "An official complaint filed by any Indian citizen on pgportal.gov.in against a Central Ministry or Department when a public service is delayed, denied, or mishandled.",
+    "graiTitle": "What is a GRAI Score (0 to 1)?",
+    "graiDesc": "A monthly score from 0.000 to 1.000 published by DARPG that rates how quickly and effectively a ministry resolves complaints across 4 weighted pillars (Efficiency, Feedback, Domain, Commitment).",
+    "rule21Title": "What is the 21-Day Rule?",
+    "rule21Desc": "Under DARPG's 2024 Guidelines, ministries are mandated to resolve citizen complaints within 21 days on average. Departments taking longer than 21 days receive 0 points on speed."
+  },
+  "tooltips": {
+    "GRAI": "Grievance Redressal and Assessment Index: DARPG's official 0.000–1.000 monthly score measuring ministry resolution speed, citizen feedback, and officer activity.",
+    "ATR": "Action Taken Report: The official written resolution uploaded by a department explaining what concrete action was taken to close a citizen's complaint.",
+    "GRO": "Grievance Redressal Officer: The designated government officer responsible for investigating and resolving citizen complaints inside a ministry or department.",
+    "Pendency": "Unresolved citizen complaints still waiting for closure as of the end of the reporting month (nationally, ~69% are under 21 days old).",
+    "Appeals": "When a citizen is dissatisfied with a closed complaint's resolution, they can file an Appeal for review by a senior appellate authority (30-day target)."
+  },
+  "actions": {
+    "copyKeyFacts": "Copy Key Facts",
+    "downloadChartPng": "Download Chart PNG"
+  },
+  "cadence": {
+    "prefix": "Update Cadence: Monthly Official DARPG Release · Latest Loaded:",
+    "archiveNote": "Archive / More Months Coming Soon"
+  }
+}
