@@ -8,7 +8,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import enDict from '../data/i18n/en.json';
 import hiDict from '../data/i18n/hi.json';
 import institutionsData from '../data/institutions.json';
-import monthData from '../data/months/2026-07.json';
+import monthData from '../data/central/2026-07.json';
 import {
   HeroSection,
   type SearchableMinistry,

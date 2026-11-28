@@ -162,9 +162,7 @@ button, input, select {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(9, 9, 11, 0.9);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background: #09090B;
   border-bottom: 1px solid var(--border);
 }
 
@@ -179,9 +177,9 @@ button, input, select {
 .brand-wordmark {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
+  gap: 10px;
   font-family: var(--font-display);
-  font-size: 1.1rem;
+  font-size: 1.08rem;
   font-weight: 700;
   letter-spacing: -0.02em;
   color: var(--ink);
@@ -190,12 +188,32 @@ button, input, select {
 }
 
 .brand-mark {
-  width: 30px;
-  height: 30px;
+  width: 28px;
+  height: 28px;
   flex-shrink: 0;
   display: inline-flex;
   align-items: center;
   justify-content: center;
+}
+
+.brand-mark svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+@media (max-width: 480px) {
+  .header-inner {
+    gap: 10px;
+  }
+  .brand-wordmark {
+    font-size: 0.92rem;
+    gap: 7px;
+  }
+  .brand-mark {
+    width: 23px;
+    height: 23px;
+  }
 }
 
 .brand-wordmark:hover {
@@ -205,7 +223,7 @@ button, input, select {
 .desktop-nav {
   display: none;
   align-items: center;
-  gap: 20px;
+  gap: 16px;
 }
 
 .desktop-nav a {
@@ -259,6 +277,7 @@ button, input, select {
   cursor: pointer;
   white-space: nowrap;
   min-height: 30px;
+  touch-action: manipulation;
   transition: background-color 140ms var(--ease-out), color 140ms var(--ease-out);
 }
 
@@ -340,6 +359,113 @@ button, input, select {
   font-weight: 600;
 }
 
+/* Top-Level Module Switcher Strip (Central Ministries | States & India Map | RTI & Public Funds) */
+.module-switcher-bar {
+  background: #0D0D10;
+  border-top: 1px solid var(--border);
+}
+
+.module-switcher-inner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-top: 7px;
+  padding-bottom: 7px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.module-switcher-inner::-webkit-scrollbar {
+  display: none;
+}
+
+.module-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ink-muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+  touch-action: manipulation;
+  transition: color 140ms var(--ease-out), background-color 140ms var(--ease-out), border-color 140ms var(--ease-out);
+}
+
+.module-tab:hover {
+  color: var(--ink);
+  background: var(--surface);
+  border-color: var(--border);
+}
+
+.module-tab.active {
+  color: var(--ink);
+  background: var(--surface);
+  border-color: var(--border-strong);
+}
+
+.module-tab[data-module-tab="central"].active {
+  border-color: var(--orange-border);
+  background: var(--orange-soft);
+  color: var(--orange);
+}
+
+.module-tab[data-module-tab="states"].active {
+  border-color: var(--cyan-border);
+  background: var(--cyan-soft);
+  color: var(--cyan);
+}
+
+.module-tab[data-module-tab="rti"].active {
+  border-color: var(--emerald-border);
+  background: var(--emerald-soft);
+  color: var(--emerald);
+}
+
+.module-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.module-dot.dot-orange { background: var(--orange); }
+.module-dot.dot-cyan { background: var(--cyan); }
+.module-dot.dot-emerald { background: var(--emerald); }
+
+.module-badge {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--ink-muted);
+}
+
+.module-badge.is-live {
+  background: rgba(52, 211, 153, 0.14);
+  color: var(--emerald);
+}
+
+@media (max-width: 520px) {
+  .module-tab {
+    padding: 5px 10px;
+    font-size: 0.76rem;
+    gap: 6px;
+  }
+  .module-badge {
+    display: none;
+  }
+}
+
 @media (min-width: 980px) {
   .desktop-nav { display: flex; }
   .mobile-menu-btn { display: none; }
@@ -414,6 +540,8 @@ main {
 
 /* Editorial Hero / Command Center Header */
 .hero {
+  position: relative;
+  overflow: visible;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
@@ -457,6 +585,7 @@ main {
 /* Universal Search & Ask Bar */
 .search-wrap {
   position: relative;
+  z-index: 60;
   max-width: 720px;
 }
 
@@ -531,13 +660,15 @@ main {
   top: calc(100% + 6px);
   left: 0;
   right: 0;
-  background: var(--surface-elevated);
+  background: #141417;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-md);
-  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
   max-height: 360px;
   overflow-y: auto;
-  z-index: 35;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  z-index: 950;
   display: none;
 }
 
@@ -550,7 +681,7 @@ main {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 11px 16px;
+  padding: 12px 16px;
   border-bottom: 1px solid var(--border);
   color: var(--ink);
   width: 100%;
@@ -560,6 +691,8 @@ main {
   border-right: none;
   border-top: none;
   cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: rgba(251, 146, 60, 0.16);
   transition: background-color 120ms ease;
 }
 
@@ -569,6 +702,11 @@ main {
 
 .search-item:hover {
   background: rgba(255, 255, 255, 0.04);
+  color: var(--ink);
+}
+
+.search-item:active {
+  background: rgba(251, 146, 60, 0.1);
   color: var(--ink);
 }
 
@@ -677,6 +815,7 @@ main {
   cursor: pointer;
   user-select: none;
   -webkit-touch-callout: none;
+  touch-action: manipulation;
   transition: border-color 180ms var(--ease-out), transform 180ms var(--ease-out), background-color 180ms var(--ease-out);
   --card-accent: var(--orange);
   --card-accent-soft: var(--orange-soft);
@@ -780,20 +919,18 @@ main {
   line-height: 1.45;
 }
 
-/* Dark-Glass Long-Press / Hover Preview Bubble */
+/* Matte Long-Press / Hover Preview Bubble */
 .hub-bubble {
   position: absolute;
   left: 12px;
   right: 12px;
   bottom: calc(100% + 10px);
   z-index: 45;
-  background: rgba(20, 20, 23, 0.96);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  background: #141417;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-md);
   padding: 14px 16px;
-  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.7);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.42);
   opacity: 0;
   transform: translateY(6px);
   pointer-events: none;
@@ -1109,6 +1246,7 @@ main {
   white-space: nowrap;
   flex-shrink: 0;
   border: 1px solid transparent;
+  touch-action: manipulation;
   transition: background-color 150ms var(--ease-out), border-color 150ms var(--ease-out), color 150ms var(--ease-out), transform 120ms ease;
   min-height: 40px;
 }
@@ -1206,7 +1344,7 @@ main {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 6px 12px;
+  padding: 7px 13px;
   border-radius: 999px;
   background: var(--bg);
   border: 1px solid var(--border);
@@ -1215,11 +1353,15 @@ main {
   font-weight: 500;
   white-space: nowrap;
   flex-shrink: 0;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: rgba(251, 146, 60, 0.16);
   transition: border-color 150ms var(--ease-out), color 150ms var(--ease-out), background-color 150ms var(--ease-out);
 }
 
 .problem-chip:hover,
-.problem-chip:focus-visible {
+.problem-chip:focus-visible,
+.problem-chip:active {
   border-color: var(--orange-border);
   background: var(--orange-soft);
   color: var(--orange);
@@ -1367,11 +1509,9 @@ main {
   width: min(270px, calc(100vw - 24px));
   padding: 10px 12px;
   border-radius: var(--radius-sm);
-  background: rgba(20, 20, 23, 0.98);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background: #18181D;
   border: 1px solid var(--orange-border);
-  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.72);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.42);
   color: var(--ink-secondary);
   font-family: var(--font-sans);
   font-size: 0.78rem;
@@ -1425,7 +1565,6 @@ main {
   height: 7px;
   border-radius: 999px;
   background: var(--emerald);
-  box-shadow: 0 0 8px rgba(52, 211, 153, 0.55);
   flex-shrink: 0;
 }
 
@@ -1536,6 +1675,7 @@ main {
   cursor: pointer;
   white-space: nowrap;
   min-height: 36px;
+  touch-action: manipulation;
   transition: background-color 150ms var(--ease-out), color 150ms var(--ease-out);
 }
 
@@ -1631,7 +1771,7 @@ main {
   z-index: 3;
   min-width: 190px;
   max-width: 260px;
-  box-shadow: 2px 0 8px -2px rgba(0, 0, 0, 0.55);
+  border-right: 1px solid var(--border);
 }
 
 .data-table thead .sticky-col {
@@ -1864,11 +2004,11 @@ main {
   color: var(--ink);
 }
 
-/* Footer (Extra bottom clearance so floating Ask Data Guide button & Netlify badge never overlap) */
+/* Footer (Generous bottom clearance so floating Ask Data Guide button & Netlify badge never overlap footer links) */
 .site-footer {
   background: var(--surface-subtle);
   border-top: 1px solid var(--border);
-  padding: 26px 0 120px;
+  padding: 28px 0 164px;
   margin-top: auto;
 }
 
@@ -1882,9 +2022,10 @@ main {
 .footer-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 16px;
+  gap: 14px 16px;
   font-size: 0.82rem;
   color: var(--ink-muted);
+  line-height: 1.6;
 }
 
 .footer-links a {
@@ -1897,11 +2038,11 @@ main {
   text-decoration: underline;
 }
 
-/* Floating Two-Tier AI Assistant Bubble (Force-Elevated above footer & Netlify badge) */
+/* Floating Two-Tier AI Assistant Bubble (Elevated cleanly above footer & Netlify badge) */
 .guide-fab {
   position: fixed;
   right: 16px !important;
-  bottom: 100px !important;
+  bottom: 84px !important;
   z-index: 900;
   display: inline-flex;
   align-items: center;
@@ -1911,33 +2052,31 @@ main {
   background: var(--orange-deep);
   color: #09090B;
   border: 1px solid rgba(251, 146, 60, 0.7);
-  box-shadow: 0 8px 28px rgba(249, 115, 22, 0.34), 0 2px 8px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
   font-size: 0.875rem;
   font-weight: 700;
   cursor: pointer;
   min-height: 44px;
-  transition: transform 150ms var(--ease-out), background-color 150ms var(--ease-out), box-shadow 150ms var(--ease-out);
+  touch-action: manipulation;
+  transition: transform 150ms var(--ease-out), background-color 150ms var(--ease-out), opacity 160ms var(--ease-out);
 }
 
 .guide-fab:hover {
   background: var(--orange);
-  box-shadow: 0 10px 32px rgba(251, 146, 60, 0.45), 0 2px 10px rgba(0, 0, 0, 0.55);
   transform: translateY(-2px);
 }
 
 .guide-drawer {
   position: fixed;
   right: 16px;
-  bottom: 156px;
+  bottom: 140px;
   z-index: 910;
   width: min(430px, calc(100vw - 24px));
-  max-height: min(520px, calc(100vh - 180px));
-  background: rgba(20, 20, 23, 0.98);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  max-height: min(520px, calc(100vh - 168px));
+  background: #141417;
   border: 1px solid var(--orange-border);
   border-radius: var(--radius-lg);
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
   display: none;
   flex-direction: column;
   overflow: hidden;
@@ -1947,15 +2086,32 @@ main {
   display: flex;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 640px) {
+  main {
+    padding-bottom: 20px;
+  }
+  .site-footer {
+    padding: 24px 0 calc(116px + env(safe-area-inset-bottom, 0px));
+  }
   .guide-fab {
-    right: 16px !important;
-    bottom: 100px !important;
+    right: 14px !important;
+    bottom: calc(16px + env(safe-area-inset-bottom, 0px)) !important;
+    padding: 8px 14px;
+    font-size: 0.78rem;
+    gap: 6px;
+    min-height: 38px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  }
+  .guide-fab svg {
+    width: 15px;
+    height: 15px;
   }
   .guide-drawer {
-    right: 12px;
-    bottom: 156px;
-    max-height: min(460px, calc(100vh - 180px));
+    left: 10px;
+    right: 10px;
+    width: auto;
+    bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+    max-height: min(450px, calc(100vh - 124px));
   }
 }
 
@@ -2167,14 +2323,499 @@ main {
   font-weight: 600;
   opacity: 0;
   pointer-events: none;
-  z-index: 70;
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55);
+  z-index: 960;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.42);
   transition: opacity 180ms ease, transform 180ms ease;
 }
 
 .toast.show {
   opacity: 1;
   transform: translateX(-50%) translateY(0);
+}
+
+/* ============================================================
+   India Map Tab — Matte Vector Stage, 3-Pill Toggle & Drawer
+   ============================================================ */
+.india-map-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.map-metric-pills {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+}
+
+.map-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ink-muted);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  min-height: 36px;
+  touch-action: manipulation;
+  transition: background-color 140ms var(--ease-out), color 140ms var(--ease-out), border-color 140ms var(--ease-out);
+}
+
+.map-pill-btn:hover {
+  color: var(--ink);
+}
+
+.map-pill-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.map-pill-btn[data-map-metric="received"] .map-pill-dot { background: var(--orange); }
+.map-pill-btn[data-map-metric="disposed"] .map-pill-dot { background: var(--emerald); }
+.map-pill-btn[data-map-metric="pending"] .map-pill-dot { background: var(--amber); }
+
+.map-pill-btn[data-map-metric="received"].active {
+  background: var(--orange-soft);
+  border-color: var(--orange-border);
+  color: var(--orange);
+}
+
+.map-pill-btn[data-map-metric="disposed"].active {
+  background: var(--emerald-soft);
+  border-color: var(--emerald-border);
+  color: var(--emerald);
+}
+
+.map-pill-btn[data-map-metric="pending"].active {
+  background: var(--amber-soft);
+  border-color: var(--amber-border);
+  color: var(--amber);
+}
+
+.map-quick-select-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  flex: 1;
+  max-width: 340px;
+}
+
+.map-quick-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.map-quick-select {
+  flex: 1;
+  min-width: 0;
+  height: 40px;
+  padding: 0 30px 0 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background-color: var(--surface);
+  color: var(--ink);
+  font-size: 0.84rem;
+  font-weight: 500;
+  appearance: none;
+  cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23A1A1AA' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+}
+
+.map-quick-select:focus {
+  border-color: var(--map-accent, var(--orange));
+  outline: none;
+}
+
+.india-map-card {
+  position: relative;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  overflow: hidden;
+}
+
+.india-map-stage-wrap {
+  position: relative;
+  width: 100%;
+  background: #0B0B0E;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.india-map-stage {
+  position: relative;
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
+  aspect-ratio: 740 / 820;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.india-map-loading {
+  color: var(--ink-muted);
+  font-size: 0.88rem;
+  padding: 40px 16px;
+  text-align: center;
+}
+
+.india-map-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: pan-y;
+}
+
+.india-map-svg.is-zoomed {
+  touch-action: none;
+  cursor: grab;
+}
+
+.india-map-svg.is-zoomed:active {
+  cursor: grabbing;
+}
+
+.india-state-path {
+  fill: #18181D;
+  stroke: #3F3F46;
+  stroke-width: var(--map-stroke-w, 0.95px);
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+  cursor: pointer;
+  outline: none;
+  transition: fill 120ms ease, stroke 120ms ease;
+}
+
+.india-state-path:hover,
+.india-state-path:focus-visible {
+  fill: var(--map-accent-soft, rgba(251, 146, 60, 0.22));
+  stroke: var(--map-accent, #FB923C);
+}
+
+.india-state-path.is-selected {
+  stroke: var(--map-accent, #FB923C);
+}
+
+.india-bubble-hit {
+  fill: transparent;
+  cursor: pointer;
+}
+
+.india-bubble-circle {
+  pointer-events: none;
+  stroke-width: 1.5;
+  transition: r 180ms var(--ease-out), opacity 160ms ease;
+}
+
+.india-map-zoom-controls {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 12;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border-radius: var(--radius-sm);
+  background: #141417;
+  border: 1px solid var(--border-strong);
+}
+
+.map-zoom-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 32px;
+  height: 32px;
+  padding: 0 8px;
+  border-radius: 4px;
+  border: 1px solid transparent;
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: border-color 120ms ease, color 120ms ease;
+}
+
+.map-zoom-btn:hover:not(:disabled) {
+  border-color: var(--map-accent-border, var(--orange-border));
+  color: var(--map-accent, var(--orange));
+}
+
+.map-zoom-btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.map-zoom-readout {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+  padding: 0 5px;
+  min-width: 40px;
+  text-align: center;
+}
+
+.india-map-tooltip {
+  position: absolute;
+  z-index: 20;
+  pointer-events: none;
+  background: #18181D;
+  border: 1px solid var(--map-accent-border, var(--orange-border));
+  border-radius: var(--radius-sm);
+  padding: 8px 11px;
+  min-width: 170px;
+  max-width: 240px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+  opacity: 0;
+  transition: opacity 110ms ease;
+}
+
+.india-map-tooltip.show {
+  opacity: 1;
+}
+
+.map-tip-title {
+  font-weight: 700;
+  font-size: 0.84rem;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.map-tip-sub {
+  font-size: 0.75rem;
+  color: var(--ink-secondary);
+  margin-top: 3px;
+}
+
+.india-map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.india-map-legend-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* State Scorecard Bottom Sheet / Drawer (Zero backdrop-filter for 60fps mobile) */
+.state-drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 920;
+  background: rgba(0, 0, 0, 0.55);
+  display: none;
+}
+
+.state-drawer-backdrop.open {
+  display: block;
+}
+
+.state-scorecard-drawer {
+  position: fixed;
+  left: 50%;
+  bottom: 0;
+  transform: translate(-50%, 104%);
+  z-index: 930;
+  width: min(640px, 100vw);
+  max-height: calc(100vh - 72px);
+  overflow-y: auto;
+  background: #141417;
+  border: 1px solid var(--border-strong);
+  border-bottom: none;
+  border-radius: 16px 16px 0 0;
+  box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.55);
+  padding: 18px 20px calc(24px + env(safe-area-inset-bottom, 0px));
+  transition: transform 200ms var(--ease-out);
+}
+
+.state-scorecard-drawer.open {
+  transform: translate(-50%, 0);
+}
+
+.state-drawer-handle {
+  width: 38px;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--border-strong);
+  margin: 0 auto 14px;
+}
+
+.state-drawer-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.state-drawer-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 2.4vw, 1.55rem);
+  font-weight: 700;
+  margin: 0;
+  color: var(--ink);
+  line-height: 1.2;
+}
+
+.state-drawer-meta {
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  margin-top: 4px;
+}
+
+.state-drawer-status {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 10px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  background: var(--emerald-soft);
+  border: 1px solid var(--emerald-border);
+  color: var(--emerald);
+}
+
+.state-drawer-status.is-awaiting {
+  background: var(--amber-soft);
+  border-color: var(--amber-border);
+  color: var(--amber);
+}
+
+.state-drawer-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--ink-muted);
+  font-size: 1.3rem;
+  line-height: 1;
+  cursor: pointer;
+  flex-shrink: 0;
+  touch-action: manipulation;
+}
+
+.state-drawer-close:hover {
+  color: var(--ink);
+  border-color: var(--border-strong);
+}
+
+.state-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 16px;
+}
+
+@media (min-width: 560px) {
+  .state-metrics-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.state-metric-tile {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+}
+
+.state-metric-tile.is-active-metric {
+  border-color: var(--map-accent-border, var(--orange-border));
+}
+
+.state-metric-label {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.state-metric-val {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin-top: 4px;
+}
+
+.state-drawer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+
+.state-drawer-source {
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+  flex: 1;
+  min-width: 200px;
+  line-height: 1.45;
+}
+
+@media (max-width: 640px) {
+  .map-quick-select-wrap {
+    max-width: 100%;
+    width: 100%;
+  }
+  .map-metric-pills {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .map-pill-btn {
+    flex: 1;
+    justify-content: center;
+    padding: 8px 10px;
+    font-size: 0.8rem;
+  }
+  .india-map-card {
+    padding: 12px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

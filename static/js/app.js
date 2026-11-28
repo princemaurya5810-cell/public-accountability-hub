@@ -5,6 +5,7 @@
   let SOURCE_CITATION = 'Source: DARPG CPGRAMS Monthly Report – July 2026 (Report No. 51)';
   const SITE_NAME = 'Public Accountability Hub';
   const DISCLAIMER_SHORT = 'Independent public-interest data project. Not affiliated with or endorsed by the Government of India.';
+  const LOGO_SVG_PATH = 'M93.8 73.9C93.0 76.2 91.8 78.4 90.4 80.4C89.0 82.3 87.3 84.0 85.4 85.4C83.3 86.9 81.0 88.2 78.6 89.1C76.3 90.0 73.7 90.5 71.2 90.8C69.0 91.1 66.8 91.1 64.6 90.9C61.7 90.7 58.7 90.6 56.0 89.5C52.1 88.1 49.2 83.9 45.1 83.6C42.1 83.4 40.2 87.1 37.5 88.2C34.9 89.3 32.2 89.9 29.4 90.2C26.3 90.5 23.0 90.7 19.9 90.2C16.6 89.5 13.4 88.2 10.4 86.6C8.9 85.8 7.7 84.4 6.7 82.9C5.6 81.0 4.7 78.9 4.3 76.8C3.8 74.7 3.9 72.5 4.1 70.4C4.3 68.8 4.8 67.3 5.6 65.8C6.5 64.1 7.6 62.4 9.0 61.1C10.6 59.5 12.4 58.3 14.4 57.3C16.1 56.3 18.0 55.6 19.9 55.1C22.9 54.3 27.1 53.8 29.1 53.4C29.0 51.1 28.4 46.4 28.6 43.0C28.7 40.7 29.3 38.4 30.2 36.3C31.2 33.9 32.5 31.5 34.4 29.6C36.4 27.6 38.8 26.0 41.4 24.9C43.6 23.9 46.1 23.5 48.5 23.5C51.2 23.4 54.1 23.6 56.7 24.4C59.0 25.1 61.2 26.3 63.0 27.9C64.7 29.5 66.1 31.5 66.9 33.6C67.7 36.0 67.9 38.5 67.5 41.0C67.1 43.4 66.1 45.7 64.6 47.7C63.0 49.6 61.0 51.2 58.8 52.3C55.5 53.9 50.6 54.9 48.2 55.7C49.2 57.4 50.9 61.1 52.5 63.6C55.1 67.6 57.8 71.5 60.9 75.2C61.1 75.5 61.7 75.3 62.1 75.1C63.0 74.6 63.8 73.9 64.4 73.1C65.6 71.3 66.8 69.5 67.6 67.6C68.0 66.3 68.0 64.8 67.9 63.5C67.6 60.9 66.2 58.4 66.3 55.7C66.3 53.8 67.2 52.0 68.2 50.5C69.0 49.4 70.4 48.7 71.7 48.3C72.8 47.9 74.2 47.9 75.4 48.2C76.4 48.4 77.4 49.0 78.2 49.7C79.0 50.5 79.8 51.5 80.0 52.6C80.6 55.0 81.0 57.5 80.7 60.0C80.4 62.4 79.5 64.8 78.2 66.9C76.8 69.3 74.9 71.4 72.8 73.2C70.2 75.4 66.1 77.3 64.2 78.5C64.4 78.8 64.7 79.4 65.1 79.7C66.6 80.8 68.3 81.8 70.0 82.5C71.2 83.0 72.4 83.2 73.7 83.2C75.4 83.2 77.1 83.1 78.7 82.6C80.4 82.1 82.0 81.3 83.4 80.4C84.5 79.5 85.6 78.5 86.4 77.3C87.4 75.9 88.2 74.4 88.8 72.8C89.5 71.3 89.9 69.8 90.2 68.2C90.6 65.9 90.9 63.6 90.8 61.3C90.5 56.8 90.1 52.3 88.9 48.0C88.0 44.3 86.5 40.8 84.6 37.6C82.5 33.9 80.0 30.4 76.9 27.5C73.6 24.3 69.7 21.6 65.7 19.2C62.9 17.6 59.9 16.4 56.8 15.5C53.5 14.5 50.2 13.8 46.8 13.7C42.3 13.4 37.8 13.6 33.3 14.3C30.9 14.7 28.5 15.6 26.2 16.7C24.3 17.7 22.4 18.9 21.0 20.6C19.7 22.2 19.1 24.3 18.6 26.3C18.2 27.7 18.3 29.3 18.6 30.7C19.4 33.8 21.1 36.6 21.7 39.7C22.0 41.3 21.7 43.1 21.2 44.6C20.7 45.9 19.9 47.1 18.7 47.8C17.3 48.7 15.5 49.2 13.8 49.4C12.6 49.5 11.3 49.2 10.2 48.7C9.2 48.3 8.3 47.4 7.5 46.6C6.8 46.0 6.3 45.2 5.9 44.3C5.3 42.8 4.8 41.2 4.6 39.6C4.4 37.8 4.5 35.9 4.7 34.1C4.9 32.3 5.2 30.5 5.9 28.9C7.3 25.8 9.0 22.8 11.0 20.1C12.0 18.7 13.4 17.6 14.8 16.6C17.2 15.0 19.7 13.3 22.4 12.4C27.4 10.8 32.5 9.7 37.7 9.1C41.0 8.6 44.3 8.8 47.7 9.2C51.2 9.5 54.8 10.1 58.3 11.0C60.9 11.7 63.4 12.7 65.9 13.8C68.4 15.0 71.0 16.1 73.2 17.8C77.1 20.9 80.9 24.3 84.3 27.9C86.1 29.9 87.5 32.3 88.9 34.6C90.3 36.9 91.5 39.3 92.5 41.9C93.6 44.8 94.4 47.9 95.1 50.9C95.6 53.1 95.8 55.2 95.9 57.4C96.1 60.1 96.2 62.9 95.8 65.6C95.5 68.4 94.8 71.2 93.8 73.9Z M46.8 51.6C47.6 50.7 49.8 49.3 50.7 47.7C52.0 45.2 52.7 42.4 52.9 39.6C53.2 36.6 52.6 33.6 52.1 30.7C51.9 29.8 51.4 29.0 50.8 28.5C50.3 28.0 49.6 27.6 49.0 27.8C47.7 28.2 46.4 29.0 45.7 30.1C44.6 31.8 44.1 33.8 43.9 35.7C43.7 39.0 43.9 42.4 44.5 45.6C44.9 47.7 46.3 50.3 46.8 51.6Z M29.1 57.7C27.8 58.5 26.5 59.5 25.6 60.7C24.7 61.8 24.1 63.1 23.7 64.5C23.2 66.7 23.0 69.0 23.1 71.3C23.2 72.9 23.5 74.5 24.1 76.0C24.7 77.4 25.5 78.9 26.6 80.0C27.8 81.1 29.4 82.1 31.0 82.5C32.7 83.0 34.6 82.9 36.4 82.7C37.4 82.6 38.4 82.3 39.3 81.8C40.2 81.2 41.2 80.1 41.7 79.6C40.3 77.5 37.2 73.3 35.4 69.9C33.4 66.1 32.3 61.8 30.4 58.0C30.2 57.6 29.5 57.5 29.1 57.7Z';
   const DEFAULT_TOOLTIPS = {
     GRAI: "Grievance Redressal and Assessment Index: DARPG's official 0.000–1.000 monthly score measuring ministry resolution speed, citizen feedback, and officer activity.",
     ATR: "Action Taken Report: The official written resolution uploaded by a department explaining what concrete action was taken to close a citizen's complaint.",
@@ -77,6 +78,56 @@
     }
   };
 
+  function debounce(fn, wait = 150) {
+    let timer = null;
+    return function (...args) {
+      clearTimeout(timer);
+      timer = setTimeout(() => fn.apply(this, args), wait);
+    };
+  }
+
+  function getChartAnimation() {
+    return window.innerWidth < 640 ? false : { duration: 220 };
+  }
+
+  /* Canonical English slug mapping for everyday English & Hindi search terms */
+  const CANONICAL_QUERY_ALIASES = [
+    { terms: ['bank', 'banking', 'upi', 'atm', 'loan', 'nbfc', 'dfs', 'बैंक', 'बैंकिंग', 'यूपीआई', 'ऋण'], slug: 'department-of-financial-services-banking-division', canonical: 'Department of Financial Services (Banking Division)' },
+    { terms: ['insurance', 'lic', 'claim', 'बीमा'], slug: 'department-of-financial-services-insurance-division', canonical: 'Department of Financial Services (Insurance Division)' },
+    { terms: ['pension', 'पेंशन'], slug: 'department-of-financial-services-pension-reforms', canonical: 'Department of Financial Services (Pension Reforms)' },
+    { terms: ['pf', 'epfo', 'salary', 'labour', 'labor', 'wage', 'पीएफ', 'वेतन', 'श्रम', 'रोजगार'], slug: 'ministry-of-labour-and-employment', canonical: 'Ministry of Labour and Employment' },
+    { terms: ['train', 'rail', 'railway', 'railways', 'irctc', 'ट्रेन', 'रेल', 'रेलवे'], slug: 'ministry-of-railways', canonical: 'Ministry of Railways' },
+    { terms: ['flight', 'airline', 'aviation', 'airport', 'dgca', 'फ्लाइट', 'विमान', 'उड्डयन'], slug: 'ministry-of-civil-aviation', canonical: 'Ministry of Civil Aviation' },
+    { terms: ['ration', 'pds', 'food', 'राशन', 'खाद्य'], slug: 'department-of-food-and-public-distribution', canonical: 'Department of Food and Public Distribution' },
+    { terms: ['income tax', 'itr', 'pan', 'tds', 'cbdt', 'tax', 'आयकर', 'टैक्स'], slug: 'central-board-of-direct-taxes', canonical: 'Central Board of Direct Taxes (Income Tax)' },
+    { terms: ['gst', 'customs', 'cbic', 'सीमा शुल्क'], slug: 'central-board-of-indirect-taxes-and-customs', canonical: 'Central Board of Indirect Taxes and Customs' },
+    { terms: ['post', 'posts', 'ippb', 'parcel', 'डाक', 'पोस्ट'], slug: 'department-of-posts', canonical: 'Department of Posts' },
+    { terms: ['aadhaar', 'aadhar', 'uidai', 'आधार'], slug: 'unique-identification-authority-of-india', canonical: 'Unique Identification Authority of India' },
+    { terms: ['telecom', 'mobile', 'sim', 'network', 'bsnl', 'दूरसंचार'], slug: 'department-of-telecommunications', canonical: 'Department of Telecommunications' },
+    { terms: ['home', 'police', 'mha', 'गृह'], slug: 'ministry-of-home-affairs', canonical: 'Ministry of Home Affairs' },
+    { terms: ['petroleum', 'lpg', 'gas', 'petrol', 'पेट्रोलियम', 'गैस'], slug: 'ministry-of-petroleum-and-natural-gas', canonical: 'Ministry of Petroleum and Natural Gas' },
+    { terms: ['housing', 'urban', 'mohua', 'आवास'], slug: 'ministry-of-housing-and-urban-affairs', canonical: 'Ministry of Housing and Urban Affairs' },
+    { terms: ['road', 'highway', 'nhai', 'transport', 'सड़क', 'परिवहन'], slug: 'ministry-of-road-transport-and-highways', canonical: 'Ministry of Road Transport and Highways' },
+    { terms: ['health', 'hospital', 'cghs', 'स्वास्थ्य'], slug: 'department-of-health-and-family-welfare', canonical: 'Department of Health & Family Welfare' },
+    { terms: ['education', 'school', 'college', 'शिक्षा'], slug: 'department-of-higher-education', canonical: 'Department of Higher Education' },
+    { terms: ['doner', 'north east', 'पूर्वोत्तर'], slug: 'ministry-of-development-of-north-eastern-region', canonical: 'Ministry of Development of North Eastern Region' }
+  ];
+
+  function resolveCanonicalAliasSlugs(rawQuery) {
+    const ql = String(rawQuery || '').trim().toLowerCase();
+    if (!ql) return { slugs: new Set(), primaryCanonical: '' };
+    const slugs = new Set();
+    let primaryCanonical = '';
+    for (let i = 0; i < CANONICAL_QUERY_ALIASES.length; i += 1) {
+      const entry = CANONICAL_QUERY_ALIASES[i];
+      if (entry.terms.some((t) => ql.includes(t) || t.includes(ql))) {
+        slugs.add(entry.slug);
+        if (!primaryCanonical) primaryCanonical = entry.canonical;
+      }
+    }
+    return { slugs, primaryCanonical };
+  }
+
   function showToast(msg) {
     let toast = document.getElementById('pah-toast');
     if (!toast) {
@@ -92,6 +143,7 @@
     clearTimeout(toast._t);
     toast._t = setTimeout(() => toast.classList.remove('show'), 2600);
   }
+  window.PAH_TOAST = showToast;
 
   async function copyText(text, successMsg) {
     try {
@@ -127,16 +179,20 @@
     if (selector && selector.tagName === 'SELECT') selector.value = lang;
   }
 
-  async function loadLang(lang) {
+  async function loadLang(lang, userInitiated) {
     const safeLang = lang === 'hi' ? 'hi' : 'en';
     if (!I18N_CACHE[safeLang]) {
-      const res = await fetch('/data/i18n/' + safeLang + '.json');
-      if (res.ok) I18N_CACHE[safeLang] = await res.json();
+      try {
+        const res = await fetch('/data/i18n/' + safeLang + '.json');
+        if (res.ok) I18N_CACHE[safeLang] = await res.json();
+      } catch {
+        return;
+      }
     }
     const dict = I18N_CACHE[safeLang];
     if (!dict) return;
     CURRENT_LANG = safeLang;
-    localStorage.setItem('pah_lang', safeLang);
+    try { localStorage.setItem('pah_lang', safeLang); } catch {}
     document.documentElement.lang = safeLang;
 
     document.querySelectorAll('[data-i18n]').forEach((el) => {
@@ -148,6 +204,12 @@
       if (val) el.setAttribute('placeholder', val);
     });
     syncLangButtons(safeLang);
+    window.PAH_I18N = { lang: safeLang, dict };
+    window.PAH_TOAST = showToast;
+    window.dispatchEvent(new CustomEvent('pah:langchange', { detail: { lang: safeLang, dict } }));
+    if (userInitiated) {
+      showToast(safeLang === 'hi' ? 'भाषा बदली गई: हिंदी' : 'Language switched: English');
+    }
   }
 
   async function ensureSearchIndex() {
@@ -193,12 +255,66 @@
   async function ensureMonthsIndex() {
     if (MONTHS_INDEX) return MONTHS_INDEX;
     try {
+      const mRes = await fetch('/data/manifest.json');
+      if (mRes.ok) {
+        const manifest = await mRes.json();
+        const c = manifest && manifest.modules && manifest.modules.central;
+        if (c && Array.isArray(c.periods) && c.periods.length) {
+          MONTHS_INDEX = {
+            latestMonth: c.latestPeriod || c.periods[0].month,
+            latestLabel: c.latestLabel || c.periods[0].label,
+            years: c.years || {},
+            months: c.periods,
+            manifest
+          };
+          populateMonthSelectors(MONTHS_INDEX);
+          return MONTHS_INDEX;
+        }
+      }
+    } catch {
+      // Fall back to months-index.json
+    }
+    try {
       const res = await fetch('/data/months-index.json');
-      if (res.ok) MONTHS_INDEX = await res.json();
+      if (res.ok) {
+        MONTHS_INDEX = await res.json();
+        populateMonthSelectors(MONTHS_INDEX);
+      }
     } catch {
       MONTHS_INDEX = null;
     }
     return MONTHS_INDEX;
+  }
+
+  function populateMonthSelectors(idx) {
+    if (!idx || !Array.isArray(idx.months) || !idx.months.length) return;
+    const yearsMap = idx.years && Object.keys(idx.years).length
+      ? idx.years
+      : idx.months.reduce((acc, item) => {
+          const yr = String(item.year || String(item.month || '').slice(0, 4) || 'Other');
+          if (!acc[yr]) acc[yr] = [];
+          acc[yr].push(item);
+          return acc;
+        }, {});
+    const yearKeys = Object.keys(yearsMap).sort((a, b) => b.localeCompare(a));
+
+    const optionsHtml = yearKeys.map((yr) => `
+      <optgroup label="${esc(yr)}">
+        ${yearsMap[yr].map((item) => `<option value="${esc(item.month)}">${esc(item.displayLabel || item.label)}</option>`).join('')}
+      </optgroup>
+    `).join('') + (idx.months.length <= 1
+      ? '<option value="" disabled>Archive (Jan–Jun 2026) &amp; Upcoming (Aug 2026+) — Coming Soon</option>'
+      : '');
+
+    document.querySelectorAll('[data-month-select]').forEach((sel) => {
+      const prev = sel.value || ACTIVE_MONTH || idx.latestMonth;
+      sel.innerHTML = optionsHtml;
+      if (prev && [...sel.options].some((o) => o.value === prev)) {
+        sel.value = prev;
+      } else if (idx.latestMonth) {
+        sel.value = idx.latestMonth;
+      }
+    });
   }
 
   async function ensureData(requestedMonth) {
@@ -218,7 +334,10 @@
       return APP_DATA;
     }
 
-    const endpoint = `/data/compiled-${targetMonth}.json`;
+    const matchedEntry = idx && Array.isArray(idx.months)
+      ? idx.months.find((m) => m.month === targetMonth)
+      : null;
+    const endpoint = (matchedEntry && matchedEntry.compiledPath) || `/data/compiled-${targetMonth}.json`;
     let res = await fetch(endpoint);
     if (!res.ok) res = await fetch('/data/compiled-latest.json');
     const json = await res.json();
@@ -230,6 +349,7 @@
   }
 
   function syncMonthSelectors(monthKey) {
+    if (MONTHS_INDEX) populateMonthSelectors(MONTHS_INDEX);
     document.querySelectorAll('[data-month-select]').forEach((sel) => {
       if ([...sel.options].some((o) => o.value === monthKey)) {
         sel.value = monthKey;
@@ -265,7 +385,7 @@
           showToast('Additional Indian languages (Tamil, Bengali, Marathi, Telugu, Gujarati) coming soon.');
           return;
         }
-        loadLang(target);
+        loadLang(target, true);
       });
     });
 
@@ -279,17 +399,17 @@
           e.target.value = CURRENT_LANG;
           return;
         }
-        loadLang(val);
+        loadLang(val, true);
       });
     }
 
     syncLangButtons(CURRENT_LANG);
     if (CURRENT_LANG !== 'en') {
-      loadLang(CURRENT_LANG);
+      loadLang(CURRENT_LANG, false);
     }
   }
 
-  /* 2. Universal Search & Ask Bar (Home Command Center — Lazy-Loads ~9KB Index Only on Focus/Input) */
+  /* 2. Universal Search & Ask Bar (Home Command Center — Debounced 150ms, Touch-Safe, Canonical English IDs) */
   function initUniversalSearch() {
     const form = document.getElementById('universal-search-form');
     const input = document.getElementById('hero-search');
@@ -298,6 +418,9 @@
 
     let list = null;
     let loadPromise = null;
+    let renderSeq = 0;
+    let lastHandledAt = 0;
+    let pointerStart = null;
 
     function loadIndexOnce() {
       if (list) return Promise.resolve(list);
@@ -314,8 +437,29 @@
       results.classList.remove('open');
     }
 
+    function activateSuggestionItem(item) {
+      if (!item) return;
+      const now = Date.now();
+      if (now - lastHandledAt < 350) return;
+      lastHandledAt = now;
+
+      const canonicalSlug = item.getAttribute('data-ministry-slug');
+      if (canonicalSlug) {
+        closeResults();
+        window.location.assign(`/ministry/${encodeURIComponent(canonicalSlug)}/`);
+        return;
+      }
+
+      const askQuery = item.getAttribute('data-ask-from-search');
+      if (askQuery !== null) {
+        closeResults();
+        if (openGuideWithQuery) openGuideWithQuery(askQuery);
+      }
+    }
+
     async function render(query) {
-      const q = query.trim();
+      const seq = ++renderSeq;
+      const q = String(query || '').trim();
       const ql = q.toLowerCase();
       if (!ql) {
         closeResults();
@@ -324,16 +468,25 @@
       }
 
       const items = await loadIndexOnce();
+      if (seq !== renderSeq) return;
+
+      const aliasInfo = resolveCanonicalAliasSlugs(q);
       const matches = items
         .filter((m) =>
+          aliasInfo.slugs.has(m.slug) ||
           m.name.toLowerCase().includes(ql) ||
           m.shortCode.toLowerCase().includes(ql) ||
+          m.slug.toLowerCase().includes(ql) ||
           ('group ' + m.group.toLowerCase()).includes(ql)
         )
         .slice(0, 7);
 
+      const canonicalAskQuery = (CURRENT_LANG === 'hi' && aliasInfo.primaryCanonical && !/[a-z]/i.test(q))
+        ? aliasInfo.primaryCanonical
+        : q;
+
       const askRow = `
-        <button type="button" class="search-item" data-ask-from-search="${esc(q)}">
+        <button type="button" class="search-item" role="option" data-ask-from-search="${esc(canonicalAskQuery)}" data-canonical-query="${esc(canonicalAskQuery)}">
           <div>
             <div class="search-item-name" style="color:var(--orange);">Ask Data Guide: &ldquo;${esc(q)}&rdquo;</div>
             <div class="search-item-meta">Instant local lookup, comparison, or direct navigation</div>
@@ -343,7 +496,7 @@
       `;
 
       const ministryRows = matches.map((m) => `
-        <a class="search-item" href="/ministry/${esc(m.slug)}/">
+        <a class="search-item" role="option" href="/ministry/${esc(m.slug)}/" data-ministry-slug="${esc(m.slug)}" data-ministry-name="${esc(m.name)}">
           <div>
             <div class="search-item-name">${esc(m.name)}</div>
             <div class="search-item-meta">${esc(m.shortCode)} · Group ${esc(m.group)} · Rank #${m.graiRank} · Avg ${m.avgDisposalDays}d</div>
@@ -354,17 +507,61 @@
 
       results.innerHTML = ministryRows + askRow;
       results.classList.add('open');
-
-      const askBtn = results.querySelector('[data-ask-from-search]');
-      if (askBtn) {
-        askBtn.addEventListener('click', () => {
-          closeResults();
-          if (openGuideWithQuery) openGuideWithQuery(q);
-        });
-      }
     }
 
-    input.addEventListener('input', (e) => render(e.target.value));
+    const debouncedRender = debounce((val) => {
+      render(val);
+    }, 150);
+
+    /* Prevent input blur race condition on desktop mouse and mobile touch */
+    results.addEventListener('mousedown', (e) => {
+      const item = e.target.closest && e.target.closest('.search-item');
+      if (item) {
+        e.preventDefault();
+      }
+    });
+
+    results.addEventListener('pointerdown', (e) => {
+      const item = e.target.closest && e.target.closest('.search-item');
+      if (!item) {
+        pointerStart = null;
+        return;
+      }
+      if (e.pointerType === 'mouse') {
+        e.preventDefault();
+      }
+      pointerStart = {
+        item,
+        x: e.clientX,
+        y: e.clientY,
+        pointerId: e.pointerId
+      };
+    });
+
+    results.addEventListener('pointerup', (e) => {
+      if (!pointerStart) return;
+      const dx = Math.abs(e.clientX - pointerStart.x);
+      const dy = Math.abs(e.clientY - pointerStart.y);
+      const item = pointerStart.item;
+      pointerStart = null;
+      if (dx <= 12 && dy <= 12 && results.contains(item)) {
+        e.preventDefault();
+        activateSuggestionItem(item);
+      }
+    });
+
+    results.addEventListener('pointercancel', () => {
+      pointerStart = null;
+    });
+
+    results.addEventListener('click', (e) => {
+      const item = e.target.closest && e.target.closest('.search-item');
+      if (!item) return;
+      e.preventDefault();
+      activateSuggestionItem(item);
+    });
+
+    input.addEventListener('input', (e) => debouncedRender(e.target.value));
     input.addEventListener('focus', (e) => {
       loadIndexOnce();
       if (e.target.value.trim()) render(e.target.value);
@@ -378,16 +575,20 @@
           if (openGuideWithQuery) openGuideWithQuery('');
           return;
         }
+        const aliasInfo = resolveCanonicalAliasSlugs(q);
+        const canonicalQuery = (CURRENT_LANG === 'hi' && aliasInfo.primaryCanonical && !/[a-z]/i.test(q))
+          ? aliasInfo.primaryCanonical
+          : q;
         closeResults();
-        if (openGuideWithQuery) openGuideWithQuery(q);
+        if (openGuideWithQuery) openGuideWithQuery(canonicalQuery);
       });
     }
 
-    document.addEventListener('click', (e) => {
+    document.addEventListener('pointerdown', (e) => {
       if (!input.contains(e.target) && !results.contains(e.target)) {
         closeResults();
       }
-    });
+    }, { passive: true });
 
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') closeResults();
@@ -476,6 +677,7 @@
   async function initMonthlyNationalChart() {
     const canvas = document.getElementById('chart-monthly-trend');
     if (!canvas || typeof Chart === 'undefined') return;
+    if (Chart.getChart(canvas)) return;
     const data = await ensureTrendsModule();
     const rows = data.series.monthlyGrievances;
 
@@ -517,6 +719,7 @@
       options: {
         responsive: true,
         maintainAspectRatio: false,
+        animation: getChartAnimation(),
         interaction: { mode: 'index', intersect: false },
         plugins: {
           legend: DARK_LEGEND,
@@ -585,9 +788,16 @@
 
     function getFilteredRows() {
       const q = state.query.trim().toLowerCase();
+      const aliasInfo = q ? resolveCanonicalAliasSlugs(q) : { slugs: new Set() };
       let rows = data.ministries.filter((m) => {
         if (state.group !== 'ALL' && m.group !== state.group) return false;
-        if (q && !m.name.toLowerCase().includes(q) && !m.shortCode.toLowerCase().includes(q)) return false;
+        if (
+          q &&
+          !aliasInfo.slugs.has(m.slug) &&
+          !m.name.toLowerCase().includes(q) &&
+          !m.shortCode.toLowerCase().includes(q) &&
+          !m.slug.toLowerCase().includes(q)
+        ) return false;
         return true;
       });
 
@@ -678,9 +888,12 @@
     });
 
     if (filterInput) {
-      filterInput.addEventListener('input', (e) => {
-        state.query = e.target.value;
+      const debouncedFilter = debounce((val) => {
+        state.query = val;
         render();
+      }, 150);
+      filterInput.addEventListener('input', (e) => {
+        debouncedFilter(e.target.value);
       });
     }
 
@@ -767,30 +980,31 @@
     ctx.lineTo(W - 64, yTop);
     ctx.stroke();
 
-    // Left: Minimal "&" Brand Emblem + Public Accountability Hub
-    ctx.fillStyle = 'rgba(251, 146, 60, 0.14)';
-    ctx.fillRect(64, yTop + 12, 260, 34);
-    ctx.strokeStyle = 'rgba(251, 146, 60, 0.45)';
+    // Left: Exact Traced Pure-White Calligraphic "&" Monogram + Public Accountability Hub
+    ctx.fillStyle = 'rgba(251, 146, 60, 0.12)';
+    ctx.fillRect(64, yTop + 12, 266, 36);
+    ctx.strokeStyle = 'rgba(251, 146, 60, 0.42)';
     ctx.lineWidth = 1;
-    ctx.strokeRect(64, yTop + 12, 260, 34);
+    ctx.strokeRect(64, yTop + 12, 266, 36);
 
-    ctx.fillStyle = '#09090B';
-    ctx.beginPath();
-    ctx.arc(84, yTop + 29, 11, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.strokeStyle = '#FB923C';
-    ctx.lineWidth = 1.6;
-    ctx.stroke();
-
-    ctx.fillStyle = '#FAFAFA';
-    ctx.font = '700 13px Georgia, serif';
-    ctx.textAlign = 'center';
-    ctx.fillText('&', 84, yTop + 33.5);
+    if (typeof Path2D !== 'undefined') {
+      ctx.save();
+      ctx.translate(74, yTop + 18);
+      ctx.scale(0.24, 0.24);
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fill(new Path2D(LOGO_SVG_PATH), 'evenodd');
+      ctx.restore();
+    } else {
+      ctx.fillStyle = '#FFFFFF';
+      ctx.font = '700 18px Georgia, serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('&', 86, yTop + 36);
+    }
 
     ctx.fillStyle = '#FAFAFA';
     ctx.font = '700 14px "Plus Jakarta Sans", sans-serif';
     ctx.textAlign = 'left';
-    ctx.fillText(SITE_NAME, 103, yTop + 34);
+    ctx.fillText(SITE_NAME, 108, yTop + 35);
 
     // Right: Official DARPG Source Citation
     ctx.fillStyle = '#D4D4D8';
@@ -1100,6 +1314,8 @@
 
     let chartInstance = null;
     let chartMode = 'bar';
+    let lastChartSignature = '';
+    let lastChartMode = '';
 
     function updateUrl() {
       const url = new URL(window.location.href);
@@ -1138,8 +1354,8 @@
       `;
 
       const canvas = document.getElementById('chart-compare');
-      if (canvas && typeof Chart !== 'undefined') {
-        if (chartInstance) chartInstance.destroy();
+      const chartSignature = `${data.month}|${a.slug}|${b.slug}|${chartMode}`;
+      if (canvas && typeof Chart !== 'undefined' && chartSignature !== lastChartSignature) {
         const labels = ['Efficiency (% of max)', 'Feedback (% of max)', 'Domain (% of max)', 'Org Commitment (% of max)'];
         const pctDims = (m) => [
           +(m.dimensions.efficiency / 0.45 * 100).toFixed(1),
@@ -1148,68 +1364,80 @@
           +(m.dimensions.orgCommitment / 0.10 * 100).toFixed(1)
         ];
 
-        chartInstance = new Chart(canvas.getContext('2d'), {
-          type: chartMode,
-          data: {
-            labels,
-            datasets: [
-              {
-                label: a.shortCode + ' — ' + a.name,
-                data: pctDims(a),
-                backgroundColor: chartMode === 'radar' ? 'rgba(34, 211, 238, 0.22)' : '#22D3EE',
-                borderColor: '#22D3EE',
-                pointBackgroundColor: '#22D3EE',
-                borderWidth: 2,
-                borderRadius: chartMode === 'bar' ? 4 : 0
-              },
-              {
-                label: b.shortCode + ' — ' + b.name,
-                data: pctDims(b),
-                backgroundColor: chartMode === 'radar' ? 'rgba(251, 146, 60, 0.22)' : '#FB923C',
-                borderColor: '#FB923C',
-                pointBackgroundColor: '#FB923C',
-                borderWidth: 2,
-                borderRadius: chartMode === 'bar' ? 4 : 0
-              }
-            ]
-          },
-          options: {
-            responsive: true,
-            maintainAspectRatio: false,
-            plugins: {
-              legend: DARK_LEGEND,
-              tooltip: {
-                ...DARK_TOOLTIP,
-                callbacks: { label: (ctx) => `${ctx.dataset.label}: ${ctx.parsed.y ?? ctx.parsed.r}%` }
-              }
+        if (chartInstance && lastChartMode === chartMode) {
+          chartInstance.data.datasets[0].label = a.shortCode + ' — ' + a.name;
+          chartInstance.data.datasets[0].data = pctDims(a);
+          chartInstance.data.datasets[1].label = b.shortCode + ' — ' + b.name;
+          chartInstance.data.datasets[1].data = pctDims(b);
+          chartInstance.update('none');
+        } else {
+          if (chartInstance) chartInstance.destroy();
+          chartInstance = new Chart(canvas.getContext('2d'), {
+            type: chartMode,
+            data: {
+              labels,
+              datasets: [
+                {
+                  label: a.shortCode + ' — ' + a.name,
+                  data: pctDims(a),
+                  backgroundColor: chartMode === 'radar' ? 'rgba(34, 211, 238, 0.22)' : '#22D3EE',
+                  borderColor: '#22D3EE',
+                  pointBackgroundColor: '#22D3EE',
+                  borderWidth: 2,
+                  borderRadius: chartMode === 'bar' ? 4 : 0
+                },
+                {
+                  label: b.shortCode + ' — ' + b.name,
+                  data: pctDims(b),
+                  backgroundColor: chartMode === 'radar' ? 'rgba(251, 146, 60, 0.22)' : '#FB923C',
+                  borderColor: '#FB923C',
+                  pointBackgroundColor: '#FB923C',
+                  borderWidth: 2,
+                  borderRadius: chartMode === 'bar' ? 4 : 0
+                }
+              ]
             },
-            scales: chartMode === 'bar'
-              ? {
-                  y: {
-                    beginAtZero: true,
-                    max: 100,
-                    grid: { color: 'rgba(255, 255, 255, 0.08)' },
-                    border: { color: '#27272A' },
-                    ticks: { color: '#A1A1AA', callback: (v) => v + '%', font: { family: 'IBM Plex Mono', size: 11 } }
-                  },
-                  x: {
-                    grid: { display: false },
-                    border: { color: '#27272A' },
-                    ticks: { color: '#D4D4D8', font: { family: 'Plus Jakarta Sans', size: 11 } }
-                  }
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              animation: getChartAnimation(),
+              plugins: {
+                legend: DARK_LEGEND,
+                tooltip: {
+                  ...DARK_TOOLTIP,
+                  callbacks: { label: (ctx) => `${ctx.dataset.label}: ${ctx.parsed.y ?? ctx.parsed.r}%` }
                 }
-              : {
-                  r: {
-                    beginAtZero: true,
-                    max: 100,
-                    grid: { color: 'rgba(255, 255, 255, 0.1)' },
-                    angleLines: { color: 'rgba(255, 255, 255, 0.1)' },
-                    pointLabels: { color: '#D4D4D8', font: { family: 'Plus Jakarta Sans', size: 11 } },
-                    ticks: { color: '#A1A1AA', backdropColor: 'transparent', stepSize: 25, font: { family: 'IBM Plex Mono', size: 10 } }
+              },
+              scales: chartMode === 'bar'
+                ? {
+                    y: {
+                      beginAtZero: true,
+                      max: 100,
+                      grid: { color: 'rgba(255, 255, 255, 0.08)' },
+                      border: { color: '#27272A' },
+                      ticks: { color: '#A1A1AA', callback: (v) => v + '%', font: { family: 'IBM Plex Mono', size: 11 } }
+                    },
+                    x: {
+                      grid: { display: false },
+                      border: { color: '#27272A' },
+                      ticks: { color: '#D4D4D8', font: { family: 'Plus Jakarta Sans', size: 11 } }
+                    }
                   }
-                }
-          }
-        });
+                : {
+                    r: {
+                      beginAtZero: true,
+                      max: 100,
+                      grid: { color: 'rgba(255, 255, 255, 0.1)' },
+                      angleLines: { color: 'rgba(255, 255, 255, 0.1)' },
+                      pointLabels: { color: '#D4D4D8', font: { family: 'Plus Jakarta Sans', size: 11 } },
+                      ticks: { color: '#A1A1AA', backdropColor: 'transparent', stepSize: 25, font: { family: 'IBM Plex Mono', size: 10 } }
+                    }
+                  }
+            }
+          });
+        }
+        lastChartSignature = chartSignature;
+        lastChartMode = chartMode;
       }
 
       const rows = [
@@ -1262,7 +1490,9 @@
 
     document.querySelectorAll('[data-chart-mode]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        chartMode = btn.getAttribute('data-chart-mode');
+        const nextMode = btn.getAttribute('data-chart-mode');
+        if (nextMode === chartMode) return;
+        chartMode = nextMode;
         document.querySelectorAll('[data-chart-mode]').forEach((b) => b.classList.toggle('active', b === btn));
         render();
       });
@@ -1282,7 +1512,7 @@
 
     const data = await ensureTrendsModule();
 
-    if (pendingAgeCanvas && typeof Chart !== 'undefined') {
+    if (pendingAgeCanvas && typeof Chart !== 'undefined' && !Chart.getChart(pendingAgeCanvas)) {
       const totalPending = data.national && data.national.pending ? data.national.pending : 83866;
       const underPct = data.national && data.national.pendingUnder21DaysPct ? data.national.pendingUnder21DaysPct : 69;
       const overPct = 100 - underPct;
@@ -1306,6 +1536,7 @@
         options: {
           responsive: true,
           maintainAspectRatio: false,
+          animation: getChartAnimation(),
           cutout: '62%',
           plugins: {
             legend: {
@@ -1332,7 +1563,7 @@
       });
     }
 
-    if (top3ShareCanvas && typeof Chart !== 'undefined') {
+    if (top3ShareCanvas && typeof Chart !== 'undefined' && !Chart.getChart(top3ShareCanvas)) {
       const totalRec = data.national && data.national.received ? data.national.received : 220909;
       const spotlight = (data.national && data.national.highestVolumeSpotlight) || [
         { name: 'Ministry of Labour and Employment', portalGrievances: 32990 },
@@ -1369,6 +1600,7 @@
         options: {
           responsive: true,
           maintainAspectRatio: false,
+          animation: getChartAnimation(),
           cutout: '58%',
           plugins: {
             legend: {
@@ -1396,7 +1628,7 @@
       });
     }
 
-    if (appealsCanvas && typeof Chart !== 'undefined') {
+    if (appealsCanvas && typeof Chart !== 'undefined' && !Chart.getChart(appealsCanvas)) {
       const rows = data.series.monthlyAppeals;
       new Chart(appealsCanvas.getContext('2d'), {
         type: 'bar',
@@ -1411,6 +1643,7 @@
         options: {
           responsive: true,
           maintainAspectRatio: false,
+          animation: getChartAnimation(),
           interaction: { mode: 'index', intersect: false },
           plugins: {
             legend: DARK_LEGEND,
@@ -1436,7 +1669,7 @@
       });
     }
 
-    if (cscCanvas && typeof Chart !== 'undefined') {
+    if (cscCanvas && typeof Chart !== 'undefined' && !Chart.getChart(cscCanvas)) {
       const rows = data.series.monthlyCscGrievances;
       new Chart(cscCanvas.getContext('2d'), {
         type: 'bar',
@@ -1449,6 +1682,7 @@
         options: {
           responsive: true,
           maintainAspectRatio: false,
+          animation: getChartAnimation(),
           plugins: {
             legend: DARK_LEGEND,
             tooltip: {
@@ -1473,7 +1707,7 @@
       });
     }
 
-    if (stateCanvas && typeof Chart !== 'undefined') {
+    if (stateCanvas && typeof Chart !== 'undefined' && !Chart.getChart(stateCanvas)) {
       const top15 = data.series.stateNewUsersJuly2026.slice(0, 15);
       new Chart(stateCanvas.getContext('2d'), {
         type: 'bar',
@@ -1487,6 +1721,7 @@
           indexAxis: 'y',
           responsive: true,
           maintainAspectRatio: false,
+          animation: getChartAnimation(),
           plugins: {
             legend: { display: false },
             tooltip: {
@@ -1514,11 +1749,14 @@
     const stateSearch = document.getElementById('state-filter');
     const stateTbody = document.getElementById('state-tbody');
     if (stateSearch && stateTbody) {
-      stateSearch.addEventListener('input', (e) => {
-        const q = e.target.value.trim().toLowerCase();
+      const debouncedStateFilter = debounce((val) => {
+        const q = val.trim().toLowerCase();
         stateTbody.querySelectorAll('tr').forEach((tr) => {
           tr.style.display = tr.textContent.toLowerCase().includes(q) ? '' : 'none';
         });
+      }, 150);
+      stateSearch.addEventListener('input', (e) => {
+        debouncedStateFilter(e.target.value);
       });
     }
 
@@ -1526,6 +1764,7 @@
     const anxPanels = document.querySelectorAll('[data-anx-panel]');
     anxBtns.forEach((btn) => {
       btn.addEventListener('click', () => {
+        if (btn.classList.contains('active')) return;
         const target = btn.getAttribute('data-anx-tab');
         anxBtns.forEach((b) => b.classList.toggle('active', b === btn));
         anxPanels.forEach((p) => {
@@ -1647,6 +1886,9 @@
         if (m && !found.some((x) => x.slug === m.slug)) found.push(m);
       };
       const bySlug = Object.fromEntries(ministries.map((m) => [m.slug, m]));
+
+      const canonicalFromAlias = resolveCanonicalAliasSlugs(q);
+      canonicalFromAlias.slugs.forEach((slug) => addUnique(bySlug[slug]));
 
       for (const [alias, slug] of Object.entries(aliases)) {
         if (new RegExp(`\\b${alias.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i').test(q)) {
@@ -1998,22 +2240,71 @@
     });
   }
 
-  /* 10. "Find by Your Problem" Chips & Ministry Report Card Context Banner */
+  /* 10. "Find by Your Problem" Chips & Ministry Report Card Context Banner (Touch-Safe, Canonical Slugs) */
   function initProblemChipsAndBanner() {
     const hintEl = document.getElementById('problem-hint');
     const chips = document.querySelectorAll('.problem-chip[data-problem-desc]');
-    if (hintEl && chips.length) {
+    const searchResults = document.getElementById('hero-search-results');
+    const supportsHover = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+    if (chips.length) {
       const getDefaultHint = () => {
         const dict = I18N_CACHE[CURRENT_LANG];
         return (dict && dict.problemStrip && dict.problemStrip.defaultHint) || 'Tap any everyday issue to jump to the department that handles it';
       };
+
       chips.forEach((chip) => {
-        const showDesc = () => { hintEl.textContent = chip.getAttribute('data-problem-desc'); };
-        const resetDesc = () => { hintEl.textContent = getDefaultHint(); };
-        chip.addEventListener('mouseenter', showDesc);
-        chip.addEventListener('focus', showDesc);
-        chip.addEventListener('mouseleave', resetDesc);
-        chip.addEventListener('blur', resetDesc);
+        let chipStart = null;
+        let lastChipNavAt = 0;
+
+        function navigateToCanonicalChip(e) {
+          const now = Date.now();
+          if (now - lastChipNavAt < 350) return;
+          lastChipNavAt = now;
+          if (searchResults) searchResults.classList.remove('open');
+          const slug = chip.getAttribute('data-canonical-slug');
+          const problemId = chip.getAttribute('data-canonical-id');
+          if (slug) {
+            if (e) e.preventDefault();
+            const qs = problemId ? `?problem=${encodeURIComponent(problemId)}` : '';
+            window.location.assign(`/ministry/${encodeURIComponent(slug)}/${qs}`);
+          }
+        }
+
+        chip.addEventListener('mousedown', (e) => {
+          e.preventDefault();
+        });
+
+        chip.addEventListener('pointerdown', (e) => {
+          chipStart = { x: e.clientX, y: e.clientY };
+        }, { passive: true });
+
+        chip.addEventListener('pointerup', (e) => {
+          if (!chipStart) return;
+          const dx = Math.abs(e.clientX - chipStart.x);
+          const dy = Math.abs(e.clientY - chipStart.y);
+          chipStart = null;
+          if (dx <= 12 && dy <= 12) {
+            navigateToCanonicalChip(e);
+          }
+        });
+
+        chip.addEventListener('pointercancel', () => {
+          chipStart = null;
+        });
+
+        chip.addEventListener('click', (e) => {
+          navigateToCanonicalChip(e);
+        });
+
+        if (hintEl && supportsHover) {
+          const showDesc = () => { hintEl.textContent = chip.getAttribute('data-problem-desc'); };
+          const resetDesc = () => { hintEl.textContent = getDefaultHint(); };
+          chip.addEventListener('mouseenter', showDesc);
+          chip.addEventListener('focus', showDesc);
+          chip.addEventListener('mouseleave', resetDesc);
+          chip.addEventListener('blur', resetDesc);
+        }
       });
     }
 

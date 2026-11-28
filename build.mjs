@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import * as esbuild from 'esbuild';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = path.join(__dirname, 'data');
@@ -9,7 +10,9 @@ const DIST_DIR = path.join(__dirname, 'dist');
 
 const SOURCE_CITATION = 'Source: DARPG CPGRAMS Monthly Report – July 2026 (Report No. 51)';
 const SITE_NAME = 'Public Accountability Hub';
+const SITE_URL = 'https://public-accountability-hub.netlify.app';
 const DISCLAIMER = 'Independent public-interest data project. Not affiliated with or endorsed by the Government of India. Data sourced from public DARPG monthly reports.';
+const LOGO_SVG_PATH = 'M93.8 73.9C93.0 76.2 91.8 78.4 90.4 80.4C89.0 82.3 87.3 84.0 85.4 85.4C83.3 86.9 81.0 88.2 78.6 89.1C76.3 90.0 73.7 90.5 71.2 90.8C69.0 91.1 66.8 91.1 64.6 90.9C61.7 90.7 58.7 90.6 56.0 89.5C52.1 88.1 49.2 83.9 45.1 83.6C42.1 83.4 40.2 87.1 37.5 88.2C34.9 89.3 32.2 89.9 29.4 90.2C26.3 90.5 23.0 90.7 19.9 90.2C16.6 89.5 13.4 88.2 10.4 86.6C8.9 85.8 7.7 84.4 6.7 82.9C5.6 81.0 4.7 78.9 4.3 76.8C3.8 74.7 3.9 72.5 4.1 70.4C4.3 68.8 4.8 67.3 5.6 65.8C6.5 64.1 7.6 62.4 9.0 61.1C10.6 59.5 12.4 58.3 14.4 57.3C16.1 56.3 18.0 55.6 19.9 55.1C22.9 54.3 27.1 53.8 29.1 53.4C29.0 51.1 28.4 46.4 28.6 43.0C28.7 40.7 29.3 38.4 30.2 36.3C31.2 33.9 32.5 31.5 34.4 29.6C36.4 27.6 38.8 26.0 41.4 24.9C43.6 23.9 46.1 23.5 48.5 23.5C51.2 23.4 54.1 23.6 56.7 24.4C59.0 25.1 61.2 26.3 63.0 27.9C64.7 29.5 66.1 31.5 66.9 33.6C67.7 36.0 67.9 38.5 67.5 41.0C67.1 43.4 66.1 45.7 64.6 47.7C63.0 49.6 61.0 51.2 58.8 52.3C55.5 53.9 50.6 54.9 48.2 55.7C49.2 57.4 50.9 61.1 52.5 63.6C55.1 67.6 57.8 71.5 60.9 75.2C61.1 75.5 61.7 75.3 62.1 75.1C63.0 74.6 63.8 73.9 64.4 73.1C65.6 71.3 66.8 69.5 67.6 67.6C68.0 66.3 68.0 64.8 67.9 63.5C67.6 60.9 66.2 58.4 66.3 55.7C66.3 53.8 67.2 52.0 68.2 50.5C69.0 49.4 70.4 48.7 71.7 48.3C72.8 47.9 74.2 47.9 75.4 48.2C76.4 48.4 77.4 49.0 78.2 49.7C79.0 50.5 79.8 51.5 80.0 52.6C80.6 55.0 81.0 57.5 80.7 60.0C80.4 62.4 79.5 64.8 78.2 66.9C76.8 69.3 74.9 71.4 72.8 73.2C70.2 75.4 66.1 77.3 64.2 78.5C64.4 78.8 64.7 79.4 65.1 79.7C66.6 80.8 68.3 81.8 70.0 82.5C71.2 83.0 72.4 83.2 73.7 83.2C75.4 83.2 77.1 83.1 78.7 82.6C80.4 82.1 82.0 81.3 83.4 80.4C84.5 79.5 85.6 78.5 86.4 77.3C87.4 75.9 88.2 74.4 88.8 72.8C89.5 71.3 89.9 69.8 90.2 68.2C90.6 65.9 90.9 63.6 90.8 61.3C90.5 56.8 90.1 52.3 88.9 48.0C88.0 44.3 86.5 40.8 84.6 37.6C82.5 33.9 80.0 30.4 76.9 27.5C73.6 24.3 69.7 21.6 65.7 19.2C62.9 17.6 59.9 16.4 56.8 15.5C53.5 14.5 50.2 13.8 46.8 13.7C42.3 13.4 37.8 13.6 33.3 14.3C30.9 14.7 28.5 15.6 26.2 16.7C24.3 17.7 22.4 18.9 21.0 20.6C19.7 22.2 19.1 24.3 18.6 26.3C18.2 27.7 18.3 29.3 18.6 30.7C19.4 33.8 21.1 36.6 21.7 39.7C22.0 41.3 21.7 43.1 21.2 44.6C20.7 45.9 19.9 47.1 18.7 47.8C17.3 48.7 15.5 49.2 13.8 49.4C12.6 49.5 11.3 49.2 10.2 48.7C9.2 48.3 8.3 47.4 7.5 46.6C6.8 46.0 6.3 45.2 5.9 44.3C5.3 42.8 4.8 41.2 4.6 39.6C4.4 37.8 4.5 35.9 4.7 34.1C4.9 32.3 5.2 30.5 5.9 28.9C7.3 25.8 9.0 22.8 11.0 20.1C12.0 18.7 13.4 17.6 14.8 16.6C17.2 15.0 19.7 13.3 22.4 12.4C27.4 10.8 32.5 9.7 37.7 9.1C41.0 8.6 44.3 8.8 47.7 9.2C51.2 9.5 54.8 10.1 58.3 11.0C60.9 11.7 63.4 12.7 65.9 13.8C68.4 15.0 71.0 16.1 73.2 17.8C77.1 20.9 80.9 24.3 84.3 27.9C86.1 29.9 87.5 32.3 88.9 34.6C90.3 36.9 91.5 39.3 92.5 41.9C93.6 44.8 94.4 47.9 95.1 50.9C95.6 53.1 95.8 55.2 95.9 57.4C96.1 60.1 96.2 62.9 95.8 65.6C95.5 68.4 94.8 71.2 93.8 73.9Z M46.8 51.6C47.6 50.7 49.8 49.3 50.7 47.7C52.0 45.2 52.7 42.4 52.9 39.6C53.2 36.6 52.6 33.6 52.1 30.7C51.9 29.8 51.4 29.0 50.8 28.5C50.3 28.0 49.6 27.6 49.0 27.8C47.7 28.2 46.4 29.0 45.7 30.1C44.6 31.8 44.1 33.8 43.9 35.7C43.7 39.0 43.9 42.4 44.5 45.6C44.9 47.7 46.3 50.3 46.8 51.6Z M29.1 57.7C27.8 58.5 26.5 59.5 25.6 60.7C24.7 61.8 24.1 63.1 23.7 64.5C23.2 66.7 23.0 69.0 23.1 71.3C23.2 72.9 23.5 74.5 24.1 76.0C24.7 77.4 25.5 78.9 26.6 80.0C27.8 81.1 29.4 82.1 31.0 82.5C32.7 83.0 34.6 82.9 36.4 82.7C37.4 82.6 38.4 82.3 39.3 81.8C40.2 81.2 41.2 80.1 41.7 79.6C40.3 77.5 37.2 73.3 35.4 69.9C33.4 66.1 32.3 61.8 30.4 58.0C30.2 57.6 29.5 57.5 29.1 57.7Z';
 
 function readJson(relPath) {
   return JSON.parse(fs.readFileSync(path.join(DATA_DIR, relPath), 'utf8'));
@@ -60,23 +63,58 @@ function toFullMonthName(ym) {
   return mo >= 1 && mo <= 12 ? FULL_MONTH_NAMES[mo - 1] : ym;
 }
 
-// 1. Auto-Discover & Load All Monthly Reports in data/months/ (Sorted Chronologically)
+// 1. Auto-Discover & Load All Split-JSON Datasets (data/central/, data/states/, data/rti/)
 const institutions = readJson('institutions.json');
-const monthsDir = path.join(DATA_DIR, 'months');
-const monthFiles = fs.readdirSync(monthsDir)
+const centralDir = path.join(DATA_DIR, 'central');
+const monthFiles = fs.readdirSync(centralDir)
   .filter((f) => /^\d{4}-\d{2}\.json$/.test(f))
   .sort((a, b) => a.localeCompare(b));
 
 if (monthFiles.length === 0) {
-  throw new Error('No YYYY-MM.json monthly report files found in data/months/');
+  throw new Error('No YYYY-MM.json monthly report files found in data/central/');
 }
 
 const loadedMonths = monthFiles
-  .map((f) => readJson(path.join('months', f)))
+  .map((f) => readJson(path.join('central', f)))
   .sort((a, b) => a.month.localeCompare(b.month));
 
 const monthData = loadedMonths[loadedMonths.length - 1]; // Latest chronological official release
 const ACTIVE_SOURCE_CITATION = monthData.source ? `Source: ${monthData.source}` : SOURCE_CITATION;
+
+function groupPeriodsByYear(periods) {
+  const grouped = {};
+  for (const p of periods) {
+    const yr = String(p.year || String(p.month || p.period || '').slice(0, 4) || 'Other');
+    if (!grouped[yr]) grouped[yr] = [];
+    grouped[yr].push(p);
+  }
+  return Object.fromEntries(
+    Object.keys(grouped).sort((a, b) => b.localeCompare(a)).map((yr) => [yr, grouped[yr]])
+  );
+}
+
+function discoverSplitPeriods(subDir, urlPrefix) {
+  const dirPath = path.join(DATA_DIR, subDir);
+  if (!fs.existsSync(dirPath)) return [];
+  const files = fs.readdirSync(dirPath)
+    .filter((f) => /^\d{4}(-\d{2}|-Q[1-4])?\.json$/.test(f))
+    .sort((a, b) => b.localeCompare(a));
+  return files.map((f, idx) => {
+    const doc = readJson(path.join(subDir, f));
+    const key = doc.month || doc.period || f.replace(/\.json$/, '');
+    return {
+      period: key,
+      year: Number(String(key).slice(0, 4)) || null,
+      label: doc.reportLabel || doc.label || key,
+      source: doc.source || '',
+      file: `${urlPrefix}/${f}`,
+      isLatest: idx === 0
+    };
+  });
+}
+
+const statePeriods = discoverSplitPeriods('states', '/data/states');
+const rtiPeriods = discoverSplitPeriods('rti', '/data/rti');
 
 const baseSeriesData = readJson('series.json');
 const categoriesData = readJson('categories.json');
@@ -134,15 +172,61 @@ const trendRangeText = `${trendStartLabel.replace('-26', '')} – ${trendEndLabe
 
 const monthsManifest = [...loadedMonths].reverse().map((mFile, idx) => ({
   month: mFile.month,
+  year: Number(mFile.month.slice(0, 4)),
   shortLabel: toShortMonthLabel(mFile.month),
   label: mFile.label,
   reportNumber: mFile.reportNumber || null,
   displayLabel: mFile.reportNumber ? `${mFile.label} (Report No. ${mFile.reportNumber})` : mFile.label,
   source: mFile.source ? `Source: ${mFile.source}` : SOURCE_CITATION,
   period: mFile.period || mFile.label,
+  file: `/data/central/${mFile.month}.json`,
   compiledPath: `/data/compiled-${mFile.month}.json`,
   isLatest: idx === 0
 }));
+
+const centralYears = groupPeriodsByYear(monthsManifest);
+const statesYears = groupPeriodsByYear(statePeriods);
+const rtiYears = groupPeriodsByYear(rtiPeriods);
+
+const siteManifest = {
+  schemaVersion: '2.0',
+  site: SITE_NAME,
+  generatedAt: new Date().toISOString().replace(/\.\d{3}Z$/, 'Z'),
+  modules: {
+    central: {
+      id: 'central',
+      label: 'Central Ministries',
+      status: 'live',
+      latestPeriod: monthData.month,
+      latestLabel: monthData.label,
+      latestFile: `/data/central/${monthData.month}.json`,
+      compiledLatest: `/data/compiled-${monthData.month}.json`,
+      years: centralYears,
+      periods: monthsManifest
+    },
+    states: {
+      id: 'states',
+      label: 'States & India Map',
+      status: statePeriods.length ? 'live' : 'awaiting_data',
+      latestPeriod: statePeriods.length ? statePeriods[0].period : null,
+      latestLabel: statePeriods.length ? statePeriods[0].label : 'Awaiting DARPG State Report Data',
+      activeFile: statePeriods.length ? statePeriods[0].file : '/data/states/placeholder.json',
+      topoFile: '/data/india-states.topo.json',
+      years: statesYears,
+      periods: statePeriods
+    },
+    rti: {
+      id: 'rti',
+      label: 'RTI & Public Funds',
+      status: rtiPeriods.length ? 'live' : 'awaiting_verified_dataset',
+      latestPeriod: rtiPeriods.length ? rtiPeriods[0].period : null,
+      latestLabel: rtiPeriods.length ? rtiPeriods[0].label : 'Auto-Sync Pipeline Ready — Awaiting Verified Dataset',
+      activeFile: rtiPeriods.length ? rtiPeriods[0].file : '/data/rti/placeholder.json',
+      years: rtiYears,
+      periods: rtiPeriods
+    }
+  }
+};
 
 function validateData() {
   if (institutions.length !== 90) {
@@ -265,9 +349,11 @@ const groupATop3 = compiledMinistries.filter((m) => m.group === 'A').sort((a, b)
 const groupBTop3 = compiledMinistries.filter((m) => m.group === 'B').sort((a, b) => a.graiRank - b.graiRank).slice(0, 3);
 
 function renderMonthSelector(contextId) {
-  const optionsHtml = monthsManifest.map((item) =>
-    `<option value="${esc(item.month)}"${item.isLatest ? ' selected' : ''}>${esc(item.displayLabel)}</option>`
-  ).join('');
+  const optionsHtml = Object.entries(centralYears).map(([yr, items]) => `
+    <optgroup label="${esc(yr)}">
+      ${items.map((item) => `<option value="${esc(item.month)}"${item.isLatest ? ' selected' : ''}>${esc(item.displayLabel)}</option>`).join('')}
+    </optgroup>
+  `).join('');
   const noteText = loadedMonths.length === 1
     ? 'Archive / More Months Coming Soon'
     : `${loadedMonths.length} Official Reports Loaded`;
@@ -385,8 +471,10 @@ function getOfficialPortal(slug) {
 }
 
 // 3. Layout Shell Helper
-function renderShell({ title, description, activeNav, bodyHtml, includeChartJs = false, canonicalPath = '/', accent = 'orange' }) {
+function renderShell({ title, description, activeNav, bodyHtml, includeChartJs = false, includeIndiaMapJs = false, includeRtiJs = false, canonicalPath = '/', accent = 'orange' }) {
   const fullTitle = title === SITE_NAME ? `${SITE_NAME} — DARPG CPGRAMS ${monthData.label}` : `${title} · ${SITE_NAME}`;
+  const activeModule = activeNav === 'india-map' ? 'states' : (activeNav === 'rti-funds' ? 'rti' : 'central');
+
   const navItems = [
     { id: 'home', href: '/', label: 'Overview', i18n: 'nav.home' },
     { id: 'leaderboard', href: '/leaderboard/', label: 'Leaderboard', i18n: 'nav.leaderboard' },
@@ -396,11 +484,22 @@ function renderShell({ title, description, activeNav, bodyHtml, includeChartJs =
     { id: 'future', href: '/future/', label: 'Future Modules', i18n: 'nav.future' }
   ];
 
+  const mobileNavItems = [
+    { id: 'home', href: '/', label: 'Overview', i18n: 'nav.home' },
+    { id: 'leaderboard', href: '/leaderboard/', label: 'Leaderboard', i18n: 'nav.leaderboard' },
+    { id: 'compare', href: '/compare/', label: 'Compare', i18n: 'nav.compare' },
+    { id: 'trends', href: '/trends/', label: 'Friction & Trends', i18n: 'nav.trends' },
+    { id: 'india-map', href: '/india-map/', label: 'States & India Map', i18n: 'nav.indiaMap' },
+    { id: 'rti-funds', href: '/rti-funds/', label: 'RTI & Public Funds', i18n: 'nav.rtiFunds' },
+    { id: 'methodology', href: '/methodology/', label: 'Methodology', i18n: 'nav.methodology' },
+    { id: 'future', href: '/future/', label: 'Future Modules', i18n: 'nav.future' }
+  ];
+
   const desktopLinks = navItems.map((item) =>
     `<a href="${item.href}" class="${activeNav === item.id ? 'active' : ''}" data-i18n="${item.i18n}">${item.label}</a>`
   ).join('');
 
-  const mobileLinks = navItems.map((item) =>
+  const mobileLinks = mobileNavItems.map((item) =>
     `<a href="${item.href}" class="${activeNav === item.id ? 'active' : ''}" data-i18n="${item.i18n}">${item.label}</a>`
   ).join('');
 
@@ -425,16 +524,16 @@ function renderShell({ title, description, activeNav, bodyHtml, includeChartJs =
   ${includeChartJs ? '<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js" defer></script>' : ''}
   <script src="/assets/js/ai-config.js" defer></script>
   <script src="/assets/js/app.js" defer></script>
+  ${includeIndiaMapJs ? '<script src="/assets/js/india-map.js" defer></script>' : ''}
+  ${includeRtiJs ? '<script src="/assets/js/rti-funds.js" defer></script>' : ''}
 </head>
 <body data-section-accent="${esc(accent)}">
   <header class="site-header">
     <div class="container header-inner">
       <a href="/" class="brand-wordmark" aria-label="${SITE_NAME}">
         <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 64 64" width="30" height="30" xmlns="http://www.w3.org/2000/svg">
-            <rect width="64" height="64" rx="16" fill="#09090B"/>
-            <circle cx="32" cy="32" r="24" fill="#141417" stroke="#FB923C" stroke-width="2.8" stroke-opacity="0.92"/>
-            <text x="32" y="42.5" text-anchor="middle" fill="#FAFAFA" font-family="Georgia, 'Times New Roman', serif" font-size="33" font-weight="700">&amp;</text>
+          <svg viewBox="0 0 100 100" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path fill="#FFFFFF" fill-rule="evenodd" d="${LOGO_SVG_PATH}"/>
           </svg>
         </span>
         <span data-i18n="siteName">${SITE_NAME}</span>
@@ -445,13 +544,32 @@ function renderShell({ title, description, activeNav, bodyHtml, includeChartJs =
       <div class="header-actions">
         <div class="lang-toggle" role="group" aria-label="Language switcher">
           <button type="button" class="lang-btn active" data-lang-btn="en" aria-pressed="true">EN</button>
-          <button type="button" class="lang-btn" data-lang-btn="hi" aria-pressed="false">हिं</button>
+          <button type="button" class="lang-btn" data-lang-btn="hi" aria-pressed="false">हिंदी</button>
         </div>
         <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobile-drawer">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
         </button>
       </div>
     </div>
+    <nav class="module-switcher-bar" aria-label="Data Modules">
+      <div class="container module-switcher-inner">
+        <a href="/" class="module-tab${activeModule === 'central' ? ' active' : ''}" data-module-tab="central"${activeModule === 'central' ? ' aria-current="page"' : ''}>
+          <span class="module-dot dot-orange" aria-hidden="true"></span>
+          <span data-i18n="modules.central">Central Ministries</span>
+          <span class="module-badge is-live" data-i18n="modules.badgeLive">Live</span>
+        </a>
+        <a href="/india-map/" class="module-tab${activeModule === 'states' ? ' active' : ''}" data-module-tab="states"${activeModule === 'states' ? ' aria-current="page"' : ''}>
+          <span class="module-dot dot-cyan" aria-hidden="true"></span>
+          <span data-i18n="modules.statesMap">States &amp; India Map</span>
+          <span class="module-badge${statePeriods.length ? ' is-live' : ''}" data-i18n="${statePeriods.length ? 'modules.badgeLive' : 'modules.badgeReady'}">${statePeriods.length ? 'Live' : 'Ready'}</span>
+        </a>
+        <a href="/rti-funds/" class="module-tab${activeModule === 'rti' ? ' active' : ''}" data-module-tab="rti"${activeModule === 'rti' ? ' aria-current="page"' : ''}>
+          <span class="module-dot dot-emerald" aria-hidden="true"></span>
+          <span data-i18n="modules.rtiFunds">RTI &amp; Public Funds</span>
+          <span class="module-badge${rtiPeriods.length ? ' is-live' : ''}" data-i18n="${rtiPeriods.length ? 'modules.badgeLive' : 'modules.badgeReady'}">${rtiPeriods.length ? 'Live' : 'Ready'}</span>
+        </a>
+      </div>
+    </nav>
     <div id="mobile-drawer" class="mobile-drawer">
       <nav aria-label="Mobile Navigation">${mobileLinks}</nav>
     </div>
@@ -493,16 +611,16 @@ function renderShell({ title, description, activeNav, bodyHtml, includeChartJs =
       <button id="guide-close" class="guide-close" type="button" aria-label="Close Data Guide">&times;</button>
     </div>
     <div class="guide-prompts">
-      <button type="button" class="guide-prompt-btn" data-guide-prompt="Show Railways pendency">Show Railways pendency</button>
-      <button type="button" class="guide-prompt-btn" data-guide-prompt="Compare Posts vs Banking">Compare Posts vs Banking</button>
-      <button type="button" class="guide-prompt-btn" data-guide-prompt="Open Friction">Open Friction</button>
-      <button type="button" class="guide-prompt-btn" data-guide-prompt="Why did feedback scores change in July 2026?">Why did July feedback change?</button>
+      <button type="button" class="guide-prompt-btn" data-guide-prompt="Show Railways pendency" data-i18n="guidePrompts.p1">Show Railways pendency</button>
+      <button type="button" class="guide-prompt-btn" data-guide-prompt="Compare Posts vs Banking" data-i18n="guidePrompts.p2">Compare Posts vs Banking</button>
+      <button type="button" class="guide-prompt-btn" data-guide-prompt="Open Friction" data-i18n="guidePrompts.p3">Open Friction</button>
+      <button type="button" class="guide-prompt-btn" data-guide-prompt="Why did feedback scores change in July 2026?" data-i18n="guidePrompts.p4">Why did July feedback change?</button>
     </div>
     <div id="guide-messages" class="guide-messages">
       <div class="guide-msg bot">
-        <div class="guide-tier-row"><span class="tier-badge local">Instant Local</span><span class="tone-muted">Verified July 2026 JSON</span></div>
+        <div class="guide-tier-row"><span class="tier-badge local" data-i18n="guidePrompts.badgeLocal">Instant Local</span><span class="tone-muted" data-i18n="guidePrompts.badgeSub">Verified July 2026 JSON</span></div>
         <span data-i18n="guide.welcome">Ask for any ministry metric, side-by-side comparison, or say 'Open Friction' or 'Show Railways pendency' for verified numbers and 1-click navigation.</span>
-        <div class="guide-cite">${SOURCE_CITATION}</div>
+        <div class="guide-cite" data-i18n="sourceLine">${SOURCE_CITATION}</div>
       </div>
     </div>
     <form id="guide-form" class="guide-form">
@@ -694,36 +812,36 @@ function buildHomePage() {
         </div>
         <div class="problem-chips">
           ${problemChips.map((chip) => `
-            <a href="/ministry/${esc(chip.slug)}/?problem=${esc(chip.id)}" class="problem-chip" data-problem-desc="${esc(chip.desc)}" data-i18n="${esc(chip.i18n)}">${esc(chip.label)}</a>
+            <a href="/ministry/${esc(chip.slug)}/?problem=${esc(chip.id)}" class="problem-chip" data-canonical-slug="${esc(chip.slug)}" data-canonical-id="${esc(chip.id)}" data-canonical-name="${esc(chip.label)}" data-problem-desc="${esc(chip.desc)}" data-i18n="${esc(chip.i18n)}">${esc(chip.label)}</a>
           `).join('')}
         </div>
       </div>
 
       <div class="cadence-tag" aria-label="Data update cadence">
         <span class="cadence-dot" aria-hidden="true"></span>
-        <span><span data-i18n="cadence.prefix">Update Cadence: Monthly Official DARPG Release · Latest Loaded:</span> <strong>${esc(monthData.label)}</strong></span>
+        <span><span data-i18n="cadence.prefix">Update Cadence: Monthly Official DARPG Release · Latest Loaded:</span> <strong data-i18n="cadence.latestMonth">${esc(monthData.label)}</strong></span>
       </div>
 
       <div class="stat-strip" aria-label="${esc(monthData.label)} National Summary">
         <div class="stat-cell">
           <div class="stat-label" data-i18n="kpi.received">Grievances Received</div>
           <div class="stat-val tone-orange">${fmtIN(n.received)}</div>
-          <div class="stat-sub">Includes ${fmtIN(n.cscReceipts)} via CSCs</div>
+          <div class="stat-sub" data-i18n="kpiSub.received">Includes ${fmtIN(n.cscReceipts)} via CSCs</div>
         </div>
         <div class="stat-cell">
           <div class="stat-label" data-i18n="kpi.disposed">Grievances Disposed</div>
           <div class="stat-val tone-good">${fmtIN(n.disposed)}</div>
-          <div class="stat-sub">Disposals &lt; Received · 49th mo &gt;1L</div>
+          <div class="stat-sub" data-i18n="kpiSub.disposed">Disposals &lt; Received · 49th mo &gt;1L</div>
         </div>
         <div class="stat-cell">
           <div class="stat-label"><span data-i18n="kpi.pending">Total Pending</span>${renderTermTip('Pendency')}</div>
           <div class="stat-val tone-warn">${fmtIN(n.pending)}</div>
-          <div class="stat-sub">~${n.pendingUnder21DaysPct}% pending &lt; 21 days</div>
+          <div class="stat-sub" data-i18n="kpiSub.pending">~${n.pendingUnder21DaysPct}% pending &lt; 21 days</div>
         </div>
         <div class="stat-cell">
           <div class="stat-label" data-i18n="kpi.avgTime">Avg. Redressal Time</div>
           <div class="stat-val">${n.avgRedressalDays} <span style="font-size:0.9rem;font-weight:500;" data-i18n="kpi.daysUnit">Days</span></div>
-          <div class="stat-sub">Mandated ceiling: 21 days</div>
+          <div class="stat-sub" data-i18n="kpiSub.avgTime">Mandated ceiling: 21 days</div>
         </div>
       </div>
 
@@ -777,11 +895,11 @@ function buildHomePage() {
               </div>
             </a>
             <div class="hub-bubble" role="tooltip">
-              <p class="hub-bubble-head">Contains:</p>
+              <p class="hub-bubble-head" data-i18n="actions.containsLabel">Contains:</p>
               <ul class="hub-bubble-list">
                 ${c.bubbleItems.map((item) => `<li>· ${esc(item)}</li>`).join('')}
               </ul>
-              <a href="${c.href}" class="hub-bubble-action">Open section →</a>
+              <a href="${c.href}" class="hub-bubble-action" data-i18n="actions.openSection">Open section →</a>
             </div>
           </div>
         `).join('')}
@@ -804,8 +922,8 @@ function buildLeaderboardPage() {
   const n = monthData.national;
   const body = `
     <div class="subpage-bar">
-      <a href="/" class="back-link">← Back to Hub</a>
-      <span class="meta-line"><a href="/compare/">Compare Ministries →</a></span>
+      <a href="/" class="back-link" data-i18n="actions.backToHub">← Back to Hub</a>
+      <span class="meta-line"><a href="/compare/" data-i18n="nav.compare">Compare</a></span>
     </div>
     <section class="section-first">
       <div class="page-head-row">
@@ -1106,12 +1224,12 @@ function buildMinistryDetailPage(m) {
 
         <div style="display:flex;gap:18px;flex-wrap:wrap;">
           <div style="padding:16px 22px;background:var(--bg);border:1px solid var(--orange-border);border-radius:var(--radius-md);min-width:155px;">
-            <div class="kpi-label">Official GRAI Score${renderTermTip('GRAI')}</div>
+            <div class="kpi-label"><span data-i18n="detailExtra.officialScore">Official GRAI Score</span>${renderTermTip('GRAI')}</div>
             <div id="detail-grai-score" class="kpi-value tone-orange" style="font-size:2.1rem;margin-top:4px;">${fmtScore(m.graiScore)}</div>
-            <div class="kpi-note">Out of 1.000</div>
+            <div class="kpi-note" data-i18n="detailExtra.outOfOne">Out of 1.000</div>
           </div>
           <div style="padding:16px 22px;background:var(--bg);border:1px solid var(--border);border-radius:var(--radius-md);min-width:155px;">
-            <div class="kpi-label">Official GRAI Rank</div>
+            <div class="kpi-label" data-i18n="detailExtra.officialRank">Official GRAI Rank</div>
             <div id="detail-grai-rank" class="kpi-value" style="font-size:2.1rem;margin-top:4px;">#${m.graiRank}</div>
             <div id="detail-rank-sub" class="kpi-note">of ${m.group === 'A' ? 44 : 46} in Group ${esc(m.group)}</div>
           </div>
@@ -1259,23 +1377,23 @@ function buildMinistryDetailPage(m) {
       <div class="card">
         <div class="section-header" style="margin-bottom:6px;">
           <div>
-            <h2 class="section-title" style="font-size:1.25rem;">Official Portals &amp; Verification</h2>
-            <p class="section-desc" style="font-size:0.84rem;">File or track grievances directly on Government of India portals, or verify figures in official DARPG publications.</p>
+            <h2 class="section-title" style="font-size:1.25rem;" data-i18n="portals.title">Official Portals &amp; Verification</h2>
+            <p class="section-desc" style="font-size:0.84rem;" data-i18n="portals.subtitle">File or track grievances directly on Government of India portals, or verify figures in official DARPG publications.</p>
           </div>
         </div>
         <div class="portal-grid">
           <a href="https://pgportal.gov.in" target="_blank" rel="noopener noreferrer" class="portal-link-card">
-            <span class="portal-link-kicker">File / Track Grievance</span>
-            <span class="portal-link-title">Official CPGRAMS Portal ↗</span>
+            <span class="portal-link-kicker" data-i18n="portals.cpgramsKicker">File / Track Grievance</span>
+            <span class="portal-link-title" data-i18n="portals.cpgramsTitle">Official CPGRAMS Portal ↗</span>
             <span class="portal-link-url">https://pgportal.gov.in</span>
           </a>
           <a href="https://darpg.gov.in" target="_blank" rel="noopener noreferrer" class="portal-link-card">
-            <span class="portal-link-kicker">Verify Source Reports</span>
-            <span class="portal-link-title">DARPG Monthly Reports Archive ↗</span>
+            <span class="portal-link-kicker" data-i18n="portals.darpgKicker">Verify Source Reports</span>
+            <span class="portal-link-title" data-i18n="portals.darpgTitle">DARPG Monthly Reports Archive ↗</span>
             <span class="portal-link-url">https://darpg.gov.in</span>
           </a>
           <a href="${esc(portal.url)}" target="_blank" rel="noopener noreferrer" class="portal-link-card">
-            <span class="portal-link-kicker">Ministry / Department Portal</span>
+            <span class="portal-link-kicker" data-i18n="portals.ministryKicker">Ministry / Department Portal</span>
             <span class="portal-link-title">${esc(portal.label)} ↗</span>
             <span class="portal-link-url">${esc(portal.url)}</span>
           </a>
@@ -1391,7 +1509,7 @@ function buildTrendsPage() {
 
   const body = `
     <div class="subpage-bar">
-      <a href="/" class="back-link">← Back to Hub</a>
+      <a href="/" class="back-link" data-i18n="actions.backToHub">← Back to Hub</a>
       <div class="meta-line">
         <a href="#monthly-trend">Monthly Trend</a>
         <span class="meta-sep">·</span>
@@ -1406,8 +1524,8 @@ function buildTrendsPage() {
     </div>
     <section class="section-first">
       <div class="meta-line"><span class="tone-good">2022–2026 Longitudinal Data</span><span class="meta-sep">·</span><span>Chapter 5 + Jan–Jul 2026 Annexures</span></div>
-      <h1 class="section-title" style="margin-top:6px;font-size:clamp(1.6rem,3vw,2.25rem);">Friction &amp; Trends (2022–2026)</h1>
-      <p class="section-desc">2026 monthly grievance trends, visual share breakdowns, appeals, CSC outreach, 36-State new user registrations, Chapter 5 recurring citizen bottlenecks (2022–2025), Jan–Jul cumulative annexures, Secretary review meetings, and Chapter 11 resolution cases.</p>
+      <h1 class="section-title" style="margin-top:6px;font-size:clamp(1.6rem,3vw,2.25rem);" data-i18n="trendsPage.title">Friction &amp; Trends (2022–2026)</h1>
+      <p class="section-desc" data-i18n="trendsPage.subtitle">2026 monthly grievance trends, visual share breakdowns, appeals, CSC outreach, 36-State new user registrations, Chapter 5 recurring citizen bottlenecks (2022–2025), Jan–Jul cumulative annexures, Secretary review meetings, and Chapter 11 resolution cases.</p>
     </section>
 
     <!-- 2026 Monthly National Trend Chart -->
@@ -1420,7 +1538,7 @@ function buildTrendsPage() {
           </div>
           <div class="chart-actions">
             <button type="button" class="btn btn-secondary btn-sm" data-export-chart="chart-monthly-trend" data-export-title="2026 Monthly National Trend (Jan – Jul 2026)" data-export-filename="cpgrams-monthly-trend-2026.png" data-i18n="actions.downloadChartPng">Download Chart PNG</button>
-            <a href="/leaderboard/" class="btn btn-secondary btn-sm">Open 90-Ministry Leaderboard →</a>
+            <a href="/leaderboard/" class="btn btn-secondary btn-sm" data-i18n="nav.leaderboard">Leaderboard</a>
           </div>
         </div>
         <div class="chart-container">
@@ -1439,7 +1557,7 @@ function buildTrendsPage() {
         <div class="card">
           <div class="chart-card-head">
             <div>
-              <h2 class="section-title" style="font-size:1.2rem;">Pending Age Split (${esc(monthData.label)})${renderTermTip('Pendency')}</h2>
+              <h2 class="section-title" style="font-size:1.2rem;"><span data-i18n="trendsPage.pendingAgeTitle">Pending Age Split (${esc(monthData.label)})</span>${renderTermTip('Pendency')}</h2>
               <p class="section-desc" style="font-size:0.84rem;">Out of <strong>${fmtIN(monthData.national.pending)}</strong> pending grievances: <strong>~${monthData.national.pendingUnder21DaysPct}%</strong> are &lt; 21 days vs <strong>${100 - monthData.national.pendingUnder21DaysPct}%</strong> &gt; 21 days.</p>
             </div>
             <button type="button" class="btn btn-secondary btn-sm" data-export-chart="chart-pending-age" data-export-title="Pending Age Split — 83,866 Pending Cases (July 2026)" data-export-filename="cpgrams-pending-age-split-july-2026.png" data-i18n="actions.downloadChartPng">Download Chart PNG</button>
@@ -1453,7 +1571,7 @@ function buildTrendsPage() {
         <div class="card">
           <div class="chart-card-head">
             <div>
-              <h2 class="section-title" style="font-size:1.2rem;">Top 3 High-Volume Ministries Share (${esc(monthData.label)})</h2>
+              <h2 class="section-title" style="font-size:1.2rem;" data-i18n="trendsPage.top3ShareTitle">Top 3 High-Volume Ministries Share (${esc(monthData.label)})</h2>
               <p class="section-desc" style="font-size:0.84rem;">Labour (32,990), Banking (30,876) &amp; Home Affairs (9,973) account for <strong>33%</strong> of <strong>${fmtIN(monthData.national.received)}</strong> portal receipts vs <strong>67%</strong> across all other 87 ministries.</p>
             </div>
             <button type="button" class="btn btn-secondary btn-sm" data-export-chart="chart-top3-share" data-export-title="Top 3 High-Volume Ministries Share (July 2026 — 2,20,909 Receipts)" data-export-filename="cpgrams-top3-volume-share-july-2026.png" data-i18n="actions.downloadChartPng">Download Chart PNG</button>
@@ -1470,7 +1588,7 @@ function buildTrendsPage() {
     <section id="recurring-issues" class="section">
       <div class="section-header">
         <div>
-          <h2 class="section-title">Top 10 Recurring Citizen Friction Categories (2022–2025)</h2>
+          <h2 class="section-title" data-i18n="trendsPage.frictionTitle">Top 10 Recurring Citizen Friction Categories (2022–2025)</h2>
           <p class="section-desc">${fmtIN(categoriesData.totalFourYearGrievances)} total grievances across nine Central Ministries &amp; Departments · ${esc(categoriesData.sampleNote)}</p>
         </div>
       </div>
@@ -1602,7 +1720,7 @@ function buildTrendsPage() {
     <section id="annexures" class="section">
       <div class="section-header">
         <div>
-          <h2 class="section-title">Jan–Jul 2026 Cumulative Annexures</h2>
+          <h2 class="section-title" data-i18n="trendsPage.annexuresTitle">Jan–Jul 2026 Cumulative Annexures</h2>
           <p class="section-desc">Verified 7-month performance tables (1st January 2026 to 31st July 2026) from Annexures 1, 2, and 3 of Report No. 51.</p>
         </div>
       </div>
@@ -1747,7 +1865,7 @@ function buildTrendsPage() {
     <section class="section">
       <div class="section-header">
         <div>
-          <h2 class="section-title">Documented Resolution Cases (Chapter 11)</h2>
+          <h2 class="section-title" data-i18n="trendsPage.storiesTitle">Documented Resolution Cases (Chapter 11)</h2>
           <p class="section-desc">Four illustrative citizen grievances documented in the July 2026 DARPG report showing end-to-end administrative routing.</p>
         </div>
       </div>
@@ -1785,12 +1903,12 @@ function buildTrendsPage() {
 function buildMethodologyPage() {
   const body = `
     <div class="subpage-bar">
-      <a href="/" class="back-link">← Back to Hub</a>
-      <span class="meta-line"><a href="/future/">Upcoming Modules →</a></span>
+      <a href="/" class="back-link" data-i18n="actions.backToHub">← Back to Hub</a>
+      <span class="meta-line"><a href="/future/" data-i18n="nav.future">Future Modules</a></span>
     </div>
     <section class="section-first prose">
       <div class="meta-line"><span class="tone-violet">Verification &amp; Scoring Guide</span><span class="meta-sep">·</span><span>DARPG GRAI Framework</span></div>
-      <h1 class="section-title" style="margin-top:8px;font-size:clamp(1.6rem,3vw,2.25rem);">GRAI Methodology &amp; Official July 2026 Caveats</h1>
+      <h1 class="section-title" style="margin-top:8px;font-size:clamp(1.6rem,3vw,2.25rem);" data-i18n="methodologyPage.title">GRAI Methodology &amp; Official July 2026 Caveats</h1>
       <p>The <strong>Grievance Redressal and Assessment Index (GRAI)</strong> was introduced by the Department of Administrative Reforms and Public Grievances (DARPG) in May 2023 to help Central Ministries and Departments evaluate strengths and operational bottlenecks in public grievance redressal.</p>
 
       <div class="notice-box" style="margin:20px 0;">
@@ -1881,13 +1999,13 @@ function buildFutureModulesPage() {
 
   const body = `
     <div class="subpage-bar">
-      <a href="/" class="back-link">← Back to Hub</a>
-      <span class="meta-line"><a href="/methodology/">Methodology &amp; Caveats →</a></span>
+      <a href="/" class="back-link" data-i18n="actions.backToHub">← Back to Hub</a>
+      <span class="meta-line"><a href="/methodology/" data-i18n="nav.methodology">Methodology</a></span>
     </div>
     <section class="section-first">
       <div class="meta-line"><span class="tone-violet">Expandable Civic-Data Architecture</span><span class="meta-sep">·</span><span>Roadmap</span></div>
-      <h1 class="section-title" style="margin-top:6px;font-size:clamp(1.6rem,3vw,2.25rem);">Future Modules</h1>
-      <p class="section-desc">Public Accountability Hub is built as a modular static data archive. Each month's DARPG CPGRAMS release drops cleanly into the JSON pipeline, and additional public-interest institutional trackers below are scheduled as upcoming modules.</p>
+      <h1 class="section-title" style="margin-top:6px;font-size:clamp(1.6rem,3vw,2.25rem);" data-i18n="futurePage.title">Future Modules</h1>
+      <p class="section-desc" data-i18n="futurePage.subtitle">Public Accountability Hub is built as a modular static data archive. Each month's DARPG CPGRAMS release drops cleanly into the JSON pipeline, and additional public-interest institutional trackers below are scheduled as upcoming modules.</p>
     </section>
 
     <section class="section">
@@ -1905,7 +2023,7 @@ function buildFutureModulesPage() {
         `).join('')}
       </div>
       <div class="info-box" style="margin-top:24px;">
-        <strong>Open-Data Monthly Cadence:</strong> Live today is <strong>CPGRAMS Central Ministries (Report No. 51 — July 2026)</strong>. Adding August 2026 and future reports requires only appending a new verified JSON file under <code>data/months/</code> and rebuilding the static output.
+        <strong>Automated Split-JSON Architecture:</strong> Live today is <strong>CPGRAMS Central Ministries (Report No. 51 — July 2026)</strong>, alongside ready-to-sync modules for <a href="/india-map/">States &amp; India Map</a> and <a href="/rti-funds/">RTI &amp; Public Funds</a>. Adding historical or upcoming monthly reports requires only dropping verified JSON into <code>data/central/</code>, <code>data/states/</code>, or <code>data/rti/</code> — automated via GitHub Actions and indexed in <code>data/manifest.json</code>.
       </div>
     </section>
   `;
@@ -1917,6 +2035,337 @@ function buildFutureModulesPage() {
     bodyHtml: body,
     canonicalPath: '/future/',
     accent: 'violet'
+  });
+}
+
+function buildIndiaMapPage() {
+  const m = enDict.indiaMap;
+  const body = `
+    <div class="subpage-bar">
+      <a href="/" class="back-link" data-i18n="actions.backToHub">← Back to Hub</a>
+      <span class="meta-line"><a href="/rti-funds/" data-i18n="nav.rtiFunds">RTI &amp; Public Funds</a><span class="meta-sep">·</span><a href="/leaderboard/" data-i18n="nav.leaderboard">Leaderboard</a></span>
+    </div>
+
+    <section class="section-first" id="india-map-root">
+      <div class="page-head-row">
+        <div>
+          <div class="meta-line">
+            <span class="tone-cyan" data-i18n="indiaMap.kicker">${esc(m.kicker)}</span>
+            <span class="meta-sep">·</span>
+            <span>28 States &amp; 8 UTs</span>
+          </div>
+          <h1 class="section-title" style="margin-top:8px;font-size:clamp(1.6rem,3vw,2.25rem);" data-i18n="indiaMap.title">${esc(m.title)}</h1>
+        </div>
+        <div class="month-selector-wrap" aria-label="Select State Report Period">
+          <span class="month-selector-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </span>
+          <select id="map-period-select" class="month-select" aria-label="Select DARPG State/UT Report Period" disabled>
+            <option value="/data/states/placeholder.json">${esc(m.periodAwaiting)}</option>
+          </select>
+        </div>
+      </div>
+      <p class="section-desc" data-i18n="indiaMap.subtitle">${esc(m.subtitle)}</p>
+
+      <div id="india-map-awaiting-banner" class="notice-box" style="margin-top:16px;">
+        <strong data-i18n="indiaMap.awaitingBannerTitle">${esc(m.awaitingBannerTitle)}</strong><br />
+        <span data-i18n="indiaMap.awaitingBannerDesc">${esc(m.awaitingBannerDesc)}</span>
+      </div>
+
+      <div class="india-map-toolbar" style="margin-top:20px;">
+        <div class="map-metric-pills" role="group" aria-label="Select State Metric">
+          <button type="button" class="map-pill-btn active" data-map-metric="received" aria-pressed="true">
+            <span class="map-pill-dot" aria-hidden="true"></span>
+            <span data-i18n="indiaMap.metricReceived">${esc(m.metricReceived)}</span>
+          </button>
+          <button type="button" class="map-pill-btn" data-map-metric="disposed" aria-pressed="false">
+            <span class="map-pill-dot" aria-hidden="true"></span>
+            <span data-i18n="indiaMap.metricDisposed">${esc(m.metricDisposed)}</span>
+          </button>
+          <button type="button" class="map-pill-btn" data-map-metric="pending" aria-pressed="false">
+            <span class="map-pill-dot" aria-hidden="true"></span>
+            <span data-i18n="indiaMap.metricPending">${esc(m.metricPending)}</span>
+          </button>
+        </div>
+
+        <div class="map-quick-select-wrap">
+          <label for="india-map-select" class="map-quick-label" data-i18n="indiaMap.quickSelectLabel">${esc(m.quickSelectLabel)}</label>
+          <select id="india-map-select" class="map-quick-select" aria-label="Jump to State or Union Territory">
+            <option value="">${esc(m.quickSelectPlaceholder)}</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="india-map-card">
+        <div class="india-map-stage-wrap">
+          <div class="india-map-zoom-controls" aria-label="Map zoom controls">
+            <button type="button" id="map-zoom-in" class="map-zoom-btn" aria-label="Zoom in" title="Zoom in">+</button>
+            <button type="button" id="map-zoom-out" class="map-zoom-btn" aria-label="Zoom out" title="Zoom out">−</button>
+            <span id="map-zoom-readout" class="map-zoom-readout">100%</span>
+            <button type="button" id="map-zoom-reset" class="map-zoom-btn" disabled data-i18n="indiaMap.resetView">${esc(m.resetView)}</button>
+          </div>
+          <div id="india-map-stage" class="india-map-stage">
+            <div class="india-map-loading">Loading India vector boundaries...</div>
+          </div>
+          <div id="india-map-tooltip" class="india-map-tooltip" role="status" aria-live="polite"></div>
+        </div>
+
+        <div class="india-map-legend">
+          <div class="india-map-legend-left">
+            <span data-i18n="indiaMap.legendActiveMetric">${esc(m.legendActiveMetric)}</span>
+            <strong id="map-legend-metric" style="color:var(--orange);" data-i18n="indiaMap.metricReceived">${esc(m.metricReceived)}</strong>
+            <span class="meta-sep">·</span>
+            <span id="map-legend-scale" data-i18n="indiaMap.legendAwaitingScale">${esc(m.legendAwaitingScale)}</span>
+          </div>
+          <span data-i18n="indiaMap.tapHint">${esc(m.tapHint)}</span>
+        </div>
+
+        <div class="source-note">
+          <span data-i18n="indiaMap.sourceNote">${esc(m.sourceNote)}</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- State Scorecard Bottom Sheet / Drawer -->
+    <div id="state-scorecard-backdrop" class="state-drawer-backdrop"></div>
+    <aside id="state-scorecard-drawer" class="state-scorecard-drawer" role="dialog" aria-modal="false" aria-hidden="true" aria-labelledby="state-drawer-title">
+      <div class="state-drawer-handle" aria-hidden="true"></div>
+      <div class="state-drawer-head">
+        <div>
+          <h2 id="state-drawer-title" class="state-drawer-title">—</h2>
+          <div id="state-drawer-meta" class="state-drawer-meta"></div>
+          <div id="state-drawer-status" class="state-drawer-status is-awaiting" data-i18n="indiaMap.awaitingShort">${esc(m.awaitingShort)}</div>
+        </div>
+        <button id="state-drawer-close" type="button" class="state-drawer-close" aria-label="Close scorecard">&times;</button>
+      </div>
+
+      <div class="state-metrics-grid">
+        <div id="state-tile-received" class="state-metric-tile is-active-metric">
+          <div class="state-metric-label" data-i18n="indiaMap.metricReceived">${esc(m.metricReceived)}</div>
+          <div id="state-val-received" class="state-metric-val tone-orange">—</div>
+        </div>
+        <div id="state-tile-disposed" class="state-metric-tile">
+          <div class="state-metric-label" data-i18n="indiaMap.metricDisposed">${esc(m.metricDisposed)}</div>
+          <div id="state-val-disposed" class="state-metric-val tone-good">—</div>
+        </div>
+        <div id="state-tile-pending" class="state-metric-tile">
+          <div class="state-metric-label" data-i18n="indiaMap.metricPending">${esc(m.metricPending)}</div>
+          <div id="state-val-pending" class="state-metric-val tone-warn">—</div>
+        </div>
+        <div class="state-metric-tile">
+          <div class="state-metric-label" data-i18n="indiaMap.metricDisposalRate">${esc(m.metricDisposalRate)}</div>
+          <div id="state-val-rate" class="state-metric-val tone-cyan">—</div>
+        </div>
+      </div>
+
+      <div id="state-drawer-awaiting" class="info-box" style="margin-top:14px;font-size:0.82rem;" data-i18n="indiaMap.drawerAwaitingNote">
+        ${esc(m.drawerAwaitingNote)}
+      </div>
+
+      <div class="state-drawer-actions">
+        <div id="state-drawer-source" class="state-drawer-source"></div>
+        <button id="state-download-png" type="button" class="btn btn-primary btn-sm">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span data-i18n="indiaMap.downloadPng">${esc(m.downloadPng)}</span>
+        </button>
+      </div>
+    </aside>
+  `;
+
+  return renderShell({
+    title: 'States & India Map',
+    description: 'Interactive d3-geo vector map of India (28 States and 8 Union Territories including complete Jammu & Kashmir and Ladakh boundaries) for DARPG CPGRAMS State/UT accountability tracking.',
+    activeNav: 'india-map',
+    bodyHtml: body,
+    includeIndiaMapJs: true,
+    canonicalPath: '/india-map/',
+    accent: 'cyan'
+  });
+}
+
+function buildRtiFundsPage() {
+  const r = enDict.rtiPage;
+  const body = `
+    <div class="subpage-bar">
+      <a href="/" class="back-link" data-i18n="actions.backToHub">← Back to Hub</a>
+      <span class="meta-line"><a href="/india-map/" data-i18n="nav.indiaMap">States &amp; India Map</a><span class="meta-sep">·</span><a href="/methodology/" data-i18n="nav.methodology">Methodology</a></span>
+    </div>
+
+    <section class="section-first" id="rti-funds-root">
+      <div class="page-head-row">
+        <div>
+          <div class="meta-line">
+            <span class="tone-good" data-i18n="rtiPage.kicker">${esc(r.kicker)}</span>
+            <span class="meta-sep">·</span>
+            <span>CIC &amp; MoSPI</span>
+          </div>
+          <h1 class="section-title" style="margin-top:8px;font-size:clamp(1.6rem,3vw,2.25rem);" data-i18n="rtiPage.title">${esc(r.title)}</h1>
+        </div>
+        <div class="month-selector-wrap" aria-label="Select RTI & Public Funds Dataset Release">
+          <span class="month-selector-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </span>
+          <select id="rti-period-select" class="month-select" aria-label="Select RTI & Public Funds Dataset Release" disabled>
+            <option value="/data/rti/placeholder.json">${esc(r.periodAwaiting)}</option>
+          </select>
+        </div>
+      </div>
+      <p class="section-desc" data-i18n="rtiPage.subtitle">${esc(r.subtitle)}</p>
+
+      <div id="rti-status-banner" class="notice-box" style="margin-top:16px;">
+        <strong data-i18n="rtiPage.statusBannerTitle">${esc(r.statusBannerTitle)}</strong><br />
+        <span data-i18n="rtiPage.statusBannerDesc">${esc(r.statusBannerDesc)}</span>
+      </div>
+
+      <div style="margin-top:20px;">
+        <div class="segmented" role="group" aria-label="RTI and Public Funds Sub-Modules">
+          <button type="button" class="seg-btn active" data-rti-tab="cic" aria-pressed="true" data-i18n="rtiPage.tabCic">${esc(r.tabCic)}</button>
+          <button type="button" class="seg-btn" data-rti-tab="mplads" aria-pressed="false" data-i18n="rtiPage.tabMplads">${esc(r.tabMplads)}</button>
+        </div>
+      </div>
+
+      <!-- CIC RTI Disclosures Panel -->
+      <div data-rti-panel="cic" style="margin-top:20px;">
+        <div class="card">
+          <div class="meta-line">
+            <span class="tone-good" style="font-weight:600;" data-i18n="rtiPage.awaitingShort">${esc(r.awaitingShort)}</span>
+            <span class="meta-sep">·</span>
+            <span>Central Information Commission (cic.gov.in)</span>
+          </div>
+          <h2 style="margin:8px 0 6px;font-family:var(--font-display);font-size:1.3rem;" data-i18n="rtiPage.cicTitle">${esc(r.cicTitle)}</h2>
+          <p style="margin:0 0 18px;color:var(--ink-secondary);font-size:0.88rem;" data-i18n="rtiPage.cicDesc">${esc(r.cicDesc)}</p>
+
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <div class="kpi-label" data-i18n="rtiPage.kpiRtiReceived">${esc(r.kpiRtiReceived)}</div>
+              <div id="rti-kpi-received" class="kpi-val tone-good">—</div>
+              <div class="kpi-sub" data-i18n="rtiPage.awaitingShort">${esc(r.awaitingShort)}</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label" data-i18n="rtiPage.kpiRtiDisposed">${esc(r.kpiRtiDisposed)}</div>
+              <div id="rti-kpi-disposed" class="kpi-val">—</div>
+              <div class="kpi-sub" data-i18n="rtiPage.awaitingShort">${esc(r.awaitingShort)}</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label" data-i18n="rtiPage.kpiRtiRejection">${esc(r.kpiRtiRejection)}</div>
+              <div id="rti-kpi-rejection" class="kpi-val tone-warn">—</div>
+              <div class="kpi-sub">Section 8 / 9 Exemptions</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label" data-i18n="rtiPage.kpiRtiPending">${esc(r.kpiRtiPending)}</div>
+              <div id="rti-kpi-pending" class="kpi-val tone-cyan">—</div>
+              <div class="kpi-sub">Central Information Commission</div>
+            </div>
+          </div>
+
+          <h3 style="margin:22px 0 10px;font-size:1rem;font-weight:700;" data-i18n="rtiPage.cicTableTitle">${esc(r.cicTableTitle)}</h3>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th class="sticky-col" data-i18n="rtiPage.cicColAuthority">${esc(r.cicColAuthority)}</th>
+                  <th class="num-col" data-i18n="rtiPage.cicColReceived">${esc(r.cicColReceived)}</th>
+                  <th class="num-col" data-i18n="rtiPage.cicColDisposed">${esc(r.cicColDisposed)}</th>
+                  <th class="num-col" data-i18n="rtiPage.cicColRejected">${esc(r.cicColRejected)}</th>
+                  <th class="num-col" data-i18n="rtiPage.cicColAppeals">${esc(r.cicColAppeals)}</th>
+                </tr>
+              </thead>
+              <tbody id="rti-cic-tbody">
+                <tr>
+                  <td colspan="5" style="padding:26px;text-align:center;color:var(--ink-muted);" data-i18n="rtiPage.cicEmptyRow">${esc(r.cicEmptyRow)}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- MPLADS Public Funds Panel -->
+      <div data-rti-panel="mplads" style="margin-top:20px;display:none;">
+        <div class="card">
+          <div class="meta-line">
+            <span class="tone-good" style="font-weight:600;" data-i18n="rtiPage.awaitingShort">${esc(r.awaitingShort)}</span>
+            <span class="meta-sep">·</span>
+            <span>MoSPI MPLADS Portal (mplads.gov.in)</span>
+          </div>
+          <h2 style="margin:8px 0 6px;font-family:var(--font-display);font-size:1.3rem;" data-i18n="rtiPage.mpladsTitle">${esc(r.mpladsTitle)}</h2>
+          <p style="margin:0 0 18px;color:var(--ink-secondary);font-size:0.88rem;" data-i18n="rtiPage.mpladsDesc">${esc(r.mpladsDesc)}</p>
+
+          <div class="kpi-grid">
+            <div class="kpi-card">
+              <div class="kpi-label" data-i18n="rtiPage.kpiFundsAllocated">${esc(r.kpiFundsAllocated)}</div>
+              <div id="mplads-kpi-allocated" class="kpi-val tone-good">—</div>
+              <div class="kpi-sub" data-i18n="rtiPage.awaitingShort">${esc(r.awaitingShort)}</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label" data-i18n="rtiPage.kpiFundsReleased">${esc(r.kpiFundsReleased)}</div>
+              <div id="mplads-kpi-released" class="kpi-val">—</div>
+              <div class="kpi-sub" data-i18n="rtiPage.awaitingShort">${esc(r.awaitingShort)}</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label" data-i18n="rtiPage.kpiExpenditure">${esc(r.kpiExpenditure)}</div>
+              <div id="mplads-kpi-expenditure" class="kpi-val tone-orange">—</div>
+              <div class="kpi-sub" data-i18n="rtiPage.awaitingShort">${esc(r.awaitingShort)}</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label" data-i18n="rtiPage.kpiUtilization">${esc(r.kpiUtilization)}</div>
+              <div id="mplads-kpi-utilization" class="kpi-val tone-cyan">—</div>
+              <div class="kpi-sub" data-i18n="rtiPage.awaitingShort">${esc(r.awaitingShort)}</div>
+            </div>
+          </div>
+
+          <h3 style="margin:22px 0 10px;font-size:1rem;font-weight:700;" data-i18n="rtiPage.mpladsTableTitle">${esc(r.mpladsTableTitle)}</h3>
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th class="sticky-col" data-i18n="rtiPage.mpladsColState">${esc(r.mpladsColState)}</th>
+                  <th class="num-col" data-i18n="rtiPage.mpladsColAllocated">${esc(r.mpladsColAllocated)}</th>
+                  <th class="num-col" data-i18n="rtiPage.mpladsColReleased">${esc(r.mpladsColReleased)}</th>
+                  <th class="num-col" data-i18n="rtiPage.mpladsColSpent">${esc(r.mpladsColSpent)}</th>
+                  <th class="num-col" data-i18n="rtiPage.mpladsColUtil">${esc(r.mpladsColUtil)}</th>
+                </tr>
+              </thead>
+              <tbody id="rti-mplads-tbody">
+                <tr>
+                  <td colspan="5" style="padding:26px;text-align:center;color:var(--ink-muted);" data-i18n="rtiPage.mpladsEmptyRow">${esc(r.mpladsEmptyRow)}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="info-box" style="margin-top:22px;">
+        <strong data-i18n="rtiPage.pipelineTitle">${esc(r.pipelineTitle)}</strong><br />
+        <span data-i18n="rtiPage.pipelineDesc">${esc(r.pipelineDesc)}</span>
+      </div>
+
+      <div class="portal-grid" style="margin-top:18px;">
+        <a class="portal-card" href="https://cic.gov.in/reports" target="_blank" rel="noopener noreferrer">
+          <span class="portal-kicker">Central Information Commission</span>
+          <span class="portal-title" data-i18n="rtiPage.portalCic">${esc(r.portalCic)}</span>
+        </a>
+        <a class="portal-card" href="https://mplads.gov.in" target="_blank" rel="noopener noreferrer">
+          <span class="portal-kicker">Ministry of Statistics &amp; Programme Implementation</span>
+          <span class="portal-title" data-i18n="rtiPage.portalMplads">${esc(r.portalMplads)}</span>
+        </a>
+        <a class="portal-card" href="https://pgportal.gov.in" target="_blank" rel="noopener noreferrer">
+          <span class="portal-kicker">DARPG Grievance Portal</span>
+          <span class="portal-title" data-i18n="rtiPage.portalDarpg">${esc(r.portalDarpg)}</span>
+        </a>
+      </div>
+    </section>
+  `;
+
+  return renderShell({
+    title: 'RTI & Public Funds',
+    description: 'Structured accountability dashboard ready for verified Central Information Commission (CIC) RTI disclosures and MoSPI MPLADS public fund utilization datasets.',
+    activeNav: 'rti-funds',
+    bodyHtml: body,
+    includeRtiJs: true,
+    canonicalPath: '/rti-funds/',
+    accent: 'emerald'
   });
 }
 
@@ -1952,14 +2401,28 @@ fs.cpSync(STATIC_DIR, path.join(DIST_DIR, 'assets'), { recursive: true });
 if (fs.existsSync(path.join(STATIC_DIR, 'favicon.svg'))) {
   fs.copyFileSync(path.join(STATIC_DIR, 'favicon.svg'), path.join(DIST_DIR, 'favicon.svg'));
 }
-// Copy raw JSON data for openness & i18n
+// Bundle tree-shaken d3-geo + topojson-client India Map script ONLY for /india-map/
+await esbuild.build({
+  entryPoints: [path.join(__dirname, 'src/india-map.js')],
+  bundle: true,
+  minify: true,
+  format: 'iife',
+  target: ['es2020'],
+  outfile: path.join(DIST_DIR, 'assets/js/india-map.js')
+});
+// Keep source data/manifest.json synced with discovered split-JSON datasets before copying into dist/
+fs.writeFileSync(path.join(DATA_DIR, 'manifest.json'), JSON.stringify(siteManifest, null, 2) + '\n', 'utf8');
+
+// Copy raw JSON data for openness, manifest & i18n
 fs.cpSync(DATA_DIR, path.join(DIST_DIR, 'data'), { recursive: true });
 
 // Write multi-month manifest + modular lazy-loaded JSON bundles + per-month compiled bundles
+writeFile('data/manifest.json', JSON.stringify(siteManifest, null, 2));
 writeFile('data/months-index.json', JSON.stringify({
   latestMonth: monthData.month,
   latestLabel: monthData.label,
   trendRange: trendRangeText,
+  years: centralYears,
   months: monthsManifest
 }, null, 2));
 
@@ -2010,6 +2473,8 @@ writeFile('index.html', buildHomePage());
 writeFile('leaderboard/index.html', buildLeaderboardPage());
 writeFile('compare/index.html', buildComparePage());
 writeFile('trends/index.html', buildTrendsPage());
+writeFile('india-map/index.html', buildIndiaMapPage());
+writeFile('rti-funds/index.html', buildRtiFundsPage());
 writeFile('methodology/index.html', buildMethodologyPage());
 writeFile('future/index.html', buildFutureModulesPage());
 
@@ -2068,20 +2533,28 @@ writeFile('_headers', `/*
   Cache-Control: public, max-age=3600
 `);
 
+const BUILD_DATE = new Date().toISOString().slice(0, 10);
+
 writeFile('robots.txt', `User-agent: *
 Allow: /
+
+Sitemap: ${SITE_URL}/sitemap.xml
 `);
 
 const allRoutes = [
-  '/', '/leaderboard/', '/compare/', '/trends/', '/methodology/', '/future/',
+  '/', '/leaderboard/', '/compare/', '/trends/', '/india-map/', '/rti-funds/', '/methodology/', '/future/',
   '/about/', '/privacy/', '/corrections/', '/contact/',
   ...compiledMinistries.map((m) => `/ministry/${m.slug}/`)
 ];
 
 writeFile('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${allRoutes.map((r) => `  <url><loc>${r}</loc></url>`).join('\n')}
+${allRoutes.map((r) => {
+  const priority = r === '/' ? '1.0' : (['/leaderboard/', '/compare/', '/trends/', '/india-map/', '/rti-funds/', '/methodology/'].includes(r) ? '0.9' : (r.startsWith('/ministry/') ? '0.8' : '0.6'));
+  const changefreq = (r === '/' || r.startsWith('/ministry/') || ['/leaderboard/', '/compare/', '/trends/', '/india-map/', '/rti-funds/'].includes(r)) ? 'monthly' : 'yearly';
+  return `  <url>\n    <loc>${SITE_URL}${r}</loc>\n    <lastmod>${BUILD_DATE}</lastmod>\n    <changefreq>${changefreq}</changefreq>\n    <priority>${priority}</priority>\n  </url>`;
+}).join('\n')}
 </urlset>
 `);
 
-console.log(`✓ Static site built successfully into dist/ (${allRoutes.length} static HTML pages + JSON data + Netlify headers).`);
+console.log(`✓ Static site built successfully into dist/ (${allRoutes.length} static HTML pages + JSON data + SEO sitemap.xml & robots.txt for ${SITE_URL}).`);

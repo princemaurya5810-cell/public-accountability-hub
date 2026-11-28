@@ -9,6 +9,8 @@
     "leaderboard": "Leaderboard",
     "compare": "Compare",
     "trends": "Friction & Trends",
+    "indiaMap": "States & India Map",
+    "rtiFunds": "RTI & Public Funds",
     "methodology": "Methodology",
     "future": "Future Modules",
     "about": "About",
@@ -150,10 +152,138 @@
   },
   "actions": {
     "copyKeyFacts": "Copy Key Facts",
-    "downloadChartPng": "Download Chart PNG"
+    "downloadChartPng": "Download Chart PNG",
+    "backToHub": "← Back to Hub",
+    "openSection": "Open section →",
+    "containsLabel": "Contains:"
   },
   "cadence": {
     "prefix": "Update Cadence: Monthly Official DARPG Release · Latest Loaded:",
+    "latestMonth": "July 2026",
     "archiveNote": "Archive / More Months Coming Soon"
+  },
+  "kpiSub": {
+    "received": "Includes 9,475 via CSCs",
+    "disposed": "Disposals < Received · 49th mo >1L",
+    "pending": "~69% pending < 21 days",
+    "avgTime": "Mandated ceiling: 21 days"
+  },
+  "trendsPage": {
+    "title": "Friction & Trends (2022–2026)",
+    "subtitle": "2026 monthly grievance trends, visual share breakdowns, appeals, CSC outreach, 36-State new user registrations, Chapter 5 recurring citizen bottlenecks (2022–2025), Jan–Jul cumulative annexures, Secretary review meetings, and Chapter 11 resolution cases.",
+    "pendingAgeTitle": "Pending Age Split (July 2026)",
+    "top3ShareTitle": "Top 3 High-Volume Ministries Share (July 2026)",
+    "frictionTitle": "Top 10 Recurring Citizen Friction Categories (2022–2025)",
+    "annexuresTitle": "Jan–Jul 2026 Cumulative Annexures",
+    "storiesTitle": "Documented Resolution Cases (Chapter 11)"
+  },
+  "methodologyPage": {
+    "title": "GRAI Methodology & Official July 2026 Caveats"
+  },
+  "futurePage": {
+    "title": "Future Modules",
+    "subtitle": "Public Accountability Hub is built as a modular static data archive. Each month's DARPG CPGRAMS release drops cleanly into the JSON pipeline, and additional public-interest institutional trackers below are scheduled as upcoming modules."
+  },
+  "portals": {
+    "title": "Official Portals & Verification",
+    "subtitle": "File or track grievances directly on Government of India portals, or verify figures in official DARPG publications.",
+    "cpgramsKicker": "File / Track Grievance",
+    "cpgramsTitle": "Official CPGRAMS Portal ↗",
+    "darpgKicker": "Verify Source Reports",
+    "darpgTitle": "DARPG Monthly Reports Archive ↗",
+    "ministryKicker": "Ministry / Department Portal"
+  },
+  "detailExtra": {
+    "officialScore": "Official GRAI Score",
+    "officialRank": "Official GRAI Rank",
+    "outOfOne": "Out of 1.000",
+    "historyTitle": "Monthly Performance History"
+  },
+  "guidePrompts": {
+    "p1": "Show Railways pendency",
+    "p2": "Compare Posts vs Banking",
+    "p3": "Open Friction",
+    "p4": "Why did July feedback change?",
+    "badgeLocal": "Instant Local",
+    "badgeSub": "Verified July 2026 JSON"
+  },
+  "indiaMap": {
+    "kicker": "States & Union Territories · CPGRAMS Spatial Explorer",
+    "title": "India State & UT Accountability Map",
+    "subtitle": "Interactive vector map covering all 28 States and 8 Union Territories (including complete Jammu & Kashmir and Ladakh boundaries). Tap any state or UT to inspect its scorecard or export a shareable PNG.",
+    "metricReceived": "Received",
+    "metricDisposed": "Disposed",
+    "metricPending": "Pending",
+    "metricDisposalRate": "Disposal Rate",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "resetView": "Reset",
+    "quickSelectLabel": "Jump to State / UT:",
+    "quickSelectPlaceholder": "Select any of 36 States & UTs...",
+    "tapHint": "Tap any state or UT on the map to open its Scorecard Drawer",
+    "awaitingShort": "Awaiting DARPG State Report Data",
+    "awaitingBannerTitle": "Zero Fake Data Policy · State/UT Feed Ready",
+    "awaitingBannerDesc": "Official DARPG Monthly State/UT CPGRAMS grievance figures have not yet been loaded into this build. No estimated or fabricated state counts are displayed; tapping any state still lets you inspect its boundary, test the scorecard drawer, and export a verified PNG template.",
+    "drawerStateType": "State",
+    "drawerUtType": "Union Territory",
+    "drawerAwaitingNote": "Awaiting DARPG State Report Data — Official monthly State/UT CPGRAMS receipts, disposals, and pendency for this territory will populate automatically once verified DARPG State/UT reports are added to statesData.",
+    "downloadPng": "Download Scorecard PNG",
+    "pngDownloaded": "State scorecard PNG downloaded",
+    "closeDrawer": "Close scorecard",
+    "sourceNote": "Boundary geometry: Survey of India / DataMeet aligned 36-State & UT vector TopoJSON · Data slot: DARPG Monthly State/UT CPGRAMS Report",
+    "legendActiveMetric": "Active Metric:",
+    "legendAwaitingScale": "Proportional bubbles & choropleth shading activate automatically once DARPG State/UT figures are loaded.",
+    "periodLabel": "State Report Period:",
+    "periodAwaiting": "Awaiting DARPG State Report Data"
+  },
+  "modules": {
+    "central": "Central Ministries",
+    "statesMap": "States & India Map",
+    "rtiFunds": "RTI & Public Funds",
+    "badgeLive": "Live",
+    "badgeReady": "Ready"
+  },
+  "rtiPage": {
+    "kicker": "Public Transparency · CIC RTI Disclosures & MPLADS Funds",
+    "title": "RTI & Public Funds Accountability",
+    "subtitle": "Structured dashboard engineered to render verified Central Information Commission (CIC) Right to Information disclosures and MPLADS constituency fund utilization automatically as soon as datasets are synced.",
+    "statusBannerTitle": "Auto-Sync Pipeline Ready — Awaiting Verified Dataset",
+    "statusBannerDesc": "Zero fake numbers are displayed. Once verified CIC RTI annual/quarterly JSON and MPLADS release files are added to data/rti/ and indexed in data/manifest.json, every KPI card and breakdown table below populates automatically.",
+    "periodLabel": "Dataset Release:",
+    "periodAwaiting": "Auto-Sync Pipeline Ready — Awaiting Verified Dataset",
+    "tabCic": "CIC RTI Disclosures",
+    "tabMplads": "MPLADS Public Funds",
+    "cicTitle": "Central Information Commission (CIC) — RTI Snapshot",
+    "cicDesc": "Tracks official RTI applications received, disposed, rejection rates under Section 8/9 exemptions, first appeals, second appeals pending before CIC, and statutory penalties imposed.",
+    "kpiRtiReceived": "RTI Requests Received",
+    "kpiRtiDisposed": "RTI Requests Disposed",
+    "kpiRtiRejection": "Rejection Rate (%)",
+    "kpiRtiPending": "2nd Appeals Pending (CIC)",
+    "cicTableTitle": "Public Authorities — RTI Disposal & Rejection Breakdown",
+    "cicColAuthority": "Ministry / Public Authority",
+    "cicColReceived": "Requests Received",
+    "cicColDisposed": "Disposed",
+    "cicColRejected": "Rejected (%)",
+    "cicColAppeals": "1st Appeals",
+    "cicEmptyRow": "Auto-Sync Pipeline Ready — Awaiting Verified Dataset (data/rti/placeholder.json)",
+    "mpladsTitle": "MPLADS — Member of Parliament Local Area Development Scheme",
+    "mpladsDesc": "Tracks official constituency fund allocation, Government of India release tranches, reported expenditure, utilization percentage, and sanctioned vs. completed public works.",
+    "kpiFundsAllocated": "Funds Allocated (₹ Cr)",
+    "kpiFundsReleased": "Funds Released (₹ Cr)",
+    "kpiExpenditure": "Reported Expenditure (₹ Cr)",
+    "kpiUtilization": "Fund Utilization (%)",
+    "mpladsTableTitle": "State & UT MPLADS Fund Utilization Summary",
+    "mpladsColState": "State / Union Territory",
+    "mpladsColAllocated": "Allocated (₹ Cr)",
+    "mpladsColReleased": "Released (₹ Cr)",
+    "mpladsColSpent": "Expenditure (₹ Cr)",
+    "mpladsColUtil": "Utilization (%)",
+    "mpladsEmptyRow": "Auto-Sync Pipeline Ready — Awaiting Verified Dataset (data/rti/placeholder.json)",
+    "pipelineTitle": "Automated Open-Data Architecture",
+    "pipelineDesc": "This module dynamically reads /data/manifest.json on page load and lazy-loads only the active split JSON file. Official sources: Central Information Commission (cic.gov.in) & MoSPI MPLADS Portal (mplads.gov.in).",
+    "awaitingShort": "Awaiting Verified Dataset",
+    "portalCic": "Official CIC RTI Annual Reports ↗",
+    "portalMplads": "Official MoSPI MPLADS Portal ↗",
+    "portalDarpg": "DARPG CPGRAMS Portal ↗"
   }
 }
