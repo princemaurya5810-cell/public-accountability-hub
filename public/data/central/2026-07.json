@@ -1,0 +1,756 @@
+{
+  "month": "2026-07",
+  "label": "July 2026",
+  "reportNumber": 51,
+  "source": "DARPG CPGRAMS Monthly Report – July 2026 (Report No. 51)",
+  "period": "1st July 2026 to 31st July 2026",
+  "national": {
+    "received": 220909,
+    "disposed": 216827,
+    "pending": 83866,
+    "pendingUnder21DaysPct": 69,
+    "avgRedressalDays": 12,
+    "newUsers": 107186,
+    "newUsersTop3SharePct": 38,
+    "consecutiveMonthsOver1Lakh": 49,
+    "cscReceipts": 9475,
+    "cscDisposed": 5262,
+    "cscPending": 4213,
+    "appealsReceived": 19778,
+    "appealsDisposed": 24312,
+    "appealsPending": 17219,
+    "appealsAvgClosingDays": 21,
+    "appealsOver30DaysCount": 34,
+    "highestVolumeSpotlight": [
+      { "slug": "ministry-of-labour-and-employment", "name": "Ministry of Labour and Employment", "portalGrievances": 32990 },
+      { "slug": "department-of-financial-services-banking-division", "name": "Department of Financial Services (Banking Division)", "portalGrievances": 30876 },
+      { "slug": "ministry-of-home-affairs", "name": "Ministry of Home Affairs", "portalGrievances": 9973 }
+    ],
+    "highestVolumeSharePct": 33,
+    "normalizationRemovedSince": "February 2026",
+    "feedbackCaveat": "Due to the transition to the new multilingual feedback call centre ('Samadhan Didi') during July 2026 for CPGRAMS, only online feedback data has been considered for GRAI Score calculations. For Ministries/Departments receiving zero online feedback, Feedback dimension scoring was calculated entirely on '% of Appeals Filed' with adjusted weight."
+  },
+  "ratioNormalization": { "max": 151.88, "min": 0.48 },
+  "ministries": {
+    "department-of-justice": {
+      "group": "A", "graiRank": 35, "graiScore": 0.535,
+      "dimensions": { "efficiency": 0.172, "feedback": 0.166, "domain": 0.132, "orgCommitment": 0.065 },
+      "raw": { "broughtForward": 640, "receipts": 888, "resolvedWithinTimeline": 950, "resolvedWithAtrWithinTimeline": 269, "appealsBroughtForward": 158, "appealsReceipts": 66, "appealsResolved30d": 1, "corruptionBF": 27, "corruptionReceipts": 21, "corruptionResolved": 44, "avgResolutionDays": 15, "grosMapped": 11, "grosPendingOver100Beyond21d": 1, "activeGros": 8, "resolvedAfterDedup": 1095, "feedbackResolved": 16, "feedbackTotal": 97, "urgentBF": 18, "urgentReceipts": 59, "urgentResolved": 62, "othersCategory": 2 },
+      "indicators": { "atrWithin21dPct": 17.60, "appealsRedressed30dPct": 0.45, "corruptionRedressalPct": 91.67, "avgDisposalDays": 15, "groPendencyOver100Pct": 9.09, "appealsFiledPct": 6.03, "feedbackResolvedPct": 16.49, "urgentResolutionPct": 80.52, "othersCategoryPct": 0.23, "grievancesPerGro": 80.73, "activeGrosPct": 72.73 },
+      "scores": { "atrWithin21d": 0.18, "appealsRedressed30d": 0.00, "corruptionRedressal": 0.92, "avgDisposalTime": 0.29, "groPendencyOver100": 0.909, "appealsFiled": 0.94, "feedbackResolved": 0.16, "urgentResolution": 0.81, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.47, "activeGros": 0.73 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-fisheries": {
+      "group": "B", "graiRank": 26, "graiScore": 0.591,
+      "dimensions": { "efficiency": 0.256, "feedback": 0.136, "domain": 0.130, "orgCommitment": 0.069 },
+      "raw": { "broughtForward": 10, "receipts": 39, "resolvedWithinTimeline": 38, "resolvedWithAtrWithinTimeline": 24, "appealsBroughtForward": 0, "appealsReceipts": 4, "appealsResolved30d": 0, "corruptionBF": 0, "corruptionReceipts": 8, "corruptionResolved": 7, "avgResolutionDays": 7, "grosMapped": 16, "grosPendingOver100Beyond21d": 0, "activeGros": 9, "resolvedAfterDedup": 44, "feedbackResolved": 0, "feedbackTotal": 7, "urgentBF": 0, "urgentReceipts": 0, "urgentResolved": 0, "othersCategory": 13 },
+      "indicators": { "atrWithin21dPct": 48.98, "appealsRedressed30dPct": 0.00, "corruptionRedressalPct": 87.50, "avgDisposalDays": 7, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 9.09, "feedbackResolvedPct": 0.00, "urgentResolutionPct": 100.00, "othersCategoryPct": 33.33, "grievancesPerGro": 2.44, "activeGrosPct": 56.25 },
+      "scores": { "atrWithin21d": 0.49, "appealsRedressed30d": 0.00, "corruptionRedressal": 0.88, "avgDisposalTime": 0.67, "groPendencyOver100": 1.000, "appealsFiled": 0.91, "feedbackResolved": 0.00, "urgentResolution": 1.00, "categorisationAdequacy": 0.67, "grievancesPerGroNorm": 0.99, "activeGros": 0.56 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-heavy-industries": {
+      "group": "B", "graiRank": 9, "graiScore": 0.695,
+      "dimensions": { "efficiency": 0.337, "feedback": 0.142, "domain": 0.150, "orgCommitment": 0.067 },
+      "raw": { "broughtForward": 22, "receipts": 214, "resolvedWithinTimeline": 197, "resolvedWithAtrWithinTimeline": 140, "appealsBroughtForward": 10, "appealsReceipts": 20, "appealsResolved30d": 20, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 4, "grosMapped": 58, "grosPendingOver100Beyond21d": 0, "activeGros": 31, "resolvedAfterDedup": 199, "feedbackResolved": 1, "feedbackTotal": 21, "urgentBF": 0, "urgentReceipts": 2, "urgentResolved": 2, "othersCategory": 1 },
+      "indicators": { "atrWithin21dPct": 59.32, "appealsRedressed30dPct": 66.67, "corruptionRedressalPct": 100.00, "avgDisposalDays": 4, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 10.05, "feedbackResolvedPct": 4.76, "urgentResolutionPct": 100.00, "othersCategoryPct": 0.47, "grievancesPerGro": 3.69, "activeGrosPct": 53.45 },
+      "scores": { "atrWithin21d": 0.59, "appealsRedressed30d": 0.67, "corruptionRedressal": 1.00, "avgDisposalTime": 0.81, "groPendencyOver100": 1.000, "appealsFiled": 0.90, "feedbackResolved": 0.05, "urgentResolution": 1.00, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.98, "activeGros": 0.53 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-health-and-family-welfare": {
+      "group": "A", "graiRank": 31, "graiScore": 0.578,
+      "dimensions": { "efficiency": 0.239, "feedback": 0.163, "domain": 0.121, "orgCommitment": 0.055 },
+      "raw": { "broughtForward": 1184, "receipts": 5922, "resolvedWithinTimeline": 5333, "resolvedWithAtrWithinTimeline": 2120, "appealsBroughtForward": 448, "appealsReceipts": 340, "appealsResolved30d": 361, "corruptionBF": 5, "corruptionReceipts": 19, "corruptionResolved": 18, "avgResolutionDays": 7, "grosMapped": 740, "grosPendingOver100Beyond21d": 0, "activeGros": 281, "resolvedAfterDedup": 5802, "feedbackResolved": 71, "feedbackTotal": 492, "urgentBF": 20, "urgentReceipts": 119, "urgentResolved": 114, "othersCategory": 1289 },
+      "indicators": { "atrWithin21dPct": 29.83, "appealsRedressed30dPct": 45.81, "corruptionRedressalPct": 75.00, "avgDisposalDays": 7, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 5.86, "feedbackResolvedPct": 14.43, "urgentResolutionPct": 82.01, "othersCategoryPct": 21.77, "grievancesPerGro": 8.00, "activeGrosPct": 37.97 },
+      "scores": { "atrWithin21d": 0.30, "appealsRedressed30d": 0.46, "corruptionRedressal": 0.75, "avgDisposalTime": 0.67, "groPendencyOver100": 1.000, "appealsFiled": 0.94, "feedbackResolved": 0.14, "urgentResolution": 0.82, "categorisationAdequacy": 0.78, "grievancesPerGroNorm": 0.95, "activeGros": 0.38 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-health-research": {
+      "group": "B", "graiRank": 37, "graiScore": 0.533,
+      "dimensions": { "efficiency": 0.247, "feedback": 0.133, "domain": 0.112, "orgCommitment": 0.041 },
+      "raw": { "broughtForward": 54, "receipts": 156, "resolvedWithinTimeline": 112, "resolvedWithAtrWithinTimeline": 65, "appealsBroughtForward": 16, "appealsReceipts": 15, "appealsResolved30d": 13, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 11, "grosMapped": 148, "grosPendingOver100Beyond21d": 0, "activeGros": 23, "resolvedAfterDedup": 129, "feedbackResolved": 0, "feedbackTotal": 17, "urgentBF": 3, "urgentReceipts": 5, "urgentResolved": 5, "othersCategory": 10 },
+      "indicators": { "atrWithin21dPct": 30.95, "appealsRedressed30dPct": 41.94, "corruptionRedressalPct": 100.00, "avgDisposalDays": 11, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 11.63, "feedbackResolvedPct": 0.00, "urgentResolutionPct": 62.50, "othersCategoryPct": 6.41, "grievancesPerGro": 1.05, "activeGrosPct": 15.54 },
+      "scores": { "atrWithin21d": 0.31, "appealsRedressed30d": 0.42, "corruptionRedressal": 1.00, "avgDisposalTime": 0.48, "groPendencyOver100": 1.000, "appealsFiled": 0.88, "feedbackResolved": 0.00, "urgentResolution": 0.63, "categorisationAdequacy": 0.94, "grievancesPerGroNorm": 1.00, "activeGros": 0.16 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-legal-affairs": {
+      "group": "A", "graiRank": 44, "graiScore": 0.441,
+      "dimensions": { "efficiency": 0.246, "feedback": 0.013, "domain": 0.140, "orgCommitment": 0.043 },
+      "raw": { "broughtForward": 109, "receipts": 547, "resolvedWithinTimeline": 518, "resolvedWithAtrWithinTimeline": 107, "appealsBroughtForward": 0, "appealsReceipts": 0, "appealsResolved30d": 0, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 7, "grosMapped": 19, "grosPendingOver100Beyond21d": 0, "activeGros": 5, "resolvedAfterDedup": 579, "feedbackResolved": 3, "feedbackTotal": 36, "urgentBF": 5, "urgentReceipts": 39, "urgentResolved": 39, "othersCategory": 2 },
+      "indicators": { "atrWithin21dPct": 16.31, "appealsRedressed30dPct": null, "corruptionRedressalPct": 100.00, "avgDisposalDays": 7, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 0.00, "feedbackResolvedPct": 8.33, "urgentResolutionPct": 88.64, "othersCategoryPct": 0.37, "grievancesPerGro": 28.79, "activeGrosPct": 26.32 },
+      "scores": { "atrWithin21d": 0.16, "appealsRedressed30d": null, "corruptionRedressal": 1.00, "avgDisposalTime": 0.67, "groPendencyOver100": 1.000, "appealsFiled": null, "feedbackResolved": 0.08, "urgentResolution": 0.89, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.81, "activeGros": 0.26 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": true }
+    },
+    "department-of-agriculture-and-farmers-welfare": {
+      "group": "A", "graiRank": 24, "graiScore": 0.601,
+      "dimensions": { "efficiency": 0.233, "feedback": 0.168, "domain": 0.142, "orgCommitment": 0.059 },
+      "raw": { "broughtForward": 2113, "receipts": 3835, "resolvedWithinTimeline": 4821, "resolvedWithAtrWithinTimeline": 723, "appealsBroughtForward": 78, "appealsReceipts": 64, "appealsResolved30d": 100, "corruptionBF": 0, "corruptionReceipts": 2, "corruptionResolved": 2, "avgResolutionDays": 9, "grosMapped": 102, "grosPendingOver100Beyond21d": 0, "activeGros": 53, "resolvedAfterDedup": 4915, "feedbackResolved": 12, "feedbackTotal": 92, "urgentBF": 3, "urgentReceipts": 8, "urgentResolved": 10, "othersCategory": 7 },
+      "indicators": { "atrWithin21dPct": 12.16, "appealsRedressed30dPct": 70.42, "corruptionRedressalPct": 100.00, "avgDisposalDays": 9, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 1.30, "feedbackResolvedPct": 13.04, "urgentResolutionPct": 90.91, "othersCategoryPct": 0.18, "grievancesPerGro": 37.60, "activeGrosPct": 51.96 },
+      "scores": { "atrWithin21d": 0.12, "appealsRedressed30d": 0.70, "corruptionRedressal": 1.00, "avgDisposalTime": 0.57, "groPendencyOver100": 1.000, "appealsFiled": 0.99, "feedbackResolved": 0.13, "urgentResolution": 0.91, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.75, "activeGros": 0.52 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-animal-husbandry-dairying": {
+      "group": "B", "graiRank": 23, "graiScore": 0.599,
+      "dimensions": { "efficiency": 0.269, "feedback": 0.154, "domain": 0.120, "orgCommitment": 0.056 },
+      "raw": { "broughtForward": 67, "receipts": 246, "resolvedWithinTimeline": 199, "resolvedWithAtrWithinTimeline": 109, "appealsBroughtForward": 20, "appealsReceipts": 16, "appealsResolved30d": 20, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 9, "grosMapped": 33, "grosPendingOver100Beyond21d": 0, "activeGros": 13, "resolvedAfterDedup": 222, "feedbackResolved": 3, "feedbackTotal": 30, "urgentBF": 2, "urgentReceipts": 7, "urgentResolved": 6, "othersCategory": 0 },
+      "indicators": { "atrWithin21dPct": 34.82, "appealsRedressed30dPct": 55.56, "corruptionRedressalPct": 100.00, "avgDisposalDays": 9, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 7.21, "feedbackResolvedPct": 10.00, "urgentResolutionPct": 66.67, "othersCategoryPct": 0.00, "grievancesPerGro": 7.45, "activeGrosPct": 39.39 },
+      "scores": { "atrWithin21d": 0.35, "appealsRedressed30d": 0.56, "corruptionRedressal": 1.00, "avgDisposalTime": 0.57, "groPendencyOver100": 1.000, "appealsFiled": 0.93, "feedbackResolved": 0.10, "urgentResolution": 0.67, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.95, "activeGros": 0.39 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-agriculture-research-and-education": {
+      "group": "B", "graiRank": 38, "graiScore": 0.525,
+      "dimensions": { "efficiency": 0.222, "feedback": 0.154, "domain": 0.105, "orgCommitment": 0.044 },
+      "raw": { "broughtForward": 73, "receipts": 153, "resolvedWithinTimeline": 108, "resolvedWithAtrWithinTimeline": 39, "appealsBroughtForward": 7, "appealsReceipts": 12, "appealsResolved30d": 11, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 15, "grosMapped": 265, "grosPendingOver100Beyond21d": 0, "activeGros": 54, "resolvedAfterDedup": 148, "feedbackResolved": 2, "feedbackTotal": 19, "urgentBF": 0, "urgentReceipts": 2, "urgentResolved": 1, "othersCategory": 0 },
+      "indicators": { "atrWithin21dPct": 17.26, "appealsRedressed30dPct": 57.89, "corruptionRedressalPct": 100.00, "avgDisposalDays": 15, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 8.11, "feedbackResolvedPct": 10.53, "urgentResolutionPct": 50.00, "othersCategoryPct": 0.00, "grievancesPerGro": 0.58, "activeGrosPct": 20.38 },
+      "scores": { "atrWithin21d": 0.17, "appealsRedressed30d": 0.58, "corruptionRedressal": 1.00, "avgDisposalTime": 0.29, "groPendencyOver100": 1.000, "appealsFiled": 0.92, "feedbackResolved": 0.11, "urgentResolution": 0.50, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 1.00, "activeGros": 0.20 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-consumer-affairs": {
+      "group": "A", "graiRank": 4, "graiScore": 0.757,
+      "dimensions": { "efficiency": 0.395, "feedback": 0.142, "domain": 0.142, "orgCommitment": 0.078 },
+      "raw": { "broughtForward": 322, "receipts": 3423, "resolvedWithinTimeline": 3505, "resolvedWithAtrWithinTimeline": 2919, "appealsBroughtForward": 21, "appealsReceipts": 516, "appealsResolved30d": 487, "corruptionBF": 0, "corruptionReceipts": 41, "corruptionResolved": 41, "avgResolutionDays": 2, "grosMapped": 27, "grosPendingOver100Beyond21d": 0, "activeGros": 28, "resolvedAfterDedup": 3531, "feedbackResolved": 61, "feedbackTotal": 659, "urgentBF": 3, "urgentReceipts": 26, "urgentResolved": 27, "othersCategory": 75 },
+      "indicators": { "atrWithin21dPct": 77.94, "appealsRedressed30dPct": 90.69, "corruptionRedressalPct": 100.00, "avgDisposalDays": 2, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 14.61, "feedbackResolvedPct": 9.26, "urgentResolutionPct": 93.10, "othersCategoryPct": 2.19, "grievancesPerGro": 126.78, "activeGrosPct": 103.70 },
+      "scores": { "atrWithin21d": 0.78, "appealsRedressed30d": 0.91, "corruptionRedressal": 1.00, "avgDisposalTime": 0.90, "groPendencyOver100": 1.000, "appealsFiled": 0.85, "feedbackResolved": 0.09, "urgentResolution": 0.93, "categorisationAdequacy": 0.98, "grievancesPerGroNorm": 0.17, "activeGros": 1.04 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-commerce": {
+      "group": "B", "graiRank": 13, "graiScore": 0.661,
+      "dimensions": { "efficiency": 0.278, "feedback": 0.164, "domain": 0.135, "orgCommitment": 0.085 },
+      "raw": { "broughtForward": 91, "receipts": 420, "resolvedWithinTimeline": 331, "resolvedWithAtrWithinTimeline": 234, "appealsBroughtForward": 44, "appealsReceipts": 17, "appealsResolved30d": 18, "corruptionBF": 1, "corruptionReceipts": 4, "corruptionResolved": 5, "avgResolutionDays": 7, "grosMapped": 82, "grosPendingOver100Beyond21d": 0, "activeGros": 65, "resolvedAfterDedup": 362, "feedbackResolved": 4, "feedbackTotal": 28, "urgentBF": 4, "urgentReceipts": 2, "urgentResolved": 5, "othersCategory": 3 },
+      "indicators": { "atrWithin21dPct": 45.79, "appealsRedressed30dPct": 29.51, "corruptionRedressalPct": 100.00, "avgDisposalDays": 7, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 4.70, "feedbackResolvedPct": 14.29, "urgentResolutionPct": 83.33, "othersCategoryPct": 0.71, "grievancesPerGro": 5.12, "activeGrosPct": 79.27 },
+      "scores": { "atrWithin21d": 0.46, "appealsRedressed30d": 0.30, "corruptionRedressal": 1.00, "avgDisposalTime": 0.67, "groPendencyOver100": 1.000, "appealsFiled": 0.95, "feedbackResolved": 0.14, "urgentResolution": 0.83, "categorisationAdequacy": 0.99, "grievancesPerGroNorm": 0.97, "activeGros": 0.79 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-chemicals-and-petrochemicals": {
+      "group": "B", "graiRank": 30, "graiScore": 0.571,
+      "dimensions": { "efficiency": 0.158, "feedback": 0.177, "domain": 0.149, "orgCommitment": 0.087 },
+      "raw": { "broughtForward": 3, "receipts": 107, "resolvedWithinTimeline": 106, "resolvedWithAtrWithinTimeline": 27, "appealsBroughtForward": 0, "appealsReceipts": 2, "appealsResolved30d": 0, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 2, "grosMapped": 12, "grosPendingOver100Beyond21d": 0, "activeGros": 10, "resolvedAfterDedup": 106, "feedbackResolved": 1, "feedbackTotal": 5, "urgentBF": 0, "urgentReceipts": 0, "urgentResolved": 0, "othersCategory": 1 },
+      "indicators": { "atrWithin21dPct": 24.55, "appealsRedressed30dPct": 0.00, "corruptionRedressalPct": 0.00, "avgDisposalDays": 2, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 1.89, "feedbackResolvedPct": 20.00, "urgentResolutionPct": 100.00, "othersCategoryPct": 0.93, "grievancesPerGro": 8.92, "activeGrosPct": 83.33 },
+      "scores": { "atrWithin21d": 0.25, "appealsRedressed30d": 0.00, "corruptionRedressal": 0.00, "avgDisposalTime": 0.90, "groPendencyOver100": 1.000, "appealsFiled": 0.98, "feedbackResolved": 0.20, "urgentResolution": 1.00, "categorisationAdequacy": 0.99, "grievancesPerGroNorm": 0.94, "activeGros": 0.83 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-food-and-public-distribution": {
+      "group": "A", "graiRank": 23, "graiScore": 0.603,
+      "dimensions": { "efficiency": 0.224, "feedback": 0.206, "domain": 0.130, "orgCommitment": 0.042 },
+      "raw": { "broughtForward": 2004, "receipts": 1901, "resolvedWithinTimeline": 1519, "resolvedWithAtrWithinTimeline": 1414, "appealsBroughtForward": 453, "appealsReceipts": 261, "appealsResolved30d": 457, "corruptionBF": 64, "corruptionReceipts": 48, "corruptionResolved": 67, "avgResolutionDays": 62, "grosMapped": 2053, "grosPendingOver100Beyond21d": 0, "activeGros": 367, "resolvedAfterDedup": 2663, "feedbackResolved": 214, "feedbackTotal": 451, "urgentBF": 4, "urgentReceipts": 5, "urgentResolved": 7, "othersCategory": 2 },
+      "indicators": { "atrWithin21dPct": 36.21, "appealsRedressed30dPct": 64.01, "corruptionRedressalPct": 59.82, "avgDisposalDays": 62, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 9.80, "feedbackResolvedPct": 47.45, "urgentResolutionPct": 77.78, "othersCategoryPct": 0.11, "grievancesPerGro": 0.93, "activeGrosPct": 17.88 },
+      "scores": { "atrWithin21d": 0.36, "appealsRedressed30d": 0.64, "corruptionRedressal": 0.60, "avgDisposalTime": null, "groPendencyOver100": 1.000, "appealsFiled": 0.90, "feedbackResolved": 0.47, "urgentResolution": 0.78, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 1.00, "activeGros": 0.18 },
+      "notes": { "avgTimeOver21Days": true, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-fertilizers": {
+      "group": "B", "graiRank": 17, "graiScore": 0.629,
+      "dimensions": { "efficiency": 0.227, "feedback": 0.193, "domain": 0.136, "orgCommitment": 0.073 },
+      "raw": { "broughtForward": 23, "receipts": 118, "resolvedWithinTimeline": 80, "resolvedWithAtrWithinTimeline": 35, "appealsBroughtForward": 8, "appealsReceipts": 4, "appealsResolved30d": 5, "corruptionBF": 7, "corruptionReceipts": 26, "corruptionResolved": 25, "avgResolutionDays": 7, "grosMapped": 39, "grosPendingOver100Beyond21d": 0, "activeGros": 24, "resolvedAfterDedup": 89, "feedbackResolved": 3, "feedbackTotal": 9, "urgentBF": 0, "urgentReceipts": 2, "urgentResolved": 1, "othersCategory": 27 },
+      "indicators": { "atrWithin21dPct": 24.82, "appealsRedressed30dPct": 41.67, "corruptionRedressalPct": 75.76, "avgDisposalDays": 7, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 4.49, "feedbackResolvedPct": 33.33, "urgentResolutionPct": 100.00, "othersCategoryPct": 22.88, "grievancesPerGro": 3.03, "activeGrosPct": 61.54 },
+      "scores": { "atrWithin21d": 0.25, "appealsRedressed30d": 0.42, "corruptionRedressal": 0.76, "avgDisposalTime": 0.67, "groPendencyOver100": 1.000, "appealsFiled": 0.96, "feedbackResolved": 0.33, "urgentResolution": 1.00, "categorisationAdequacy": 0.77, "grievancesPerGroNorm": 0.98, "activeGros": 0.62 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-for-promotion-of-industry-and-internal-trade": {
+      "group": "B", "graiRank": 5, "graiScore": 0.715,
+      "dimensions": { "efficiency": 0.290, "feedback": 0.197, "domain": 0.150, "orgCommitment": 0.078 },
+      "raw": { "broughtForward": 112, "receipts": 277, "resolvedWithinTimeline": 262, "resolvedWithAtrWithinTimeline": 173, "appealsBroughtForward": 18, "appealsReceipts": 13, "appealsResolved30d": 18, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 9, "grosMapped": 78, "grosPendingOver100Beyond21d": 0, "activeGros": 54, "resolvedAfterDedup": 298, "feedbackResolved": 9, "feedbackTotal": 25, "urgentBF": 2, "urgentReceipts": 1, "urgentResolved": 3, "othersCategory": 2 },
+      "indicators": { "atrWithin21dPct": 44.47, "appealsRedressed30dPct": 58.06, "corruptionRedressalPct": 100.00, "avgDisposalDays": 9, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 4.36, "feedbackResolvedPct": 36.00, "urgentResolutionPct": 100.00, "othersCategoryPct": 0.72, "grievancesPerGro": 3.55, "activeGrosPct": 69.23 },
+      "scores": { "atrWithin21d": 0.44, "appealsRedressed30d": 0.58, "corruptionRedressal": 1.00, "avgDisposalTime": 0.57, "groPendencyOver100": 1.000, "appealsFiled": 0.96, "feedbackResolved": 0.36, "urgentResolution": 1.00, "categorisationAdequacy": 0.99, "grievancesPerGroNorm": 0.98, "activeGros": 0.69 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-land-resources": {
+      "group": "A", "graiRank": 17, "graiScore": 0.620,
+      "dimensions": { "efficiency": 0.258, "feedback": 0.150, "domain": 0.150, "orgCommitment": 0.062 },
+      "raw": { "broughtForward": 28, "receipts": 824, "resolvedWithinTimeline": 818, "resolvedWithAtrWithinTimeline": 54, "appealsBroughtForward": 1, "appealsReceipts": 0, "appealsResolved30d": 1, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 1, "grosMapped": 8, "grosPendingOver100Beyond21d": 0, "activeGros": 6, "resolvedAfterDedup": 825, "feedbackResolved": 0, "feedbackTotal": 1, "urgentBF": 0, "urgentReceipts": 8, "urgentResolved": 8, "othersCategory": 0 },
+      "indicators": { "atrWithin21dPct": 6.34, "appealsRedressed30dPct": 100.00, "corruptionRedressalPct": 100.00, "avgDisposalDays": 1, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 0.00, "feedbackResolvedPct": 0.00, "urgentResolutionPct": 100.00, "othersCategoryPct": 0.00, "grievancesPerGro": 103.00, "activeGrosPct": 75.00 },
+      "scores": { "atrWithin21d": 0.06, "appealsRedressed30d": 1.00, "corruptionRedressal": 1.00, "avgDisposalTime": 0.95, "groPendencyOver100": 1.000, "appealsFiled": 1.00, "feedbackResolved": 0.00, "urgentResolution": 1.00, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.32, "activeGros": 0.75 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-rural-development": {
+      "group": "A", "graiRank": 40, "graiScore": 0.507,
+      "dimensions": { "efficiency": 0.193, "feedback": 0.161, "domain": 0.108, "orgCommitment": 0.045 },
+      "raw": { "broughtForward": 502, "receipts": 3726, "resolvedWithinTimeline": 1537, "resolvedWithAtrWithinTimeline": 804, "appealsBroughtForward": 168, "appealsReceipts": 154, "appealsResolved30d": 129, "corruptionBF": 42, "corruptionReceipts": 42, "corruptionResolved": 48, "avgResolutionDays": 11, "grosMapped": 1826, "grosPendingOver100Beyond21d": 0, "activeGros": 391, "resolvedAfterDedup": 1777, "feedbackResolved": 40, "feedbackTotal": 251, "urgentBF": 6, "urgentReceipts": 35, "urgentResolved": 22, "othersCategory": 2 },
+      "indicators": { "atrWithin21dPct": 19.02, "appealsRedressed30dPct": 40.06, "corruptionRedressalPct": 57.14, "avgDisposalDays": 11, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 8.67, "feedbackResolvedPct": 15.94, "urgentResolutionPct": 53.66, "othersCategoryPct": 0.05, "grievancesPerGro": 2.04, "activeGrosPct": 21.41 },
+      "scores": { "atrWithin21d": 0.19, "appealsRedressed30d": 0.40, "corruptionRedressal": 0.57, "avgDisposalTime": 0.48, "groPendencyOver100": 1.000, "appealsFiled": 0.91, "feedbackResolved": 0.16, "urgentResolution": 0.54, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.99, "activeGros": 0.21 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-school-education-and-literacy": {
+      "group": "A", "graiRank": 19, "graiScore": 0.611,
+      "dimensions": { "efficiency": 0.266, "feedback": 0.147, "domain": 0.125, "orgCommitment": 0.072 },
+      "raw": { "broughtForward": 1407, "receipts": 3084, "resolvedWithinTimeline": 2349, "resolvedWithAtrWithinTimeline": 2025, "appealsBroughtForward": 603, "appealsReceipts": 527, "appealsResolved30d": 608, "corruptionBF": 20, "corruptionReceipts": 34, "corruptionResolved": 45, "avgResolutionDays": 14, "grosMapped": 202, "grosPendingOver100Beyond21d": 0, "activeGros": 131, "resolvedAfterDedup": 3108, "feedbackResolved": 107, "feedbackTotal": 702, "urgentBF": 15, "urgentReceipts": 51, "urgentResolved": 48, "othersCategory": 12 },
+      "indicators": { "atrWithin21dPct": 45.09, "appealsRedressed30dPct": 53.81, "corruptionRedressalPct": 83.33, "avgDisposalDays": 14, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 16.96, "feedbackResolvedPct": 15.24, "urgentResolutionPct": 72.73, "othersCategoryPct": 0.39, "grievancesPerGro": 15.27, "activeGrosPct": 64.85 },
+      "scores": { "atrWithin21d": 0.45, "appealsRedressed30d": 0.54, "corruptionRedressal": 0.83, "avgDisposalTime": 0.33, "groPendencyOver100": 1.000, "appealsFiled": 0.83, "feedbackResolved": 0.15, "urgentResolution": 0.73, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.90, "activeGros": 0.65 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-telecommunications": {
+      "group": "A", "graiRank": 2, "graiScore": 0.775,
+      "dimensions": { "efficiency": 0.396, "feedback": 0.135, "domain": 0.150, "orgCommitment": 0.094 },
+      "raw": { "broughtForward": 946, "receipts": 7584, "resolvedWithinTimeline": 7648, "resolvedWithAtrWithinTimeline": 7477, "appealsBroughtForward": 175, "appealsReceipts": 1719, "appealsResolved30d": 1692, "corruptionBF": 6, "corruptionReceipts": 101, "corruptionResolved": 97, "avgResolutionDays": 7, "grosMapped": 718, "grosPendingOver100Beyond21d": 0, "activeGros": 676, "resolvedAfterDedup": 7681, "feedbackResolved": 276, "feedbackTotal": 2230, "urgentBF": 0, "urgentReceipts": 47, "urgentResolved": 47, "othersCategory": 3 },
+      "indicators": { "atrWithin21dPct": 87.66, "appealsRedressed30dPct": 89.33, "corruptionRedressalPct": 90.65, "avgDisposalDays": 7, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 22.38, "feedbackResolvedPct": 12.38, "urgentResolutionPct": 100.00, "othersCategoryPct": 0.04, "grievancesPerGro": 10.56, "activeGrosPct": 94.15 },
+      "scores": { "atrWithin21d": 0.88, "appealsRedressed30d": 0.89, "corruptionRedressal": 0.91, "avgDisposalTime": 0.67, "groPendencyOver100": 1.000, "appealsFiled": 0.78, "feedbackResolved": 0.12, "urgentResolution": 1.00, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.93, "activeGros": 0.94 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "niti-aayog": {
+      "group": "B", "graiRank": 41, "graiScore": 0.512,
+      "dimensions": { "efficiency": 0.177, "feedback": 0.149, "domain": 0.150, "orgCommitment": 0.037 },
+      "raw": { "broughtForward": 11, "receipts": 289, "resolvedWithinTimeline": 280, "resolvedWithAtrWithinTimeline": 48, "appealsBroughtForward": 1, "appealsReceipts": 1, "appealsResolved30d": 1, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 1, "grosMapped": 67, "grosPendingOver100Beyond21d": 0, "activeGros": 7, "resolvedAfterDedup": 287, "feedbackResolved": 0, "feedbackTotal": 2, "urgentBF": 0, "urgentReceipts": 8, "urgentResolved": 8, "othersCategory": 2 },
+      "indicators": { "atrWithin21dPct": 16.00, "appealsRedressed30dPct": 50.00, "corruptionRedressalPct": 0.00, "avgDisposalDays": 1, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 0.35, "feedbackResolvedPct": 0.00, "urgentResolutionPct": 100.00, "othersCategoryPct": 0.69, "grievancesPerGro": 4.31, "activeGrosPct": 10.45 },
+      "scores": { "atrWithin21d": 0.16, "appealsRedressed30d": 0.50, "corruptionRedressal": 0.00, "avgDisposalTime": 0.95, "groPendencyOver100": 1.000, "appealsFiled": 1.00, "feedbackResolved": 0.00, "urgentResolution": 1.00, "categorisationAdequacy": 0.99, "grievancesPerGroNorm": 0.97, "activeGros": 0.10 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-public-enterprises": {
+      "group": "B", "graiRank": 46, "graiScore": 0.459,
+      "dimensions": { "efficiency": 0.124, "feedback": 0.150, "domain": 0.150, "orgCommitment": 0.035 },
+      "raw": { "broughtForward": 36, "receipts": 70, "resolvedWithinTimeline": 73, "resolvedWithAtrWithinTimeline": 17, "appealsBroughtForward": 8, "appealsReceipts": 0, "appealsResolved30d": 0, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 10, "grosMapped": 11, "grosPendingOver100Beyond21d": 0, "activeGros": 1, "resolvedAfterDedup": 85, "feedbackResolved": 0, "feedbackTotal": 3, "urgentBF": 0, "urgentReceipts": 4, "urgentResolved": 4, "othersCategory": 0 },
+      "indicators": { "atrWithin21dPct": 16.04, "appealsRedressed30dPct": 0.00, "corruptionRedressalPct": 0.00, "avgDisposalDays": 10, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 0.00, "feedbackResolvedPct": 0.00, "urgentResolutionPct": 100.00, "othersCategoryPct": 0.00, "grievancesPerGro": 6.36, "activeGrosPct": 9.09 },
+      "scores": { "atrWithin21d": 0.16, "appealsRedressed30d": 0.00, "corruptionRedressal": 0.00, "avgDisposalTime": 0.52, "groPendencyOver100": 1.000, "appealsFiled": 1.00, "feedbackResolved": 0.00, "urgentResolution": 1.00, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.96, "activeGros": 0.09 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-higher-education": {
+      "group": "A", "graiRank": 37, "graiScore": 0.529,
+      "dimensions": { "efficiency": 0.208, "feedback": 0.156, "domain": 0.096, "orgCommitment": 0.069 },
+      "raw": { "broughtForward": 2538, "receipts": 4393, "resolvedWithinTimeline": 2774, "resolvedWithAtrWithinTimeline": 1777, "appealsBroughtForward": 1125, "appealsReceipts": 480, "appealsResolved30d": 311, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 17, "grosMapped": 442, "grosPendingOver100Beyond21d": 2, "activeGros": 256, "resolvedAfterDedup": 3738, "feedbackResolved": 112, "feedbackTotal": 673, "urgentBF": 54, "urgentReceipts": 54, "urgentResolved": 44, "othersCategory": 14 },
+      "indicators": { "atrWithin21dPct": 25.64, "appealsRedressed30dPct": 19.38, "corruptionRedressalPct": 100.00, "avgDisposalDays": 17, "groPendencyOver100Pct": 0.45, "appealsFiledPct": 12.84, "feedbackResolvedPct": 16.64, "urgentResolutionPct": 40.74, "othersCategoryPct": 0.32, "grievancesPerGro": 9.94, "activeGrosPct": 57.92 },
+      "scores": { "atrWithin21d": 0.26, "appealsRedressed30d": 0.19, "corruptionRedressal": 1.00, "avgDisposalTime": 0.19, "groPendencyOver100": 0.995, "appealsFiled": 0.87, "feedbackResolved": 0.17, "urgentResolution": 0.41, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.94, "activeGros": 0.58 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-sports": {
+      "group": "B", "graiRank": 34, "graiScore": 0.544,
+      "dimensions": { "efficiency": 0.172, "feedback": 0.156, "domain": 0.150, "orgCommitment": 0.066 },
+      "raw": { "broughtForward": 97, "receipts": 222, "resolvedWithinTimeline": 124, "resolvedWithAtrWithinTimeline": 124, "appealsBroughtForward": 10, "appealsReceipts": 17, "appealsResolved30d": 6, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 16, "grosMapped": 51, "grosPendingOver100Beyond21d": 0, "activeGros": 27, "resolvedAfterDedup": 158, "feedbackResolved": 3, "feedbackTotal": 20, "urgentBF": 0, "urgentReceipts": 1, "urgentResolved": 1, "othersCategory": 1 },
+      "indicators": { "atrWithin21dPct": 38.87, "appealsRedressed30dPct": 22.22, "corruptionRedressalPct": 0.00, "avgDisposalDays": 16, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 10.76, "feedbackResolvedPct": 15.00, "urgentResolutionPct": 100.00, "othersCategoryPct": 0.45, "grievancesPerGro": 4.35, "activeGrosPct": 52.94 },
+      "scores": { "atrWithin21d": 0.39, "appealsRedressed30d": 0.22, "corruptionRedressal": 0.00, "avgDisposalTime": 0.24, "groPendencyOver100": 1.000, "appealsFiled": 0.89, "feedbackResolved": 0.15, "urgentResolution": 1.00, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.97, "activeGros": 0.53 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "legislative-department": {
+      "group": "B", "graiRank": 42, "graiScore": 0.505,
+      "dimensions": { "efficiency": 0.195, "feedback": 0.147, "domain": 0.105, "orgCommitment": 0.058 },
+      "raw": { "broughtForward": 20, "receipts": 160, "resolvedWithinTimeline": 149, "resolvedWithAtrWithinTimeline": 83, "appealsBroughtForward": 261, "appealsReceipts": 17, "appealsResolved30d": 0, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 5, "grosMapped": 34, "grosPendingOver100Beyond21d": 0, "activeGros": 14, "resolvedAfterDedup": 149, "feedbackResolved": 2, "feedbackTotal": 21, "urgentBF": 0, "urgentReceipts": 6, "urgentResolved": 3, "othersCategory": 0 },
+      "indicators": { "atrWithin21dPct": 46.11, "appealsRedressed30dPct": 0.00, "corruptionRedressalPct": 0.00, "avgDisposalDays": 5, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 11.41, "feedbackResolvedPct": 9.52, "urgentResolutionPct": 50.00, "othersCategoryPct": 0.00, "grievancesPerGro": 4.71, "activeGrosPct": 41.18 },
+      "scores": { "atrWithin21d": 0.46, "appealsRedressed30d": 0.00, "corruptionRedressal": 0.00, "avgDisposalTime": 0.76, "groPendencyOver100": 1.000, "appealsFiled": 0.89, "feedbackResolved": 0.10, "urgentResolution": 0.50, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.97, "activeGros": 0.41 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-youth-affairs": {
+      "group": "B", "graiRank": 43, "graiScore": 0.504,
+      "dimensions": { "efficiency": 0.132, "feedback": 0.162, "domain": 0.120, "orgCommitment": 0.091 },
+      "raw": { "broughtForward": 83, "receipts": 133, "resolvedWithinTimeline": 92, "resolvedWithAtrWithinTimeline": 32, "appealsBroughtForward": 5, "appealsReceipts": 14, "appealsResolved30d": 9, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 20, "grosMapped": 19, "grosPendingOver100Beyond21d": 0, "activeGros": 17, "resolvedAfterDedup": 157, "feedbackResolved": 3, "feedbackTotal": 18, "urgentBF": 1, "urgentReceipts": 2, "urgentResolved": 2, "othersCategory": 1 },
+      "indicators": { "atrWithin21dPct": 14.81, "appealsRedressed30dPct": 47.37, "corruptionRedressalPct": 0.00, "avgDisposalDays": 20, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 8.92, "feedbackResolvedPct": 16.67, "urgentResolutionPct": 66.67, "othersCategoryPct": 0.75, "grievancesPerGro": 7.00, "activeGrosPct": 89.47 },
+      "scores": { "atrWithin21d": 0.15, "appealsRedressed30d": 0.47, "corruptionRedressal": 0.00, "avgDisposalTime": 0.05, "groPendencyOver100": 1.000, "appealsFiled": 0.91, "feedbackResolved": 0.17, "urgentResolution": 0.67, "categorisationAdequacy": 0.99, "grievancesPerGroNorm": 0.96, "activeGros": 0.89 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "unique-identification-authority-of-india": {
+      "group": "A", "graiRank": 22, "graiScore": 0.607,
+      "dimensions": { "efficiency": 0.248, "feedback": 0.185, "domain": 0.116, "orgCommitment": 0.058 },
+      "raw": { "broughtForward": 2388, "receipts": 6227, "resolvedWithinTimeline": 4839, "resolvedWithAtrWithinTimeline": 4785, "appealsBroughtForward": 445, "appealsReceipts": 780, "appealsResolved30d": 912, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 12, "grosMapped": 41, "grosPendingOver100Beyond21d": 1, "activeGros": 34, "resolvedAfterDedup": 5787, "feedbackResolved": 519, "feedbackTotal": 1422, "urgentBF": 4, "urgentReceipts": 12, "urgentResolved": 10, "othersCategory": 0 },
+      "indicators": { "atrWithin21dPct": 55.54, "appealsRedressed30dPct": 74.45, "corruptionRedressalPct": 0.00, "avgDisposalDays": 12, "groPendencyOver100Pct": 2.44, "appealsFiledPct": 13.48, "feedbackResolvedPct": 36.50, "urgentResolutionPct": 62.50, "othersCategoryPct": 0.00, "grievancesPerGro": 151.88, "activeGrosPct": 82.93 },
+      "scores": { "atrWithin21d": 0.56, "appealsRedressed30d": 0.74, "corruptionRedressal": 0.00, "avgDisposalTime": 0.43, "groPendencyOver100": 0.976, "appealsFiled": 0.87, "feedbackResolved": 0.36, "urgentResolution": 0.63, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.00, "activeGros": 0.83 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-ayush": {
+      "group": "B", "graiRank": 6, "graiScore": 0.703,
+      "dimensions": { "efficiency": 0.326, "feedback": 0.145, "domain": 0.149, "orgCommitment": 0.083 },
+      "raw": { "broughtForward": 42, "receipts": 285, "resolvedWithinTimeline": 280, "resolvedWithAtrWithinTimeline": 169, "appealsBroughtForward": 14, "appealsReceipts": 44, "appealsResolved30d": 45, "corruptionBF": 2, "corruptionReceipts": 4, "corruptionResolved": 6, "avgResolutionDays": 5, "grosMapped": 47, "grosPendingOver100Beyond21d": 0, "activeGros": 36, "resolvedAfterDedup": 282, "feedbackResolved": 7, "feedbackTotal": 57, "urgentBF": 2, "urgentReceipts": 4, "urgentResolved": 6, "othersCategory": 4 },
+      "indicators": { "atrWithin21dPct": 51.68, "appealsRedressed30dPct": 77.59, "corruptionRedressalPct": 100.00, "avgDisposalDays": 5, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 15.60, "feedbackResolvedPct": 12.28, "urgentResolutionPct": 100.00, "othersCategoryPct": 1.40, "grievancesPerGro": 6.06, "activeGrosPct": 76.60 },
+      "scores": { "atrWithin21d": 0.52, "appealsRedressed30d": 0.78, "corruptionRedressal": 1.00, "avgDisposalTime": 0.76, "groPendencyOver100": 1.000, "appealsFiled": 0.84, "feedbackResolved": 0.12, "urgentResolution": 1.00, "categorisationAdequacy": 0.99, "grievancesPerGroNorm": 0.96, "activeGros": 0.77 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-corporate-affairs": {
+      "group": "A", "graiRank": 20, "graiScore": 0.610,
+      "dimensions": { "efficiency": 0.273, "feedback": 0.128, "domain": 0.123, "orgCommitment": 0.086 },
+      "raw": { "broughtForward": 676, "receipts": 1397, "resolvedWithinTimeline": 1273, "resolvedWithAtrWithinTimeline": 1078, "appealsBroughtForward": 664, "appealsReceipts": 373, "appealsResolved30d": 245, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 13, "grosMapped": 106, "grosPendingOver100Beyond21d": 0, "activeGros": 88, "resolvedAfterDedup": 1464, "feedbackResolved": 51, "feedbackTotal": 480, "urgentBF": 3, "urgentReceipts": 28, "urgentResolved": 25, "othersCategory": 217 },
+      "indicators": { "atrWithin21dPct": 52.00, "appealsRedressed30dPct": 23.63, "corruptionRedressalPct": 100.00, "avgDisposalDays": 13, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 25.48, "feedbackResolvedPct": 10.62, "urgentResolutionPct": 80.65, "othersCategoryPct": 15.53, "grievancesPerGro": 13.18, "activeGrosPct": 83.02 },
+      "scores": { "atrWithin21d": 0.52, "appealsRedressed30d": 0.24, "corruptionRedressal": 1.00, "avgDisposalTime": 0.38, "groPendencyOver100": 1.000, "appealsFiled": 0.75, "feedbackResolved": 0.11, "urgentResolution": 0.81, "categorisationAdequacy": 0.84, "grievancesPerGroNorm": 0.92, "activeGros": 0.83 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-drinking-water-and-sanitation": {
+      "group": "A", "graiRank": 28, "graiScore": 0.593,
+      "dimensions": { "efficiency": 0.287, "feedback": 0.148, "domain": 0.108, "orgCommitment": 0.051 },
+      "raw": { "broughtForward": 682, "receipts": 1336, "resolvedWithinTimeline": 1090, "resolvedWithAtrWithinTimeline": 804, "appealsBroughtForward": 69, "appealsReceipts": 221, "appealsResolved30d": 250, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 15, "grosMapped": 470, "grosPendingOver100Beyond21d": 0, "activeGros": 142, "resolvedAfterDedup": 1401, "feedbackResolved": 44, "feedbackTotal": 310, "urgentBF": 12, "urgentReceipts": 18, "urgentResolved": 16, "othersCategory": 10 },
+      "indicators": { "atrWithin21dPct": 39.84, "appealsRedressed30dPct": 86.21, "corruptionRedressalPct": 100.00, "avgDisposalDays": 15, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 15.77, "feedbackResolvedPct": 14.19, "urgentResolutionPct": 53.33, "othersCategoryPct": 0.75, "grievancesPerGro": 2.84, "activeGrosPct": 30.21 },
+      "scores": { "atrWithin21d": 0.40, "appealsRedressed30d": 0.86, "corruptionRedressal": 1.00, "avgDisposalTime": 0.29, "groPendencyOver100": 1.000, "appealsFiled": 0.84, "feedbackResolved": 0.14, "urgentResolution": 0.53, "categorisationAdequacy": 0.99, "grievancesPerGroNorm": 0.98, "activeGros": 0.30 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-food-processing-industries": {
+      "group": "B", "graiRank": 35, "graiScore": 0.544,
+      "dimensions": { "efficiency": 0.233, "feedback": 0.141, "domain": 0.123, "orgCommitment": 0.047 },
+      "raw": { "broughtForward": 13, "receipts": 55, "resolvedWithinTimeline": 43, "resolvedWithAtrWithinTimeline": 23, "appealsBroughtForward": 1, "appealsReceipts": 3, "appealsResolved30d": 0, "corruptionBF": 1, "corruptionReceipts": 0, "corruptionResolved": 1, "avgResolutionDays": 7, "grosMapped": 32, "grosPendingOver100Beyond21d": 0, "activeGros": 8, "resolvedAfterDedup": 49, "feedbackResolved": 0, "feedbackTotal": 3, "urgentBF": 0, "urgentReceipts": 1, "urgentResolved": 1, "othersCategory": 25 },
+      "indicators": { "atrWithin21dPct": 33.82, "appealsRedressed30dPct": 0.00, "corruptionRedressalPct": 100.00, "avgDisposalDays": 7, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 6.12, "feedbackResolvedPct": 0.00, "urgentResolutionPct": 100.00, "othersCategoryPct": 45.45, "grievancesPerGro": 1.72, "activeGrosPct": 25.00 },
+      "scores": { "atrWithin21d": 0.34, "appealsRedressed30d": 0.00, "corruptionRedressal": 1.00, "avgDisposalTime": 0.67, "groPendencyOver100": 1.000, "appealsFiled": 0.94, "feedbackResolved": 0.00, "urgentResolution": 1.00, "categorisationAdequacy": 0.55, "grievancesPerGroNorm": 0.99, "activeGros": 0.25 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-development-of-north-eastern-region": {
+      "group": "B", "graiRank": 1, "graiScore": 0.850,
+      "dimensions": { "efficiency": 0.348, "feedback": 0.300, "domain": 0.150, "orgCommitment": 0.052 },
+      "raw": { "broughtForward": 0, "receipts": 19, "resolvedWithinTimeline": 19, "resolvedWithAtrWithinTimeline": 16, "appealsBroughtForward": 0, "appealsReceipts": 0, "appealsResolved30d": 0, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 1, "grosMapped": 16, "grosPendingOver100Beyond21d": 0, "activeGros": 5, "resolvedAfterDedup": 19, "feedbackResolved": 0, "feedbackTotal": 0, "urgentBF": 0, "urgentReceipts": 1, "urgentResolved": 1, "othersCategory": 0 },
+      "indicators": { "atrWithin21dPct": 84.21, "appealsRedressed30dPct": 100.00, "corruptionRedressalPct": 0.00, "avgDisposalDays": 1, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 0.00, "feedbackResolvedPct": null, "urgentResolutionPct": 100.00, "othersCategoryPct": 0.00, "grievancesPerGro": 1.19, "activeGrosPct": 31.25 },
+      "scores": { "atrWithin21d": 0.84, "appealsRedressed30d": 1.00, "corruptionRedressal": 0.00, "avgDisposalTime": 0.95, "groPendencyOver100": 1.000, "appealsFiled": 1.00, "feedbackResolved": null, "urgentResolution": 1.00, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 1.00, "activeGros": 0.31 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": true, "noAppeals": false }
+    },
+    "ministry-of-skill-development-and-entrepreneurship": {
+      "group": "B", "graiRank": 21, "graiScore": 0.611,
+      "dimensions": { "efficiency": 0.250, "feedback": 0.160, "domain": 0.150, "orgCommitment": 0.052 },
+      "raw": { "broughtForward": 92, "receipts": 375, "resolvedWithinTimeline": 304, "resolvedWithAtrWithinTimeline": 167, "appealsBroughtForward": 77, "appealsReceipts": 27, "appealsResolved30d": 22, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 8, "grosMapped": 64, "grosPendingOver100Beyond21d": 0, "activeGros": 21, "resolvedAfterDedup": 338, "feedbackResolved": 5, "feedbackTotal": 34, "urgentBF": 1, "urgentReceipts": 3, "urgentResolved": 4, "othersCategory": 1 },
+      "indicators": { "atrWithin21dPct": 35.76, "appealsRedressed30dPct": 21.15, "corruptionRedressalPct": 100.00, "avgDisposalDays": 8, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 7.99, "feedbackResolvedPct": 14.71, "urgentResolutionPct": 100.00, "othersCategoryPct": 0.27, "grievancesPerGro": 5.86, "activeGrosPct": 32.81 },
+      "scores": { "atrWithin21d": 0.36, "appealsRedressed30d": 0.21, "corruptionRedressal": 1.00, "avgDisposalTime": 0.62, "groPendencyOver100": 1.000, "appealsFiled": 0.92, "feedbackResolved": 0.15, "urgentResolution": 1.00, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.96, "activeGros": 0.33 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-housing-and-urban-affairs": {
+      "group": "A", "graiRank": 39, "graiScore": 0.520,
+      "dimensions": { "efficiency": 0.194, "feedback": 0.150, "domain": 0.124, "orgCommitment": 0.052 },
+      "raw": { "broughtForward": 1474, "receipts": 3508, "resolvedWithinTimeline": 2580, "resolvedWithAtrWithinTimeline": 1199, "appealsBroughtForward": 684, "appealsReceipts": 339, "appealsResolved30d": 315, "corruptionBF": 31, "corruptionReceipts": 26, "corruptionResolved": 43, "avgResolutionDays": 18, "grosMapped": 1637, "grosPendingOver100Beyond21d": 0, "activeGros": 519, "resolvedAfterDedup": 3444, "feedbackResolved": 46, "feedbackTotal": 461, "urgentBF": 24, "urgentReceipts": 118, "urgentResolved": 101, "othersCategory": 8 },
+      "indicators": { "atrWithin21dPct": 24.07, "appealsRedressed30dPct": 30.79, "corruptionRedressalPct": 75.44, "avgDisposalDays": 18, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 9.84, "feedbackResolvedPct": 9.98, "urgentResolutionPct": 71.13, "othersCategoryPct": 0.23, "grievancesPerGro": 2.14, "activeGrosPct": 31.70 },
+      "scores": { "atrWithin21d": 0.24, "appealsRedressed30d": 0.31, "corruptionRedressal": 0.75, "avgDisposalTime": 0.14, "groPendencyOver100": 1.000, "appealsFiled": 0.90, "feedbackResolved": 0.10, "urgentResolution": 0.71, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.99, "activeGros": 0.32 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-women-and-child-development": {
+      "group": "A", "graiRank": 8, "graiScore": 0.670,
+      "dimensions": { "efficiency": 0.347, "feedback": 0.148, "domain": 0.092, "orgCommitment": 0.083 },
+      "raw": { "broughtForward": 142, "receipts": 947, "resolvedWithinTimeline": 893, "resolvedWithAtrWithinTimeline": 637, "appealsBroughtForward": 63, "appealsReceipts": 104, "appealsResolved30d": 151, "corruptionBF": 0, "corruptionReceipts": 3, "corruptionResolved": 3, "avgResolutionDays": 6, "grosMapped": 36, "grosPendingOver100Beyond21d": 0, "activeGros": 30, "resolvedAfterDedup": 915, "feedbackResolved": 14, "feedbackTotal": 140, "urgentBF": 3, "urgentReceipts": 84, "urgentResolved": 32, "othersCategory": 18 },
+      "indicators": { "atrWithin21dPct": 58.49, "appealsRedressed30dPct": 90.42, "corruptionRedressalPct": 100.00, "avgDisposalDays": 6, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 11.37, "feedbackResolvedPct": 10.00, "urgentResolutionPct": 36.78, "othersCategoryPct": 1.90, "grievancesPerGro": 26.31, "activeGrosPct": 83.33 },
+      "scores": { "atrWithin21d": 0.58, "appealsRedressed30d": 0.90, "corruptionRedressal": 1.00, "avgDisposalTime": 0.71, "groPendencyOver100": 1.000, "appealsFiled": 0.89, "feedbackResolved": 0.10, "urgentResolution": 0.37, "categorisationAdequacy": 0.98, "grievancesPerGroNorm": 0.83, "activeGros": 0.83 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-tourism": {
+      "group": "B", "graiRank": 10, "graiScore": 0.694,
+      "dimensions": { "efficiency": 0.347, "feedback": 0.170, "domain": 0.113, "orgCommitment": 0.063 },
+      "raw": { "broughtForward": 27, "receipts": 266, "resolvedWithinTimeline": 263, "resolvedWithAtrWithinTimeline": 172, "appealsBroughtForward": 2, "appealsReceipts": 22, "appealsResolved30d": 23, "corruptionBF": 2, "corruptionReceipts": 33, "corruptionResolved": 32, "avgResolutionDays": 5, "grosMapped": 68, "grosPendingOver100Beyond21d": 0, "activeGros": 33, "resolvedAfterDedup": 266, "feedbackResolved": 7, "feedbackTotal": 32, "urgentBF": 0, "urgentReceipts": 3, "urgentResolved": 2, "othersCategory": 31 },
+      "indicators": { "atrWithin21dPct": 58.70, "appealsRedressed30dPct": 95.83, "corruptionRedressalPct": 91.43, "avgDisposalDays": 5, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 8.27, "feedbackResolvedPct": 21.88, "urgentResolutionPct": 66.67, "othersCategoryPct": 11.65, "grievancesPerGro": 3.91, "activeGrosPct": 48.53 },
+      "scores": { "atrWithin21d": 0.59, "appealsRedressed30d": 0.96, "corruptionRedressal": 0.91, "avgDisposalTime": 0.76, "groPendencyOver100": 1.000, "appealsFiled": 0.92, "feedbackResolved": 0.22, "urgentResolution": 0.67, "categorisationAdequacy": 0.88, "grievancesPerGroNorm": 0.98, "activeGros": 0.49 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-coal": {
+      "group": "A", "graiRank": 18, "graiScore": 0.619,
+      "dimensions": { "efficiency": 0.366, "feedback": 0.026, "domain": 0.150, "orgCommitment": 0.077 },
+      "raw": { "broughtForward": 155, "receipts": 541, "resolvedWithinTimeline": 514, "resolvedWithAtrWithinTimeline": 513, "appealsBroughtForward": 0, "appealsReceipts": 0, "appealsResolved30d": 0, "corruptionBF": 3, "corruptionReceipts": 2, "corruptionResolved": 5, "avgResolutionDays": 9, "grosMapped": 381, "grosPendingOver100Beyond21d": 1, "activeGros": 259, "resolvedAfterDedup": 532, "feedbackResolved": 21, "feedbackTotal": 121, "urgentBF": 2, "urgentReceipts": 10, "urgentResolved": 12, "othersCategory": 1 },
+      "indicators": { "atrWithin21dPct": 73.71, "appealsRedressed30dPct": null, "corruptionRedressalPct": 100.00, "avgDisposalDays": 9, "groPendencyOver100Pct": 0.26, "appealsFiledPct": 0.00, "feedbackResolvedPct": 17.36, "urgentResolutionPct": 100.00, "othersCategoryPct": 0.18, "grievancesPerGro": 1.42, "activeGrosPct": 67.98 },
+      "scores": { "atrWithin21d": 0.74, "appealsRedressed30d": null, "corruptionRedressal": 1.00, "avgDisposalTime": 0.57, "groPendencyOver100": 0.997, "appealsFiled": null, "feedbackResolved": 0.17, "urgentResolution": 1.00, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.99, "activeGros": 0.68 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": true }
+    },
+    "ministry-of-external-affairs": {
+      "group": "A", "graiRank": 26, "graiScore": 0.598,
+      "dimensions": { "efficiency": 0.292, "feedback": 0.154, "domain": 0.108, "orgCommitment": 0.044 },
+      "raw": { "broughtForward": 927, "receipts": 2247, "resolvedWithinTimeline": 1798, "resolvedWithAtrWithinTimeline": 1741, "appealsBroughtForward": 374, "appealsReceipts": 304, "appealsResolved30d": 268, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 12, "grosMapped": 536, "grosPendingOver100Beyond21d": 0, "activeGros": 111, "resolvedAfterDedup": 2008, "feedbackResolved": 75, "feedbackTotal": 424, "urgentBF": 36, "urgentReceipts": 36, "urgentResolved": 43, "othersCategory": 205 },
+      "indicators": { "atrWithin21dPct": 54.85, "appealsRedressed30dPct": 39.53, "corruptionRedressalPct": 100.00, "avgDisposalDays": 12, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 15.14, "feedbackResolvedPct": 17.69, "urgentResolutionPct": 59.72, "othersCategoryPct": 9.12, "grievancesPerGro": 4.19, "activeGrosPct": 20.71 },
+      "scores": { "atrWithin21d": 0.55, "appealsRedressed30d": 0.40, "corruptionRedressal": 1.00, "avgDisposalTime": 0.43, "groPendencyOver100": 1.000, "appealsFiled": 0.85, "feedbackResolved": 0.18, "urgentResolution": 0.60, "categorisationAdequacy": 0.91, "grievancesPerGroNorm": 0.98, "activeGros": 0.21 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-electronics-and-information-technology": {
+      "group": "A", "graiRank": 9, "graiScore": 0.661,
+      "dimensions": { "efficiency": 0.339, "feedback": 0.162, "domain": 0.115, "orgCommitment": 0.046 },
+      "raw": { "broughtForward": 627, "receipts": 2629, "resolvedWithinTimeline": 2594, "resolvedWithAtrWithinTimeline": 2099, "appealsBroughtForward": 126, "appealsReceipts": 218, "appealsResolved30d": 226, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 7, "grosMapped": 166, "grosPendingOver100Beyond21d": 1, "activeGros": 44, "resolvedAfterDedup": 2686, "feedbackResolved": 47, "feedbackTotal": 295, "urgentBF": 10, "urgentReceipts": 44, "urgentResolved": 33, "othersCategory": 12 },
+      "indicators": { "atrWithin21dPct": 64.47, "appealsRedressed30dPct": 65.70, "corruptionRedressalPct": 100.00, "avgDisposalDays": 7, "groPendencyOver100Pct": 0.60, "appealsFiledPct": 8.12, "feedbackResolvedPct": 15.93, "urgentResolutionPct": 61.11, "othersCategoryPct": 0.46, "grievancesPerGro": 15.84, "activeGrosPct": 26.51 },
+      "scores": { "atrWithin21d": 0.64, "appealsRedressed30d": 0.66, "corruptionRedressal": 1.00, "avgDisposalTime": 0.67, "groPendencyOver100": 0.994, "appealsFiled": 0.92, "feedbackResolved": 0.16, "urgentResolution": 0.61, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.90, "activeGros": 0.27 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-parliamentary-affairs": {
+      "group": "B", "graiRank": 24, "graiScore": 0.595,
+      "dimensions": { "efficiency": 0.197, "feedback": 0.150, "domain": 0.150, "orgCommitment": 0.099 },
+      "raw": { "broughtForward": 1, "receipts": 110, "resolvedWithinTimeline": 101, "resolvedWithAtrWithinTimeline": 27, "appealsBroughtForward": 0, "appealsReceipts": 0, "appealsResolved30d": 0, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 1, "grosMapped": 16, "grosPendingOver100Beyond21d": 0, "activeGros": 16, "resolvedAfterDedup": 102, "feedbackResolved": 0, "feedbackTotal": 0, "urgentBF": 0, "urgentReceipts": 15, "urgentResolved": 15, "othersCategory": 0 },
+      "indicators": { "atrWithin21dPct": 24.32, "appealsRedressed30dPct": null, "corruptionRedressalPct": 0.00, "avgDisposalDays": 1, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 0.00, "feedbackResolvedPct": null, "urgentResolutionPct": 100.00, "othersCategoryPct": 0.00, "grievancesPerGro": 6.88, "activeGrosPct": 100.00 },
+      "scores": { "atrWithin21d": 0.24, "appealsRedressed30d": null, "corruptionRedressal": 0.00, "avgDisposalTime": 0.95, "groPendencyOver100": 1.000, "appealsFiled": null, "feedbackResolved": null, "urgentResolution": 1.00, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.96, "activeGros": 1.00 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": true, "noAppeals": true }
+    },
+    "ministry-of-water-resources-river-development-and-ganga-rejuvenation": {
+      "group": "B", "graiRank": 31, "graiScore": 0.568,
+      "dimensions": { "efficiency": 0.234, "feedback": 0.155, "domain": 0.122, "orgCommitment": 0.056 },
+      "raw": { "broughtForward": 125, "receipts": 483, "resolvedWithinTimeline": 330, "resolvedWithAtrWithinTimeline": 116, "appealsBroughtForward": 24, "appealsReceipts": 25, "appealsResolved30d": 27, "corruptionBF": 3, "corruptionReceipts": 0, "corruptionResolved": 3, "avgResolutionDays": 10, "grosMapped": 167, "grosPendingOver100Beyond21d": 0, "activeGros": 64, "resolvedAfterDedup": 399, "feedbackResolved": 4, "feedbackTotal": 42, "urgentBF": 2, "urgentReceipts": 9, "urgentResolved": 9, "othersCategory": 94 },
+      "indicators": { "atrWithin21dPct": 19.08, "appealsRedressed30dPct": 55.10, "corruptionRedressalPct": 100.00, "avgDisposalDays": 10, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 6.27, "feedbackResolvedPct": 9.52, "urgentResolutionPct": 81.82, "othersCategoryPct": 19.46, "grievancesPerGro": 2.89, "activeGrosPct": 38.32 },
+      "scores": { "atrWithin21d": 0.19, "appealsRedressed30d": 0.55, "corruptionRedressal": 1.00, "avgDisposalTime": 0.52, "groPendencyOver100": 1.000, "appealsFiled": 0.94, "feedbackResolved": 0.10, "urgentResolution": 0.82, "categorisationAdequacy": 0.81, "grievancesPerGroNorm": 0.98, "activeGros": 0.38 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-micro-small-and-medium-enterprises": {
+      "group": "A", "graiRank": 29, "graiScore": 0.592,
+      "dimensions": { "efficiency": 0.238, "feedback": 0.156, "domain": 0.150, "orgCommitment": 0.048 },
+      "raw": { "broughtForward": 312, "receipts": 1498, "resolvedWithinTimeline": 1124, "resolvedWithAtrWithinTimeline": 1031, "appealsBroughtForward": 195, "appealsReceipts": 54, "appealsResolved30d": 33, "corruptionBF": 2, "corruptionReceipts": 4, "corruptionResolved": 2, "avgResolutionDays": 10, "grosMapped": 191, "grosPendingOver100Beyond21d": 0, "activeGros": 52, "resolvedAfterDedup": 1217, "feedbackResolved": 6, "feedbackTotal": 70, "urgentBF": 1, "urgentReceipts": 2, "urgentResolved": 3, "othersCategory": 3 },
+      "indicators": { "atrWithin21dPct": 56.96, "appealsRedressed30dPct": 13.25, "corruptionRedressalPct": 33.33, "avgDisposalDays": 10, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 4.44, "feedbackResolvedPct": 8.57, "urgentResolutionPct": 100.00, "othersCategoryPct": 0.20, "grievancesPerGro": 7.84, "activeGrosPct": 27.23 },
+      "scores": { "atrWithin21d": 0.57, "appealsRedressed30d": 0.13, "corruptionRedressal": 0.33, "avgDisposalTime": 0.52, "groPendencyOver100": 1.000, "appealsFiled": 0.96, "feedbackResolved": 0.09, "urgentResolution": 1.00, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.95, "activeGros": 0.27 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-civil-aviation": {
+      "group": "A", "graiRank": 10, "graiScore": 0.658,
+      "dimensions": { "efficiency": 0.336, "feedback": 0.139, "domain": 0.125, "orgCommitment": 0.058 },
+      "raw": { "broughtForward": 286, "receipts": 559, "resolvedWithinTimeline": 641, "resolvedWithAtrWithinTimeline": 597, "appealsBroughtForward": 106, "appealsReceipts": 128, "appealsResolved30d": 120, "corruptionBF": 1, "corruptionReceipts": 4, "corruptionResolved": 5, "avgResolutionDays": 10, "grosMapped": 354, "grosPendingOver100Beyond21d": 0, "activeGros": 143, "resolvedAfterDedup": 706, "feedbackResolved": 18, "feedbackTotal": 169, "urgentBF": 3, "urgentReceipts": 15, "urgentResolved": 13, "othersCategory": 2 },
+      "indicators": { "atrWithin21dPct": 70.65, "appealsRedressed30dPct": 51.28, "corruptionRedressalPct": 100.00, "avgDisposalDays": 10, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 18.13, "feedbackResolvedPct": 10.65, "urgentResolutionPct": 72.22, "othersCategoryPct": 0.36, "grievancesPerGro": 1.58, "activeGrosPct": 40.40 },
+      "scores": { "atrWithin21d": 0.71, "appealsRedressed30d": 0.51, "corruptionRedressal": 1.00, "avgDisposalTime": 0.52, "groPendencyOver100": 1.000, "appealsFiled": 0.82, "feedbackResolved": 0.11, "urgentResolution": 0.72, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.99, "activeGros": 0.40 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-cooperation": {
+      "group": "A", "graiRank": 34, "graiScore": 0.542,
+      "dimensions": { "efficiency": 0.273, "feedback": 0.122, "domain": 0.092, "orgCommitment": 0.055 },
+      "raw": { "broughtForward": 214, "receipts": 1045, "resolvedWithinTimeline": 845, "resolvedWithAtrWithinTimeline": 734, "appealsBroughtForward": 51, "appealsReceipts": 176, "appealsResolved30d": 208, "corruptionBF": 5, "corruptionReceipts": 11, "corruptionResolved": 0, "avgResolutionDays": 9, "grosMapped": 23, "grosPendingOver100Beyond21d": 0, "activeGros": 11, "resolvedAfterDedup": 877, "feedbackResolved": 3, "feedbackTotal": 228, "urgentBF": 1, "urgentReceipts": 3, "urgentResolved": 2, "othersCategory": 222 },
+      "indicators": { "atrWithin21dPct": 58.30, "appealsRedressed30dPct": 91.63, "corruptionRedressalPct": 0.00, "avgDisposalDays": 9, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 20.07, "feedbackResolvedPct": 1.32, "urgentResolutionPct": 50.00, "othersCategoryPct": 21.24, "grievancesPerGro": 45.43, "activeGrosPct": 47.83 },
+      "scores": { "atrWithin21d": 0.58, "appealsRedressed30d": 0.92, "corruptionRedressal": 0.00, "avgDisposalTime": 0.57, "groPendencyOver100": 1.000, "appealsFiled": 0.80, "feedbackResolved": 0.01, "urgentResolution": 0.50, "categorisationAdequacy": 0.79, "grievancesPerGroNorm": 0.70, "activeGros": 0.48 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-environment-forest-and-climate-change": {
+      "group": "A", "graiRank": 32, "graiScore": 0.562,
+      "dimensions": { "efficiency": 0.219, "feedback": 0.147, "domain": 0.124, "orgCommitment": 0.072 },
+      "raw": { "broughtForward": 394, "receipts": 929, "resolvedWithinTimeline": 839, "resolvedWithAtrWithinTimeline": 358, "appealsBroughtForward": 64, "appealsReceipts": 72, "appealsResolved30d": 85, "corruptionBF": 4, "corruptionReceipts": 5, "corruptionResolved": 5, "avgResolutionDays": 13, "grosMapped": 133, "grosPendingOver100Beyond21d": 0, "activeGros": 82, "resolvedAfterDedup": 1001, "feedbackResolved": 5, "feedbackTotal": 94, "urgentBF": 31, "urgentReceipts": 54, "urgentResolved": 70, "othersCategory": 152 },
+      "indicators": { "atrWithin21dPct": 27.06, "appealsRedressed30dPct": 62.50, "corruptionRedressalPct": 55.56, "avgDisposalDays": 13, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 7.19, "feedbackResolvedPct": 5.32, "urgentResolutionPct": 82.35, "othersCategoryPct": 16.36, "grievancesPerGro": 6.98, "activeGrosPct": 61.65 },
+      "scores": { "atrWithin21d": 0.27, "appealsRedressed30d": 0.63, "corruptionRedressal": 0.56, "avgDisposalTime": 0.38, "groPendencyOver100": 1.000, "appealsFiled": 0.93, "feedbackResolved": 0.05, "urgentResolution": 0.82, "categorisationAdequacy": 0.84, "grievancesPerGroNorm": 0.96, "activeGros": 0.62 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-information-and-broadcasting": {
+      "group": "B", "graiRank": 12, "graiScore": 0.670,
+      "dimensions": { "efficiency": 0.302, "feedback": 0.145, "domain": 0.137, "orgCommitment": 0.085 },
+      "raw": { "broughtForward": 92, "receipts": 453, "resolvedWithinTimeline": 409, "resolvedWithAtrWithinTimeline": 315, "appealsBroughtForward": 37, "appealsReceipts": 48, "appealsResolved30d": 50, "corruptionBF": 4, "corruptionReceipts": 17, "corruptionResolved": 15, "avgResolutionDays": 7, "grosMapped": 71, "grosPendingOver100Beyond21d": 0, "activeGros": 57, "resolvedAfterDedup": 424, "feedbackResolved": 7, "feedbackTotal": 86, "urgentBF": 2, "urgentReceipts": 26, "urgentResolved": 24, "othersCategory": 1 },
+      "indicators": { "atrWithin21dPct": 57.80, "appealsRedressed30dPct": 58.82, "corruptionRedressalPct": 71.43, "avgDisposalDays": 7, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 11.32, "feedbackResolvedPct": 8.14, "urgentResolutionPct": 85.71, "othersCategoryPct": 0.22, "grievancesPerGro": 6.38, "activeGrosPct": 80.28 },
+      "scores": { "atrWithin21d": 0.58, "appealsRedressed30d": 0.59, "corruptionRedressal": 0.71, "avgDisposalTime": 0.67, "groPendencyOver100": 1.000, "appealsFiled": 0.89, "feedbackResolved": 0.08, "urgentResolution": 0.86, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.96, "activeGros": 0.80 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-labour-and-employment": {
+      "group": "A", "graiRank": 15, "graiScore": 0.631,
+      "dimensions": { "efficiency": 0.274, "feedback": 0.152, "domain": 0.139, "orgCommitment": 0.065 },
+      "raw": { "broughtForward": 12983, "receipts": 32520, "resolvedWithinTimeline": 21412, "resolvedWithAtrWithinTimeline": 19396, "appealsBroughtForward": 2318, "appealsReceipts": 4586, "appealsResolved30d": 4096, "corruptionBF": 2, "corruptionReceipts": 8, "corruptionResolved": 10, "avgResolutionDays": 15, "grosMapped": 959, "grosPendingOver100Beyond21d": 7, "activeGros": 577, "resolvedAfterDedup": 27973, "feedbackResolved": 1178, "feedbackTotal": 6589, "urgentBF": 28, "urgentReceipts": 101, "urgentResolved": 114, "othersCategory": 56 },
+      "indicators": { "atrWithin21dPct": 42.63, "appealsRedressed30dPct": 59.33, "corruptionRedressalPct": 100.00, "avgDisposalDays": 15, "groPendencyOver100Pct": 0.73, "appealsFiledPct": 16.39, "feedbackResolvedPct": 17.88, "urgentResolutionPct": 88.37, "othersCategoryPct": 0.17, "grievancesPerGro": 33.91, "activeGrosPct": 60.17 },
+      "scores": { "atrWithin21d": 0.43, "appealsRedressed30d": 0.59, "corruptionRedressal": 1.00, "avgDisposalTime": 0.29, "groPendencyOver100": 0.993, "appealsFiled": 0.84, "feedbackResolved": 0.18, "urgentResolution": 0.88, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.78, "activeGros": 0.60 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-panchayati-raj": {
+      "group": "A", "graiRank": 33, "graiScore": 0.547,
+      "dimensions": { "efficiency": 0.216, "feedback": 0.156, "domain": 0.116, "orgCommitment": 0.058 },
+      "raw": { "broughtForward": 79, "receipts": 965, "resolvedWithinTimeline": 823, "resolvedWithAtrWithinTimeline": 151, "appealsBroughtForward": 16, "appealsReceipts": 21, "appealsResolved30d": 7, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 3, "grosMapped": 1424, "grosPendingOver100Beyond21d": 0, "activeGros": 578, "resolvedAfterDedup": 828, "feedbackResolved": 25, "feedbackTotal": 372, "urgentBF": 2, "urgentReceipts": 14, "urgentResolved": 10, "othersCategory": 0 },
+      "indicators": { "atrWithin21dPct": 14.46, "appealsRedressed30dPct": 18.92, "corruptionRedressalPct": 100.00, "avgDisposalDays": 3, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 2.54, "feedbackResolvedPct": 6.72, "urgentResolutionPct": 62.50, "othersCategoryPct": 0.00, "grievancesPerGro": 0.68, "activeGrosPct": 40.59 },
+      "scores": { "atrWithin21d": 0.14, "appealsRedressed30d": 0.19, "corruptionRedressal": 1.00, "avgDisposalTime": 0.86, "groPendencyOver100": 1.000, "appealsFiled": 0.97, "feedbackResolved": 0.07, "urgentResolution": 0.63, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 1.00, "activeGros": 0.41 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-road-transport-and-highways": {
+      "group": "A", "graiRank": 25, "graiScore": 0.600,
+      "dimensions": { "efficiency": 0.242, "feedback": 0.158, "domain": 0.125, "orgCommitment": 0.074 },
+      "raw": { "broughtForward": 1688, "receipts": 6116, "resolvedWithinTimeline": 5525, "resolvedWithAtrWithinTimeline": 2371, "appealsBroughtForward": 344, "appealsReceipts": 411, "appealsResolved30d": 493, "corruptionBF": 8, "corruptionReceipts": 6, "corruptionResolved": 9, "avgResolutionDays": 9, "grosMapped": 466, "grosPendingOver100Beyond21d": 0, "activeGros": 311, "resolvedAfterDedup": 6271, "feedbackResolved": 66, "feedbackTotal": 554, "urgentBF": 56, "urgentReceipts": 118, "urgentResolved": 126, "othersCategory": 5 },
+      "indicators": { "atrWithin21dPct": 30.38, "appealsRedressed30dPct": 65.30, "corruptionRedressalPct": 64.29, "avgDisposalDays": 9, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 6.55, "feedbackResolvedPct": 11.91, "urgentResolutionPct": 72.41, "othersCategoryPct": 0.08, "grievancesPerGro": 13.12, "activeGrosPct": 66.74 },
+      "scores": { "atrWithin21d": 0.30, "appealsRedressed30d": 0.65, "corruptionRedressal": 0.64, "avgDisposalTime": 0.57, "groPendencyOver100": 1.000, "appealsFiled": 0.93, "feedbackResolved": 0.12, "urgentResolution": 0.72, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.92, "activeGros": 0.67 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-statistics-and-programme-implementation": {
+      "group": "B", "graiRank": 20, "graiScore": 0.614,
+      "dimensions": { "efficiency": 0.262, "feedback": 0.160, "domain": 0.132, "orgCommitment": 0.060 },
+      "raw": { "broughtForward": 17, "receipts": 50, "resolvedWithinTimeline": 45, "resolvedWithAtrWithinTimeline": 33, "appealsBroughtForward": 4, "appealsReceipts": 7, "appealsResolved30d": 8, "corruptionBF": 0, "corruptionReceipts": 3, "corruptionResolved": 1, "avgResolutionDays": 10, "grosMapped": 88, "grosPendingOver100Beyond21d": 0, "activeGros": 38, "resolvedAfterDedup": 52, "feedbackResolved": 2, "feedbackTotal": 10, "urgentBF": 0, "urgentReceipts": 1, "urgentResolved": 1, "othersCategory": 15 },
+      "indicators": { "atrWithin21dPct": 49.25, "appealsRedressed30dPct": 72.73, "corruptionRedressalPct": 33.33, "avgDisposalDays": 10, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 13.46, "feedbackResolvedPct": 20.00, "urgentResolutionPct": 100.00, "othersCategoryPct": 30.00, "grievancesPerGro": 0.57, "activeGrosPct": 43.18 },
+      "scores": { "atrWithin21d": 0.49, "appealsRedressed30d": 0.73, "corruptionRedressal": 0.33, "avgDisposalTime": 0.52, "groPendencyOver100": 1.000, "appealsFiled": 0.87, "feedbackResolved": 0.20, "urgentResolution": 1.00, "categorisationAdequacy": 0.70, "grievancesPerGroNorm": 1.00, "activeGros": 0.43 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-power": {
+      "group": "A", "graiRank": 11, "graiScore": 0.651,
+      "dimensions": { "efficiency": 0.231, "feedback": 0.175, "domain": 0.150, "orgCommitment": 0.095 },
+      "raw": { "broughtForward": 42, "receipts": 1530, "resolvedWithinTimeline": 1475, "resolvedWithAtrWithinTimeline": 153, "appealsBroughtForward": 19, "appealsReceipts": 19, "appealsResolved30d": 20, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 2, "grosMapped": 340, "grosPendingOver100Beyond21d": 0, "activeGros": 321, "resolvedAfterDedup": 1490, "feedbackResolved": 6, "feedbackTotal": 34, "urgentBF": 2, "urgentReceipts": 26, "urgentResolved": 28, "othersCategory": 3 },
+      "indicators": { "atrWithin21dPct": 9.73, "appealsRedressed30dPct": 52.63, "corruptionRedressalPct": 100.00, "avgDisposalDays": 2, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 1.28, "feedbackResolvedPct": 17.65, "urgentResolutionPct": 100.00, "othersCategoryPct": 0.20, "grievancesPerGro": 4.50, "activeGrosPct": 94.41 },
+      "scores": { "atrWithin21d": 0.10, "appealsRedressed30d": 0.53, "corruptionRedressal": 1.00, "avgDisposalTime": 0.90, "groPendencyOver100": 1.000, "appealsFiled": 0.99, "feedbackResolved": 0.18, "urgentResolution": 1.00, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.97, "activeGros": 0.94 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-shipping": {
+      "group": "B", "graiRank": 11, "graiScore": 0.682,
+      "dimensions": { "efficiency": 0.346, "feedback": 0.139, "domain": 0.121, "orgCommitment": 0.075 },
+      "raw": { "broughtForward": 36, "receipts": 152, "resolvedWithinTimeline": 144, "resolvedWithAtrWithinTimeline": 122, "appealsBroughtForward": 1, "appealsReceipts": 23, "appealsResolved30d": 24, "corruptionBF": 0, "corruptionReceipts": 6, "corruptionResolved": 5, "avgResolutionDays": 10, "grosMapped": 75, "grosPendingOver100Beyond21d": 0, "activeGros": 49, "resolvedAfterDedup": 159, "feedbackResolved": 3, "feedbackTotal": 41, "urgentBF": 1, "urgentReceipts": 4, "urgentResolved": 4, "othersCategory": 27 },
+      "indicators": { "atrWithin21dPct": 64.89, "appealsRedressed30dPct": 100.00, "corruptionRedressalPct": 83.33, "avgDisposalDays": 10, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 14.47, "feedbackResolvedPct": 7.32, "urgentResolutionPct": 80.00, "othersCategoryPct": 17.76, "grievancesPerGro": 2.03, "activeGrosPct": 65.33 },
+      "scores": { "atrWithin21d": 0.65, "appealsRedressed30d": 1.00, "corruptionRedressal": 0.83, "avgDisposalTime": 0.52, "groPendencyOver100": 1.000, "appealsFiled": 0.86, "feedbackResolved": 0.07, "urgentResolution": 0.80, "categorisationAdequacy": 0.82, "grievancesPerGroNorm": 0.99, "activeGros": 0.65 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "office-of-the-comptroller-and-auditor-general-of-india": {
+      "group": "B", "graiRank": 39, "graiScore": 0.521,
+      "dimensions": { "efficiency": 0.135, "feedback": 0.164, "domain": 0.149, "orgCommitment": 0.072 },
+      "raw": { "broughtForward": 55, "receipts": 147, "resolvedWithinTimeline": 88, "resolvedWithAtrWithinTimeline": 48, "appealsBroughtForward": 37, "appealsReceipts": 14, "appealsResolved30d": 2, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 13, "grosMapped": 132, "grosPendingOver100Beyond21d": 0, "activeGros": 80, "resolvedAfterDedup": 105, "feedbackResolved": 5, "feedbackTotal": 22, "urgentBF": 0, "urgentReceipts": 1, "urgentResolved": 1, "othersCategory": 2 },
+      "indicators": { "atrWithin21dPct": 23.76, "appealsRedressed30dPct": 3.92, "corruptionRedressalPct": 0.00, "avgDisposalDays": 13, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 13.33, "feedbackResolvedPct": 22.73, "urgentResolutionPct": 100.00, "othersCategoryPct": 1.36, "grievancesPerGro": 1.11, "activeGrosPct": 60.61 },
+      "scores": { "atrWithin21d": 0.24, "appealsRedressed30d": 0.04, "corruptionRedressal": 0.00, "avgDisposalTime": 0.38, "groPendencyOver100": 1.000, "appealsFiled": 0.87, "feedbackResolved": 0.23, "urgentResolution": 1.00, "categorisationAdequacy": 0.99, "grievancesPerGroNorm": 1.00, "activeGros": 0.61 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "central-board-of-direct-taxes": {
+      "group": "A", "graiRank": 21, "graiScore": 0.608,
+      "dimensions": { "efficiency": 0.221, "feedback": 0.171, "domain": 0.120, "orgCommitment": 0.096 },
+      "raw": { "broughtForward": 5155, "receipts": 5034, "resolvedWithinTimeline": 3442, "resolvedWithAtrWithinTimeline": 3232, "appealsBroughtForward": 839, "appealsReceipts": 465, "appealsResolved30d": 428, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 32, "grosMapped": 4305, "grosPendingOver100Beyond21d": 2, "activeGros": 4095, "resolvedAfterDedup": 5731, "feedbackResolved": 179, "feedbackTotal": 817, "urgentBF": 6, "urgentReceipts": 15, "urgentResolved": 14, "othersCategory": 4 },
+      "indicators": { "atrWithin21dPct": 31.72, "appealsRedressed30dPct": 32.82, "corruptionRedressalPct": 100.00, "avgDisposalDays": 32, "groPendencyOver100Pct": 0.05, "appealsFiledPct": 8.11, "feedbackResolvedPct": 21.91, "urgentResolutionPct": 66.67, "othersCategoryPct": 0.08, "grievancesPerGro": 1.17, "activeGrosPct": 95.12 },
+      "scores": { "atrWithin21d": 0.32, "appealsRedressed30d": 0.33, "corruptionRedressal": 1.00, "avgDisposalTime": null, "groPendencyOver100": 1.000, "appealsFiled": 0.92, "feedbackResolved": 0.22, "urgentResolution": 0.67, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 1.00, "activeGros": 0.95 },
+      "notes": { "avgTimeOver21Days": true, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "central-board-of-indirect-taxes-and-customs": {
+      "group": "A", "graiRank": 5, "graiScore": 0.743,
+      "dimensions": { "efficiency": 0.331, "feedback": 0.179, "domain": 0.133, "orgCommitment": 0.099 },
+      "raw": { "broughtForward": 214, "receipts": 1134, "resolvedWithinTimeline": 1130, "resolvedWithAtrWithinTimeline": 797, "appealsBroughtForward": 70, "appealsReceipts": 127, "appealsResolved30d": 142, "corruptionBF": 5, "corruptionReceipts": 29, "corruptionResolved": 33, "avgResolutionDays": 7, "grosMapped": 632, "grosPendingOver100Beyond21d": 0, "activeGros": 626, "resolvedAfterDedup": 1180, "feedbackResolved": 75, "feedbackTotal": 247, "urgentBF": 0, "urgentReceipts": 11, "urgentResolved": 9, "othersCategory": 3 },
+      "indicators": { "atrWithin21dPct": 59.12, "appealsRedressed30dPct": 72.08, "corruptionRedressalPct": 97.06, "avgDisposalDays": 7, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 10.76, "feedbackResolvedPct": 30.36, "urgentResolutionPct": 81.82, "othersCategoryPct": 0.26, "grievancesPerGro": 1.79, "activeGrosPct": 99.05 },
+      "scores": { "atrWithin21d": 0.59, "appealsRedressed30d": 0.72, "corruptionRedressal": 0.97, "avgDisposalTime": 0.67, "groPendencyOver100": 1.000, "appealsFiled": 0.89, "feedbackResolved": 0.30, "urgentResolution": 0.82, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.99, "activeGros": 0.99 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-atomic-energy": {
+      "group": "B", "graiRank": 36, "graiScore": 0.537,
+      "dimensions": { "efficiency": 0.214, "feedback": 0.149, "domain": 0.096, "orgCommitment": 0.078 },
+      "raw": { "broughtForward": 41, "receipts": 150, "resolvedWithinTimeline": 94, "resolvedWithAtrWithinTimeline": 63, "appealsBroughtForward": 24, "appealsReceipts": 13, "appealsResolved30d": 13, "corruptionBF": 9, "corruptionReceipts": 22, "corruptionResolved": 18, "avgResolutionDays": 13, "grosMapped": 73, "grosPendingOver100Beyond21d": 0, "activeGros": 50, "resolvedAfterDedup": 122, "feedbackResolved": 2, "feedbackTotal": 20, "urgentBF": 1, "urgentReceipts": 4, "urgentResolved": 2, "othersCategory": 0 },
+      "indicators": { "atrWithin21dPct": 32.98, "appealsRedressed30dPct": 35.14, "corruptionRedressalPct": 58.06, "avgDisposalDays": 13, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 10.66, "feedbackResolvedPct": 10.00, "urgentResolutionPct": 40.00, "othersCategoryPct": 0.00, "grievancesPerGro": 2.05, "activeGrosPct": 68.49 },
+      "scores": { "atrWithin21d": 0.33, "appealsRedressed30d": 0.35, "corruptionRedressal": 0.58, "avgDisposalTime": 0.38, "groPendencyOver100": 1.000, "appealsFiled": 0.89, "feedbackResolved": 0.10, "urgentResolution": 0.40, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.99, "activeGros": 0.68 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-bio-technology": {
+      "group": "B", "graiRank": 8, "graiScore": 0.696,
+      "dimensions": { "efficiency": 0.273, "feedback": 0.220, "domain": 0.150, "orgCommitment": 0.053 },
+      "raw": { "broughtForward": 11, "receipts": 32, "resolvedWithinTimeline": 24, "resolvedWithAtrWithinTimeline": 15, "appealsBroughtForward": 7, "appealsReceipts": 1, "appealsResolved30d": 6, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 13, "grosMapped": 67, "grosPendingOver100Beyond21d": 0, "activeGros": 22, "resolvedAfterDedup": 29, "feedbackResolved": 1, "feedbackTotal": 2, "urgentBF": 0, "urgentReceipts": 0, "urgentResolved": 0, "othersCategory": 0 },
+      "indicators": { "atrWithin21dPct": 34.88, "appealsRedressed30dPct": 75.00, "corruptionRedressalPct": 100.00, "avgDisposalDays": 13, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 3.45, "feedbackResolvedPct": 50.00, "urgentResolutionPct": 100.00, "othersCategoryPct": 0.00, "grievancesPerGro": 0.48, "activeGrosPct": 32.84 },
+      "scores": { "atrWithin21d": 0.35, "appealsRedressed30d": 0.75, "corruptionRedressal": 1.00, "avgDisposalTime": 0.38, "groPendencyOver100": 1.000, "appealsFiled": 0.97, "feedbackResolved": 0.50, "urgentResolution": 1.00, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 1.00, "activeGros": 0.33 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-ex-servicemen-welfare": {
+      "group": "A", "graiRank": 27, "graiScore": 0.594,
+      "dimensions": { "efficiency": 0.183, "feedback": 0.207, "domain": 0.137, "orgCommitment": 0.065 },
+      "raw": { "broughtForward": 1080, "receipts": 1462, "resolvedWithinTimeline": 1041, "resolvedWithAtrWithinTimeline": 968, "appealsBroughtForward": 4, "appealsReceipts": 132, "appealsResolved30d": 78, "corruptionBF": 0, "corruptionReceipts": 1, "corruptionResolved": 0, "avgResolutionDays": 21, "grosMapped": 485, "grosPendingOver100Beyond21d": 1, "activeGros": 249, "resolvedAfterDedup": 1506, "feedbackResolved": 152, "feedbackTotal": 323, "urgentBF": 10, "urgentReceipts": 12, "urgentResolved": 19, "othersCategory": 6 },
+      "indicators": { "atrWithin21dPct": 38.08, "appealsRedressed30dPct": 57.35, "corruptionRedressalPct": 0.00, "avgDisposalDays": 21, "groPendencyOver100Pct": 0.21, "appealsFiledPct": 8.76, "feedbackResolvedPct": 47.06, "urgentResolutionPct": 86.36, "othersCategoryPct": 0.41, "grievancesPerGro": 3.01, "activeGrosPct": 51.34 },
+      "scores": { "atrWithin21d": 0.38, "appealsRedressed30d": 0.57, "corruptionRedressal": 0.00, "avgDisposalTime": 0.00, "groPendencyOver100": 0.998, "appealsFiled": 0.91, "feedbackResolved": 0.47, "urgentResolution": 0.86, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.98, "activeGros": 0.51 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-defence-production": {
+      "group": "B", "graiRank": 32, "graiScore": 0.549,
+      "dimensions": { "efficiency": 0.234, "feedback": 0.131, "domain": 0.132, "orgCommitment": 0.052 },
+      "raw": { "broughtForward": 67, "receipts": 183, "resolvedWithinTimeline": 122, "resolvedWithAtrWithinTimeline": 94, "appealsBroughtForward": 31, "appealsReceipts": 31, "appealsResolved30d": 29, "corruptionBF": 3, "corruptionReceipts": 10, "corruptionResolved": 8, "avgResolutionDays": 13, "grosMapped": 233, "grosPendingOver100Beyond21d": 0, "activeGros": 73, "resolvedAfterDedup": 148, "feedbackResolved": 3, "feedbackTotal": 37, "urgentBF": 0, "urgentReceipts": 5, "urgentResolved": 4, "othersCategory": 0 },
+      "indicators": { "atrWithin21dPct": 37.60, "appealsRedressed30dPct": 46.77, "corruptionRedressalPct": 61.54, "avgDisposalDays": 13, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 20.95, "feedbackResolvedPct": 8.11, "urgentResolutionPct": 80.00, "othersCategoryPct": 0.00, "grievancesPerGro": 0.79, "activeGrosPct": 31.33 },
+      "scores": { "atrWithin21d": 0.38, "appealsRedressed30d": 0.47, "corruptionRedressal": 0.62, "avgDisposalTime": 0.38, "groPendencyOver100": 1.000, "appealsFiled": 0.79, "feedbackResolved": 0.08, "urgentResolution": 0.80, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 1.00, "activeGros": 0.31 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-defence-research-and-development": {
+      "group": "B", "graiRank": 29, "graiScore": 0.574,
+      "dimensions": { "efficiency": 0.251, "feedback": 0.137, "domain": 0.150, "orgCommitment": 0.036 },
+      "raw": { "broughtForward": 21, "receipts": 53, "resolvedWithinTimeline": 19, "resolvedWithAtrWithinTimeline": 17, "appealsBroughtForward": 2, "appealsReceipts": 4, "appealsResolved30d": 6, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 20, "grosMapped": 99, "grosPendingOver100Beyond21d": 0, "activeGros": 9, "resolvedAfterDedup": 46, "feedbackResolved": 0, "feedbackTotal": 4, "urgentBF": 0, "urgentReceipts": 3, "urgentResolved": 2, "othersCategory": 0 },
+      "indicators": { "atrWithin21dPct": 22.97, "appealsRedressed30dPct": 100.00, "corruptionRedressalPct": 100.00, "avgDisposalDays": 20, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 8.70, "feedbackResolvedPct": 0.00, "urgentResolutionPct": 100.00, "othersCategoryPct": 0.00, "grievancesPerGro": 0.54, "activeGrosPct": 9.09 },
+      "scores": { "atrWithin21d": 0.23, "appealsRedressed30d": 1.00, "corruptionRedressal": 1.00, "avgDisposalTime": 0.05, "groPendencyOver100": 1.000, "appealsFiled": 0.91, "feedbackResolved": 0.00, "urgentResolution": 1.00, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 1.00, "activeGros": 0.09 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-financial-services-banking-division": {
+      "group": "A", "graiRank": 7, "graiScore": 0.677,
+      "dimensions": { "efficiency": 0.308, "feedback": 0.167, "domain": 0.124, "orgCommitment": 0.080 },
+      "raw": { "broughtForward": 2126, "receipts": 12564, "resolvedWithinTimeline": 11086, "resolvedWithAtrWithinTimeline": 9102, "appealsBroughtForward": 980, "appealsReceipts": 1200, "appealsResolved30d": 1201, "corruptionBF": 437, "corruptionReceipts": 1868, "corruptionResolved": 1620, "avgResolutionDays": 7, "grosMapped": 2427, "grosPendingOver100Beyond21d": 0, "activeGros": 1756, "resolvedAfterDedup": 11481, "feedbackResolved": 569, "feedbackTotal": 2641, "urgentBF": 37, "urgentReceipts": 135, "urgentResolved": 131, "othersCategory": 1056 },
+      "indicators": { "atrWithin21dPct": 61.96, "appealsRedressed30dPct": 55.09, "corruptionRedressalPct": 70.28, "avgDisposalDays": 7, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 10.45, "feedbackResolvedPct": 21.54, "urgentResolutionPct": 76.16, "othersCategoryPct": 8.40, "grievancesPerGro": 5.18, "activeGrosPct": 72.35 },
+      "scores": { "atrWithin21d": 0.62, "appealsRedressed30d": 0.55, "corruptionRedressal": 0.70, "avgDisposalTime": 0.67, "groPendencyOver100": 1.000, "appealsFiled": 0.90, "feedbackResolved": 0.22, "urgentResolution": 0.76, "categorisationAdequacy": 0.92, "grievancesPerGroNorm": 0.97, "activeGros": 0.72 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-financial-services-insurance-division": {
+      "group": "A", "graiRank": 3, "graiScore": 0.774,
+      "dimensions": { "efficiency": 0.397, "feedback": 0.140, "domain": 0.142, "orgCommitment": 0.094 },
+      "raw": { "broughtForward": 191, "receipts": 2478, "resolvedWithinTimeline": 2396, "resolvedWithAtrWithinTimeline": 2197, "appealsBroughtForward": 50, "appealsReceipts": 478, "appealsResolved30d": 498, "corruptionBF": 0, "corruptionReceipts": 5, "corruptionResolved": 5, "avgResolutionDays": 6, "grosMapped": 452, "grosPendingOver100Beyond21d": 0, "activeGros": 418, "resolvedAfterDedup": 2441, "feedbackResolved": 84, "feedbackTotal": 642, "urgentBF": 2, "urgentReceipts": 36, "urgentResolved": 35, "othersCategory": 19 },
+      "indicators": { "atrWithin21dPct": 82.32, "appealsRedressed30dPct": 94.32, "corruptionRedressalPct": 100.00, "avgDisposalDays": 6, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 19.58, "feedbackResolvedPct": 13.08, "urgentResolutionPct": 92.11, "othersCategoryPct": 0.77, "grievancesPerGro": 5.48, "activeGrosPct": 92.48 },
+      "scores": { "atrWithin21d": 0.82, "appealsRedressed30d": 0.94, "corruptionRedressal": 1.00, "avgDisposalTime": 0.71, "groPendencyOver100": 1.000, "appealsFiled": 0.80, "feedbackResolved": 0.13, "urgentResolution": 0.92, "categorisationAdequacy": 0.99, "grievancesPerGroNorm": 0.97, "activeGros": 0.92 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-financial-services-pension-reforms": {
+      "group": "B", "graiRank": 18, "graiScore": 0.618,
+      "dimensions": { "efficiency": 0.253, "feedback": 0.151, "domain": 0.139, "orgCommitment": 0.075 },
+      "raw": { "broughtForward": 24, "receipts": 408, "resolvedWithinTimeline": 391, "resolvedWithAtrWithinTimeline": 224, "appealsBroughtForward": 20, "appealsReceipts": 30, "appealsResolved30d": 33, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 4, "grosMapped": 6, "grosPendingOver100Beyond21d": 0, "activeGros": 5, "resolvedAfterDedup": 398, "feedbackResolved": 3, "feedbackTotal": 37, "urgentBF": 0, "urgentReceipts": 1, "urgentResolved": 1, "othersCategory": 76 },
+      "indicators": { "atrWithin21dPct": 51.85, "appealsRedressed30dPct": 66.00, "corruptionRedressalPct": 0.00, "avgDisposalDays": 4, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 7.54, "feedbackResolvedPct": 8.11, "urgentResolutionPct": 100.00, "othersCategoryPct": 18.63, "grievancesPerGro": 68.00, "activeGrosPct": 83.33 },
+      "scores": { "atrWithin21d": 0.52, "appealsRedressed30d": 0.66, "corruptionRedressal": 0.00, "avgDisposalTime": 0.81, "groPendencyOver100": 1.000, "appealsFiled": 0.92, "feedbackResolved": 0.08, "urgentResolution": 1.00, "categorisationAdequacy": 0.81, "grievancesPerGroNorm": 0.55, "activeGros": 0.83 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-military-affairs": {
+      "group": "A", "graiRank": 14, "graiScore": 0.642,
+      "dimensions": { "efficiency": 0.278, "feedback": 0.161, "domain": 0.120, "orgCommitment": 0.083 },
+      "raw": { "broughtForward": 1246, "receipts": 2967, "resolvedWithinTimeline": 2384, "resolvedWithAtrWithinTimeline": 2309, "appealsBroughtForward": 446, "appealsReceipts": 280, "appealsResolved30d": 163, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 13, "grosMapped": 1103, "grosPendingOver100Beyond21d": 0, "activeGros": 849, "resolvedAfterDedup": 2869, "feedbackResolved": 79, "feedbackTotal": 465, "urgentBF": 4, "urgentReceipts": 21, "urgentResolved": 17, "othersCategory": 72 },
+      "indicators": { "atrWithin21dPct": 54.81, "appealsRedressed30dPct": 22.45, "corruptionRedressalPct": 100.00, "avgDisposalDays": 13, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 9.76, "feedbackResolvedPct": 16.99, "urgentResolutionPct": 68.00, "othersCategoryPct": 2.43, "grievancesPerGro": 2.69, "activeGrosPct": 76.97 },
+      "scores": { "atrWithin21d": 0.55, "appealsRedressed30d": 0.22, "corruptionRedressal": 1.00, "avgDisposalTime": 0.38, "groPendencyOver100": 1.000, "appealsFiled": 0.90, "feedbackResolved": 0.17, "urgentResolution": 0.68, "categorisationAdequacy": 0.98, "grievancesPerGroNorm": 0.99, "activeGros": 0.77 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-empowerment-of-persons-with-disabilities": {
+      "group": "A", "graiRank": 6, "graiScore": 0.690,
+      "dimensions": { "efficiency": 0.315, "feedback": 0.155, "domain": 0.132, "orgCommitment": 0.089 },
+      "raw": { "broughtForward": 165, "receipts": 585, "resolvedWithinTimeline": 622, "resolvedWithAtrWithinTimeline": 386, "appealsBroughtForward": 33, "appealsReceipts": 73, "appealsResolved30d": 69, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 6, "grosMapped": 29, "grosPendingOver100Beyond21d": 0, "activeGros": 26, "resolvedAfterDedup": 666, "feedbackResolved": 13, "feedbackTotal": 93, "urgentBF": 0, "urgentReceipts": 17, "urgentResolved": 14, "othersCategory": 23 },
+      "indicators": { "atrWithin21dPct": 51.47, "appealsRedressed30dPct": 65.09, "corruptionRedressalPct": 100.00, "avgDisposalDays": 6, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 10.96, "feedbackResolvedPct": 13.98, "urgentResolutionPct": 82.35, "othersCategoryPct": 3.93, "grievancesPerGro": 20.17, "activeGrosPct": 89.66 },
+      "scores": { "atrWithin21d": 0.51, "appealsRedressed30d": 0.65, "corruptionRedressal": 1.00, "avgDisposalTime": 0.71, "groPendencyOver100": 1.000, "appealsFiled": 0.89, "feedbackResolved": 0.14, "urgentResolution": 0.82, "categorisationAdequacy": 0.96, "grievancesPerGroNorm": 0.87, "activeGros": 0.90 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-investment-and-public-asset-management": {
+      "group": "B", "graiRank": 44, "graiScore": 0.501,
+      "dimensions": { "efficiency": 0.178, "feedback": 0.143, "domain": 0.118, "orgCommitment": 0.063 },
+      "raw": { "broughtForward": 13, "receipts": 72, "resolvedWithinTimeline": 81, "resolvedWithAtrWithinTimeline": 31, "appealsBroughtForward": 25, "appealsReceipts": 4, "appealsResolved30d": 0, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 4, "grosMapped": 8, "grosPendingOver100Beyond21d": 0, "activeGros": 4, "resolvedAfterDedup": 83, "feedbackResolved": 0, "feedbackTotal": 5, "urgentBF": 0, "urgentReceipts": 2, "urgentResolved": 2, "othersCategory": 39 },
+      "indicators": { "atrWithin21dPct": 36.47, "appealsRedressed30dPct": 0.00, "corruptionRedressalPct": 0.00, "avgDisposalDays": 4, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 4.82, "feedbackResolvedPct": 0.00, "urgentResolutionPct": 100.00, "othersCategoryPct": 54.17, "grievancesPerGro": 9.00, "activeGrosPct": 50.00 },
+      "scores": { "atrWithin21d": 0.36, "appealsRedressed30d": 0.00, "corruptionRedressal": 0.00, "avgDisposalTime": 0.81, "groPendencyOver100": 1.000, "appealsFiled": 0.95, "feedbackResolved": 0.00, "urgentResolution": 1.00, "categorisationAdequacy": 0.46, "grievancesPerGroNorm": 0.94, "activeGros": 0.50 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-economic-affairs-acc-division": {
+      "group": "B", "graiRank": 45, "graiScore": 0.482,
+      "dimensions": { "efficiency": 0.157, "feedback": 0.148, "domain": 0.122, "orgCommitment": 0.055 },
+      "raw": { "broughtForward": 240, "receipts": 328, "resolvedWithinTimeline": 239, "resolvedWithAtrWithinTimeline": 52, "appealsBroughtForward": 36, "appealsReceipts": 4, "appealsResolved30d": 2, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 43, "grosMapped": 48, "grosPendingOver100Beyond21d": 0, "activeGros": 18, "resolvedAfterDedup": 347, "feedbackResolved": 0, "feedbackTotal": 5, "urgentBF": 6, "urgentReceipts": 16, "urgentResolved": 16, "othersCategory": 20 },
+      "indicators": { "atrWithin21dPct": 9.15, "appealsRedressed30dPct": 5.00, "corruptionRedressalPct": 100.00, "avgDisposalDays": 43, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 1.15, "feedbackResolvedPct": 0.00, "urgentResolutionPct": 72.73, "othersCategoryPct": 6.10, "grievancesPerGro": 6.83, "activeGrosPct": 37.50 },
+      "scores": { "atrWithin21d": 0.09, "appealsRedressed30d": 0.05, "corruptionRedressal": 1.00, "avgDisposalTime": null, "groPendencyOver100": 1.000, "appealsFiled": 0.99, "feedbackResolved": 0.00, "urgentResolution": 0.73, "categorisationAdequacy": 0.94, "grievancesPerGroNorm": 0.96, "activeGros": 0.38 },
+      "notes": { "avgTimeOver21Days": true, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-expenditure": {
+      "group": "B", "graiRank": 28, "graiScore": 0.576,
+      "dimensions": { "efficiency": 0.209, "feedback": 0.159, "domain": 0.141, "orgCommitment": 0.066 },
+      "raw": { "broughtForward": 38, "receipts": 214, "resolvedWithinTimeline": 153, "resolvedWithAtrWithinTimeline": 92, "appealsBroughtForward": 15, "appealsReceipts": 12, "appealsResolved30d": 16, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 8, "grosMapped": 129, "grosPendingOver100Beyond21d": 0, "activeGros": 67, "resolvedAfterDedup": 166, "feedbackResolved": 2, "feedbackTotal": 15, "urgentBF": 0, "urgentReceipts": 1, "urgentResolved": 1, "othersCategory": 32 },
+      "indicators": { "atrWithin21dPct": 36.51, "appealsRedressed30dPct": 59.26, "corruptionRedressalPct": 0.00, "avgDisposalDays": 8, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 7.23, "feedbackResolvedPct": 13.33, "urgentResolutionPct": 100.00, "othersCategoryPct": 14.95, "grievancesPerGro": 1.66, "activeGrosPct": 51.94 },
+      "scores": { "atrWithin21d": 0.37, "appealsRedressed30d": 0.59, "corruptionRedressal": 0.00, "avgDisposalTime": 0.62, "groPendencyOver100": 1.000, "appealsFiled": 0.93, "feedbackResolved": 0.13, "urgentResolution": 1.00, "categorisationAdequacy": 0.85, "grievancesPerGroNorm": 0.99, "activeGros": 0.52 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-personnel-and-training": {
+      "group": "A", "graiRank": 41, "graiScore": 0.479,
+      "dimensions": { "efficiency": 0.135, "feedback": 0.155, "domain": 0.124, "orgCommitment": 0.065 },
+      "raw": { "broughtForward": 619, "receipts": 1901, "resolvedWithinTimeline": 1347, "resolvedWithAtrWithinTimeline": 393, "appealsBroughtForward": 92, "appealsReceipts": 63, "appealsResolved30d": 73, "corruptionBF": 1, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 19, "grosMapped": 138, "grosPendingOver100Beyond21d": 0, "activeGros": 74, "resolvedAfterDedup": 1748, "feedbackResolved": 7, "feedbackTotal": 100, "urgentBF": 30, "urgentReceipts": 56, "urgentResolved": 61, "othersCategory": 4 },
+      "indicators": { "atrWithin21dPct": 15.60, "appealsRedressed30dPct": 47.10, "corruptionRedressalPct": 0.00, "avgDisposalDays": 19, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 3.60, "feedbackResolvedPct": 7.00, "urgentResolutionPct": 70.93, "othersCategoryPct": 0.21, "grievancesPerGro": 13.78, "activeGrosPct": 53.62 },
+      "scores": { "atrWithin21d": 0.16, "appealsRedressed30d": 0.47, "corruptionRedressal": 0.00, "avgDisposalTime": 0.10, "groPendencyOver100": 1.000, "appealsFiled": 0.96, "feedbackResolved": 0.07, "urgentResolution": 0.71, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.91, "activeGros": 0.54 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-revenue": {
+      "group": "A", "graiRank": 16, "graiScore": 0.622,
+      "dimensions": { "efficiency": 0.251, "feedback": 0.171, "domain": 0.136, "orgCommitment": 0.063 },
+      "raw": { "broughtForward": 297, "receipts": 1515, "resolvedWithinTimeline": 1520, "resolvedWithAtrWithinTimeline": 339, "appealsBroughtForward": 2, "appealsReceipts": 18, "appealsResolved30d": 20, "corruptionBF": 5, "corruptionReceipts": 11, "corruptionResolved": 11, "avgResolutionDays": 6, "grosMapped": 53, "grosPendingOver100Beyond21d": 0, "activeGros": 29, "resolvedAfterDedup": 1588, "feedbackResolved": 4, "feedbackTotal": 26, "urgentBF": 4, "urgentReceipts": 16, "urgentResolved": 17, "othersCategory": 4 },
+      "indicators": { "atrWithin21dPct": 18.71, "appealsRedressed30dPct": 100.00, "corruptionRedressalPct": 68.75, "avgDisposalDays": 6, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 1.13, "feedbackResolvedPct": 15.38, "urgentResolutionPct": 85.00, "othersCategoryPct": 0.26, "grievancesPerGro": 28.58, "activeGrosPct": 54.72 },
+      "scores": { "atrWithin21d": 0.19, "appealsRedressed30d": 1.00, "corruptionRedressal": 0.69, "avgDisposalTime": 0.71, "groPendencyOver100": 1.000, "appealsFiled": 0.99, "feedbackResolved": 0.15, "urgentResolution": 0.85, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.81, "activeGros": 0.55 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-science-and-technology": {
+      "group": "B", "graiRank": 22, "graiScore": 0.602,
+      "dimensions": { "efficiency": 0.265, "feedback": 0.154, "domain": 0.120, "orgCommitment": 0.063 },
+      "raw": { "broughtForward": 56, "receipts": 164, "resolvedWithinTimeline": 123, "resolvedWithAtrWithinTimeline": 92, "appealsBroughtForward": 17, "appealsReceipts": 12, "appealsResolved30d": 13, "corruptionBF": 1, "corruptionReceipts": 1, "corruptionResolved": 2, "avgResolutionDays": 14, "grosMapped": 96, "grosPendingOver100Beyond21d": 0, "activeGros": 46, "resolvedAfterDedup": 146, "feedbackResolved": 2, "feedbackTotal": 18, "urgentBF": 1, "urgentReceipts": 2, "urgentResolved": 2, "othersCategory": 1 },
+      "indicators": { "atrWithin21dPct": 41.82, "appealsRedressed30dPct": 44.83, "corruptionRedressalPct": 100.00, "avgDisposalDays": 14, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 8.22, "feedbackResolvedPct": 11.11, "urgentResolutionPct": 66.67, "othersCategoryPct": 0.61, "grievancesPerGro": 1.71, "activeGrosPct": 47.92 },
+      "scores": { "atrWithin21d": 0.42, "appealsRedressed30d": 0.45, "corruptionRedressal": 1.00, "avgDisposalTime": 0.33, "groPendencyOver100": 1.000, "appealsFiled": 0.92, "feedbackResolved": 0.11, "urgentResolution": 0.67, "categorisationAdequacy": 0.99, "grievancesPerGroNorm": 0.99, "activeGros": 0.48 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-scientific-and-industrial-research": {
+      "group": "B", "graiRank": 15, "graiScore": 0.641,
+      "dimensions": { "efficiency": 0.291, "feedback": 0.139, "domain": 0.150, "orgCommitment": 0.061 },
+      "raw": { "broughtForward": 50, "receipts": 62, "resolvedWithinTimeline": 71, "resolvedWithAtrWithinTimeline": 66, "appealsBroughtForward": 16, "appealsReceipts": 18, "appealsResolved30d": 13, "corruptionBF": 15, "corruptionReceipts": 1, "corruptionResolved": 15, "avgResolutionDays": 14, "grosMapped": 103, "grosPendingOver100Beyond21d": 0, "activeGros": 46, "resolvedAfterDedup": 83, "feedbackResolved": 4, "feedbackTotal": 28, "urgentBF": 0, "urgentReceipts": 1, "urgentResolved": 1, "othersCategory": 0 },
+      "indicators": { "atrWithin21dPct": 58.93, "appealsRedressed30dPct": 38.24, "corruptionRedressalPct": 93.75, "avgDisposalDays": 14, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 21.69, "feedbackResolvedPct": 14.29, "urgentResolutionPct": 100.00, "othersCategoryPct": 0.00, "grievancesPerGro": 0.60, "activeGrosPct": 44.66 },
+      "scores": { "atrWithin21d": 0.59, "appealsRedressed30d": 0.38, "corruptionRedressal": 0.94, "avgDisposalTime": 0.33, "groPendencyOver100": 1.000, "appealsFiled": 0.78, "feedbackResolved": 0.14, "urgentResolution": 1.00, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 1.00, "activeGros": 0.45 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-pharmaceuticals": {
+      "group": "B", "graiRank": 16, "graiScore": 0.635,
+      "dimensions": { "efficiency": 0.263, "feedback": 0.147, "domain": 0.144, "orgCommitment": 0.081 },
+      "raw": { "broughtForward": 59, "receipts": 171, "resolvedWithinTimeline": 166, "resolvedWithAtrWithinTimeline": 121, "appealsBroughtForward": 67, "appealsReceipts": 28, "appealsResolved30d": 11, "corruptionBF": 2, "corruptionReceipts": 5, "corruptionResolved": 6, "avgResolutionDays": 10, "grosMapped": 24, "grosPendingOver100Beyond21d": 0, "activeGros": 18, "resolvedAfterDedup": 175, "feedbackResolved": 5, "feedbackTotal": 36, "urgentBF": 1, "urgentReceipts": 5, "urgentResolved": 6, "othersCategory": 18 },
+      "indicators": { "atrWithin21dPct": 52.61, "appealsRedressed30dPct": 11.58, "corruptionRedressalPct": 85.71, "avgDisposalDays": 10, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 16.00, "feedbackResolvedPct": 13.89, "urgentResolutionPct": 100.00, "othersCategoryPct": 10.53, "grievancesPerGro": 7.13, "activeGrosPct": 75.00 },
+      "scores": { "atrWithin21d": 0.53, "appealsRedressed30d": 0.12, "corruptionRedressal": 0.86, "avgDisposalTime": 0.52, "groPendencyOver100": 1.000, "appealsFiled": 0.84, "feedbackResolved": 0.14, "urgentResolution": 1.00, "categorisationAdequacy": 0.89, "grievancesPerGroNorm": 0.96, "activeGros": 0.75 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-posts": {
+      "group": "A", "graiRank": 1, "graiScore": 0.808,
+      "dimensions": { "efficiency": 0.393, "feedback": 0.169, "domain": 0.148, "orgCommitment": 0.098 },
+      "raw": { "broughtForward": 598, "receipts": 7550, "resolvedWithinTimeline": 7537, "resolvedWithAtrWithinTimeline": 6633, "appealsBroughtForward": 116, "appealsReceipts": 1164, "appealsResolved30d": 1148, "corruptionBF": 1, "corruptionReceipts": 20, "corruptionResolved": 19, "avgResolutionDays": 3, "grosMapped": 929, "grosPendingOver100Beyond21d": 0, "activeGros": 929, "resolvedAfterDedup": 7615, "feedbackResolved": 525, "feedbackTotal": 1874, "urgentBF": 5, "urgentReceipts": 45, "urgentResolved": 49, "othersCategory": 10 },
+      "indicators": { "atrWithin21dPct": 81.41, "appealsRedressed30dPct": 89.69, "corruptionRedressalPct": 90.48, "avgDisposalDays": 3, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 15.29, "feedbackResolvedPct": 28.01, "urgentResolutionPct": 98.00, "othersCategoryPct": 0.13, "grievancesPerGro": 8.13, "activeGrosPct": 100.00 },
+      "scores": { "atrWithin21d": 0.81, "appealsRedressed30d": 0.90, "corruptionRedressal": 0.90, "avgDisposalTime": 0.86, "groPendencyOver100": 1.000, "appealsFiled": 0.85, "feedbackResolved": 0.28, "urgentResolution": 0.98, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.95, "activeGros": 1.00 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-space": {
+      "group": "B", "graiRank": 40, "graiScore": 0.518,
+      "dimensions": { "efficiency": 0.164, "feedback": 0.135, "domain": 0.136, "orgCommitment": 0.083 },
+      "raw": { "broughtForward": 18, "receipts": 65, "resolvedWithinTimeline": 32, "resolvedWithAtrWithinTimeline": 30, "appealsBroughtForward": 22, "appealsReceipts": 11, "appealsResolved30d": 3, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 13, "grosMapped": 21, "grosPendingOver100Beyond21d": 0, "activeGros": 16, "resolvedAfterDedup": 38, "feedbackResolved": 3, "feedbackTotal": 16, "urgentBF": 1, "urgentReceipts": 2, "urgentResolved": 1, "othersCategory": 15 },
+      "indicators": { "atrWithin21dPct": 36.14, "appealsRedressed30dPct": 9.09, "corruptionRedressalPct": 0.00, "avgDisposalDays": 13, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 28.95, "feedbackResolvedPct": 18.75, "urgentResolutionPct": 100.00, "othersCategoryPct": 23.08, "grievancesPerGro": 3.10, "activeGrosPct": 76.19 },
+      "scores": { "atrWithin21d": 0.36, "appealsRedressed30d": 0.09, "corruptionRedressal": 0.00, "avgDisposalTime": 0.38, "groPendencyOver100": 1.000, "appealsFiled": 0.71, "feedbackResolved": 0.19, "urgentResolution": 1.00, "categorisationAdequacy": 0.77, "grievancesPerGroNorm": 0.98, "activeGros": 0.76 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-defence-finance": {
+      "group": "A", "graiRank": 38, "graiScore": 0.529,
+      "dimensions": { "efficiency": 0.130, "feedback": 0.201, "domain": 0.150, "orgCommitment": 0.047 },
+      "raw": { "broughtForward": 4779, "receipts": 5911, "resolvedWithinTimeline": 3549, "resolvedWithAtrWithinTimeline": 2827, "appealsBroughtForward": 875, "appealsReceipts": 291, "appealsResolved30d": 184, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 27, "grosMapped": 743, "grosPendingOver100Beyond21d": 15, "activeGros": 198, "resolvedAfterDedup": 6133, "feedbackResolved": 248, "feedbackTotal": 636, "urgentBF": 2, "urgentReceipts": 0, "urgentResolved": 1, "othersCategory": 4 },
+      "indicators": { "atrWithin21dPct": 26.45, "appealsRedressed30dPct": 15.78, "corruptionRedressalPct": 0.00, "avgDisposalDays": 27, "groPendencyOver100Pct": 2.02, "appealsFiledPct": 4.74, "feedbackResolvedPct": 38.99, "urgentResolutionPct": 100.00, "othersCategoryPct": 0.07, "grievancesPerGro": 7.96, "activeGrosPct": 26.65 },
+      "scores": { "atrWithin21d": 0.26, "appealsRedressed30d": 0.16, "corruptionRedressal": 0.00, "avgDisposalTime": null, "groPendencyOver100": 0.980, "appealsFiled": 0.95, "feedbackResolved": 0.39, "urgentResolution": 1.00, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.95, "activeGros": 0.27 },
+      "notes": { "avgTimeOver21Days": true, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "department-of-official-language": {
+      "group": "B", "graiRank": 2, "graiScore": 0.785,
+      "dimensions": { "efficiency": 0.249, "feedback": 0.300, "domain": 0.150, "orgCommitment": 0.086 },
+      "raw": { "broughtForward": 0, "receipts": 11, "resolvedWithinTimeline": 10, "resolvedWithAtrWithinTimeline": 4, "appealsBroughtForward": 2, "appealsReceipts": 0, "appealsResolved30d": 2, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 2, "grosMapped": 15, "grosPendingOver100Beyond21d": 0, "activeGros": 12, "resolvedAfterDedup": 10, "feedbackResolved": 0, "feedbackTotal": 0, "urgentBF": 0, "urgentReceipts": 0, "urgentResolved": 0, "othersCategory": 0 },
+      "indicators": { "atrWithin21dPct": 36.36, "appealsRedressed30dPct": 100.00, "corruptionRedressalPct": 0.00, "avgDisposalDays": 2, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 0.00, "feedbackResolvedPct": null, "urgentResolutionPct": 100.00, "othersCategoryPct": 0.00, "grievancesPerGro": 0.73, "activeGrosPct": 80.00 },
+      "scores": { "atrWithin21d": 0.36, "appealsRedressed30d": 1.00, "corruptionRedressal": 0.00, "avgDisposalTime": 0.90, "groPendencyOver100": 1.000, "appealsFiled": 1.00, "feedbackResolved": null, "urgentResolution": 1.00, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 1.00, "activeGros": 0.80 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": true, "noAppeals": false }
+    },
+    "department-of-defence": {
+      "group": "A", "graiRank": 30, "graiScore": 0.580,
+      "dimensions": { "efficiency": 0.332, "feedback": 0.013, "domain": 0.136, "orgCommitment": 0.098 },
+      "raw": { "broughtForward": 284, "receipts": 2186, "resolvedWithinTimeline": 2091, "resolvedWithAtrWithinTimeline": 1379, "appealsBroughtForward": 0, "appealsReceipts": 0, "appealsResolved30d": 0, "corruptionBF": 6, "corruptionReceipts": 22, "corruptionResolved": 25, "avgResolutionDays": 4, "grosMapped": 801, "grosPendingOver100Beyond21d": 0, "activeGros": 786, "resolvedAfterDedup": 2175, "feedbackResolved": 22, "feedbackTotal": 254, "urgentBF": 5, "urgentReceipts": 32, "urgentResolved": 32, "othersCategory": 50 },
+      "indicators": { "atrWithin21dPct": 55.83, "appealsRedressed30dPct": null, "corruptionRedressalPct": 89.29, "avgDisposalDays": 4, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 0.00, "feedbackResolvedPct": 8.66, "urgentResolutionPct": 86.49, "othersCategoryPct": 2.29, "grievancesPerGro": 2.73, "activeGrosPct": 98.13 },
+      "scores": { "atrWithin21d": 0.56, "appealsRedressed30d": null, "corruptionRedressal": 0.89, "avgDisposalTime": 0.81, "groPendencyOver100": 1.000, "appealsFiled": null, "feedbackResolved": 0.09, "urgentResolution": 0.86, "categorisationAdequacy": 0.98, "grievancesPerGroNorm": 0.99, "activeGros": 0.98 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": true }
+    },
+    "department-of-social-justice-and-empowerment": {
+      "group": "A", "graiRank": 13, "graiScore": 0.646,
+      "dimensions": { "efficiency": 0.272, "feedback": 0.166, "domain": 0.129, "orgCommitment": 0.079 },
+      "raw": { "broughtForward": 406, "receipts": 1711, "resolvedWithinTimeline": 1424, "resolvedWithAtrWithinTimeline": 703, "appealsBroughtForward": 102, "appealsReceipts": 72, "appealsResolved30d": 113, "corruptionBF": 0, "corruptionReceipts": 1, "corruptionResolved": 1, "avgResolutionDays": 9, "grosMapped": 79, "grosPendingOver100Beyond21d": 0, "activeGros": 60, "resolvedAfterDedup": 1592, "feedbackResolved": 16, "feedbackTotal": 104, "urgentBF": 11, "urgentReceipts": 28, "urgentResolved": 30, "othersCategory": 1 },
+      "indicators": { "atrWithin21dPct": 33.21, "appealsRedressed30dPct": 64.94, "corruptionRedressalPct": 100.00, "avgDisposalDays": 9, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 4.52, "feedbackResolvedPct": 15.38, "urgentResolutionPct": 76.92, "othersCategoryPct": 0.06, "grievancesPerGro": 21.66, "activeGrosPct": 75.95 },
+      "scores": { "atrWithin21d": 0.33, "appealsRedressed30d": 0.65, "corruptionRedressal": 1.00, "avgDisposalTime": 0.57, "groPendencyOver100": 1.000, "appealsFiled": 0.95, "feedbackResolved": 0.15, "urgentResolution": 0.77, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.86, "activeGros": 0.76 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "staff-selection-commission": {
+      "group": "A", "graiRank": 42, "graiScore": 0.466,
+      "dimensions": { "efficiency": 0.112, "feedback": 0.167, "domain": 0.114, "orgCommitment": 0.073 },
+      "raw": { "broughtForward": 772, "receipts": 1236, "resolvedWithinTimeline": 294, "resolvedWithAtrWithinTimeline": 283, "appealsBroughtForward": 73, "appealsReceipts": 56, "appealsResolved30d": 35, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 22, "grosMapped": 27, "grosPendingOver100Beyond21d": 1, "activeGros": 20, "resolvedAfterDedup": 759, "feedbackResolved": 16, "feedbackTotal": 86, "urgentBF": 2, "urgentReceipts": 7, "urgentResolved": 6, "othersCategory": 124 },
+      "indicators": { "atrWithin21dPct": 14.09, "appealsRedressed30dPct": 27.13, "corruptionRedressalPct": 0.00, "avgDisposalDays": 22, "groPendencyOver100Pct": 3.70, "appealsFiledPct": 7.38, "feedbackResolvedPct": 18.60, "urgentResolutionPct": 66.67, "othersCategoryPct": 10.03, "grievancesPerGro": 45.78, "activeGrosPct": 74.07 },
+      "scores": { "atrWithin21d": 0.14, "appealsRedressed30d": 0.27, "corruptionRedressal": 0.00, "avgDisposalTime": null, "groPendencyOver100": 0.963, "appealsFiled": 0.93, "feedbackResolved": 0.19, "urgentResolution": 0.67, "categorisationAdequacy": 0.90, "grievancesPerGroNorm": 0.70, "activeGros": 0.74 },
+      "notes": { "avgTimeOver21Days": true, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-culture": {
+      "group": "B", "graiRank": 7, "graiScore": 0.697,
+      "dimensions": { "efficiency": 0.336, "feedback": 0.144, "domain": 0.150, "orgCommitment": 0.068 },
+      "raw": { "broughtForward": 153, "receipts": 388, "resolvedWithinTimeline": 387, "resolvedWithAtrWithinTimeline": 343, "appealsBroughtForward": 25, "appealsReceipts": 60, "appealsResolved30d": 64, "corruptionBF": 0, "corruptionReceipts": 3, "corruptionResolved": 3, "avgResolutionDays": 11, "grosMapped": 176, "grosPendingOver100Beyond21d": 0, "activeGros": 97, "resolvedAfterDedup": 444, "feedbackResolved": 7, "feedbackTotal": 75, "urgentBF": 1, "urgentReceipts": 7, "urgentResolved": 8, "othersCategory": 3 },
+      "indicators": { "atrWithin21dPct": 63.40, "appealsRedressed30dPct": 75.29, "corruptionRedressalPct": 100.00, "avgDisposalDays": 11, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 13.51, "feedbackResolvedPct": 9.33, "urgentResolutionPct": 100.00, "othersCategoryPct": 0.77, "grievancesPerGro": 2.20, "activeGrosPct": 55.11 },
+      "scores": { "atrWithin21d": 0.63, "appealsRedressed30d": 0.75, "corruptionRedressal": 1.00, "avgDisposalTime": 0.48, "groPendencyOver100": 1.000, "appealsFiled": 0.86, "feedbackResolved": 0.09, "urgentResolution": 1.00, "categorisationAdequacy": 0.99, "grievancesPerGroNorm": 0.99, "activeGros": 0.55 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-earth-sciences": {
+      "group": "B", "graiRank": 25, "graiScore": 0.595,
+      "dimensions": { "efficiency": 0.272, "feedback": 0.133, "domain": 0.148, "orgCommitment": 0.042 },
+      "raw": { "broughtForward": 19, "receipts": 36, "resolvedWithinTimeline": 29, "resolvedWithAtrWithinTimeline": 22, "appealsBroughtForward": 0, "appealsReceipts": 5, "appealsResolved30d": 4, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 20, "grosMapped": 29, "grosPendingOver100Beyond21d": 0, "activeGros": 5, "resolvedAfterDedup": 43, "feedbackResolved": 0, "feedbackTotal": 6, "urgentBF": 0, "urgentReceipts": 0, "urgentResolved": 0, "othersCategory": 1 },
+      "indicators": { "atrWithin21dPct": 40.00, "appealsRedressed30dPct": 80.00, "corruptionRedressalPct": 100.00, "avgDisposalDays": 20, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 11.63, "feedbackResolvedPct": 0.00, "urgentResolutionPct": 100.00, "othersCategoryPct": 2.78, "grievancesPerGro": 1.24, "activeGrosPct": 17.24 },
+      "scores": { "atrWithin21d": 0.40, "appealsRedressed30d": 0.80, "corruptionRedressal": 1.00, "avgDisposalTime": 0.05, "groPendencyOver100": 1.000, "appealsFiled": 0.88, "feedbackResolved": 0.00, "urgentResolution": 1.00, "categorisationAdequacy": 0.97, "grievancesPerGroNorm": 0.99, "activeGros": 0.17 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-home-affairs": {
+      "group": "A", "graiRank": 12, "graiScore": 0.650,
+      "dimensions": { "efficiency": 0.308, "feedback": 0.151, "domain": 0.132, "orgCommitment": 0.060 },
+      "raw": { "broughtForward": 1231, "receipts": 8650, "resolvedWithinTimeline": 7551, "resolvedWithAtrWithinTimeline": 4300, "appealsBroughtForward": 1690, "appealsReceipts": 684, "appealsResolved30d": 1862, "corruptionBF": 0, "corruptionReceipts": 4, "corruptionResolved": 4, "avgResolutionDays": 6, "grosMapped": 1043, "grosPendingOver100Beyond21d": 0, "activeGros": 466, "resolvedAfterDedup": 7787, "feedbackResolved": 88, "feedbackTotal": 960, "urgentBF": 44, "urgentReceipts": 418, "urgentResolved": 375, "othersCategory": 199 },
+      "indicators": { "atrWithin21dPct": 43.52, "appealsRedressed30dPct": 78.43, "corruptionRedressalPct": 100.00, "avgDisposalDays": 6, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 8.78, "feedbackResolvedPct": 9.17, "urgentResolutionPct": 81.17, "othersCategoryPct": 2.30, "grievancesPerGro": 8.29, "activeGrosPct": 44.68 },
+      "scores": { "atrWithin21d": 0.44, "appealsRedressed30d": 0.78, "corruptionRedressal": 1.00, "avgDisposalTime": 0.71, "groPendencyOver100": 1.000, "appealsFiled": 0.91, "feedbackResolved": 0.09, "urgentResolution": 0.81, "categorisationAdequacy": 0.98, "grievancesPerGroNorm": 0.95, "activeGros": 0.45 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-mines": {
+      "group": "B", "graiRank": 33, "graiScore": 0.546,
+      "dimensions": { "efficiency": 0.222, "feedback": 0.140, "domain": 0.113, "orgCommitment": 0.072 },
+      "raw": { "broughtForward": 72, "receipts": 179, "resolvedWithinTimeline": 160, "resolvedWithAtrWithinTimeline": 58, "appealsBroughtForward": 12, "appealsReceipts": 12, "appealsResolved30d": 10, "corruptionBF": 7, "corruptionReceipts": 33, "corruptionResolved": 33, "avgResolutionDays": 10, "grosMapped": 46, "grosPendingOver100Beyond21d": 0, "activeGros": 28, "resolvedAfterDedup": 177, "feedbackResolved": 0, "feedbackTotal": 16, "urgentBF": 4, "urgentReceipts": 8, "urgentResolved": 7, "othersCategory": 0 },
+      "indicators": { "atrWithin21dPct": 23.11, "appealsRedressed30dPct": 41.67, "corruptionRedressalPct": 82.50, "avgDisposalDays": 10, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 6.78, "feedbackResolvedPct": 0.00, "urgentResolutionPct": 58.33, "othersCategoryPct": 0.00, "grievancesPerGro": 3.89, "activeGrosPct": 60.87 },
+      "scores": { "atrWithin21d": 0.23, "appealsRedressed30d": 0.42, "corruptionRedressal": 0.83, "avgDisposalTime": 0.52, "groPendencyOver100": 1.000, "appealsFiled": 0.93, "feedbackResolved": 0.00, "urgentResolution": 0.58, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.98, "activeGros": 0.61 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-minority-affairs": {
+      "group": "B", "graiRank": 27, "graiScore": 0.585,
+      "dimensions": { "efficiency": 0.193, "feedback": 0.154, "domain": 0.150, "orgCommitment": 0.088 },
+      "raw": { "broughtForward": 130, "receipts": 197, "resolvedWithinTimeline": 178, "resolvedWithAtrWithinTimeline": 158, "appealsBroughtForward": 56, "appealsReceipts": 40, "appealsResolved30d": 27, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 17, "grosMapped": 31, "grosPendingOver100Beyond21d": 0, "activeGros": 26, "resolvedAfterDedup": 266, "feedbackResolved": 10, "feedbackTotal": 56, "urgentBF": 1, "urgentReceipts": 4, "urgentResolved": 5, "othersCategory": 0 },
+      "indicators": { "atrWithin21dPct": 48.32, "appealsRedressed30dPct": 28.12, "corruptionRedressalPct": 0.00, "avgDisposalDays": 17, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 15.04, "feedbackResolvedPct": 17.86, "urgentResolutionPct": 100.00, "othersCategoryPct": 0.00, "grievancesPerGro": 6.35, "activeGrosPct": 83.87 },
+      "scores": { "atrWithin21d": 0.48, "appealsRedressed30d": 0.28, "corruptionRedressal": 0.00, "avgDisposalTime": 0.19, "groPendencyOver100": 1.000, "appealsFiled": 0.85, "feedbackResolved": 0.18, "urgentResolution": 1.00, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.96, "activeGros": 0.84 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-new-and-renewable-energy": {
+      "group": "B", "graiRank": 14, "graiScore": 0.643,
+      "dimensions": { "efficiency": 0.245, "feedback": 0.151, "domain": 0.150, "orgCommitment": 0.097 },
+      "raw": { "broughtForward": 105, "receipts": 377, "resolvedWithinTimeline": 283, "resolvedWithAtrWithinTimeline": 163, "appealsBroughtForward": 33, "appealsReceipts": 40, "appealsResolved30d": 22, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 11, "grosMapped": 45, "grosPendingOver100Beyond21d": 0, "activeGros": 44, "resolvedAfterDedup": 324, "feedbackResolved": 6, "feedbackTotal": 47, "urgentBF": 0, "urgentReceipts": 0, "urgentResolved": 0, "othersCategory": 0 },
+      "indicators": { "atrWithin21dPct": 33.82, "appealsRedressed30dPct": 30.14, "corruptionRedressalPct": 100.00, "avgDisposalDays": 11, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 12.35, "feedbackResolvedPct": 12.77, "urgentResolutionPct": 100.00, "othersCategoryPct": 0.00, "grievancesPerGro": 8.38, "activeGrosPct": 97.78 },
+      "scores": { "atrWithin21d": 0.34, "appealsRedressed30d": 0.30, "corruptionRedressal": 1.00, "avgDisposalTime": 0.48, "groPendencyOver100": 1.000, "appealsFiled": 0.88, "feedbackResolved": 0.13, "urgentResolution": 1.00, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.95, "activeGros": 0.98 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-railways": {
+      "group": "A", "graiRank": 36, "graiScore": 0.534,
+      "dimensions": { "efficiency": 0.231, "feedback": 0.145, "domain": 0.092, "orgCommitment": 0.066 },
+      "raw": { "broughtForward": 4296, "receipts": 7491, "resolvedWithinTimeline": 5110, "resolvedWithAtrWithinTimeline": 4848, "appealsBroughtForward": 1134, "appealsReceipts": 1199, "appealsResolved30d": 1058, "corruptionBF": 48, "corruptionReceipts": 77, "corruptionResolved": 77, "avgResolutionDays": 17, "grosMapped": 2360, "grosPendingOver100Beyond21d": 3, "activeGros": 1224, "resolvedAfterDedup": 6438, "feedbackResolved": 270, "feedbackTotal": 1768, "urgentBF": 43, "urgentReceipts": 76, "urgentResolved": 62, "othersCategory": 1853 },
+      "indicators": { "atrWithin21dPct": 41.13, "appealsRedressed30dPct": 45.35, "corruptionRedressalPct": 61.60, "avgDisposalDays": 17, "groPendencyOver100Pct": 0.13, "appealsFiledPct": 18.62, "feedbackResolvedPct": 15.27, "urgentResolutionPct": 52.10, "othersCategoryPct": 24.74, "grievancesPerGro": 3.17, "activeGrosPct": 51.86 },
+      "scores": { "atrWithin21d": 0.41, "appealsRedressed30d": 0.45, "corruptionRedressal": 0.62, "avgDisposalTime": 0.19, "groPendencyOver100": 0.999, "appealsFiled": 0.81, "feedbackResolved": 0.15, "urgentResolution": 0.52, "categorisationAdequacy": 0.75, "grievancesPerGroNorm": 0.98, "activeGros": 0.52 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-steel": {
+      "group": "B", "graiRank": 4, "graiScore": 0.728,
+      "dimensions": { "efficiency": 0.395, "feedback": 0.108, "domain": 0.150, "orgCommitment": 0.075 },
+      "raw": { "broughtForward": 8, "receipts": 111, "resolvedWithinTimeline": 103, "resolvedWithAtrWithinTimeline": 99, "appealsBroughtForward": 1, "appealsReceipts": 31, "appealsResolved30d": 26, "corruptionBF": 1, "corruptionReceipts": 1, "corruptionResolved": 2, "avgResolutionDays": 4, "grosMapped": 57, "grosPendingOver100Beyond21d": 0, "activeGros": 37, "resolvedAfterDedup": 103, "feedbackResolved": 1, "feedbackTotal": 44, "urgentBF": 0, "urgentReceipts": 0, "urgentResolved": 0, "othersCategory": 0 },
+      "indicators": { "atrWithin21dPct": 83.19, "appealsRedressed30dPct": 81.25, "corruptionRedressalPct": 100.00, "avgDisposalDays": 4, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 30.10, "feedbackResolvedPct": 2.27, "urgentResolutionPct": 100.00, "othersCategoryPct": 0.00, "grievancesPerGro": 1.95, "activeGrosPct": 64.91 },
+      "scores": { "atrWithin21d": 0.83, "appealsRedressed30d": 0.81, "corruptionRedressal": 1.00, "avgDisposalTime": 0.81, "groPendencyOver100": 1.000, "appealsFiled": 0.70, "feedbackResolved": 0.02, "urgentResolution": 1.00, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.99, "activeGros": 0.65 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-petroleum-and-natural-gas": {
+      "group": "A", "graiRank": 43, "graiScore": 0.457,
+      "dimensions": { "efficiency": 0.128, "feedback": 0.184, "domain": 0.074, "orgCommitment": 0.071 },
+      "raw": { "broughtForward": 10324, "receipts": 6162, "resolvedWithinTimeline": 673, "resolvedWithAtrWithinTimeline": 644, "appealsBroughtForward": 4533, "appealsReceipts": 365, "appealsResolved30d": 99, "corruptionBF": 3772, "corruptionReceipts": 651, "corruptionResolved": 3340, "avgResolutionDays": 48, "grosMapped": 586, "grosPendingOver100Beyond21d": 2, "activeGros": 361, "resolvedAfterDedup": 5045, "feedbackResolved": 190, "feedbackTotal": 634, "urgentBF": 61, "urgentReceipts": 32, "urgentResolved": 18, "othersCategory": 371 },
+      "indicators": { "atrWithin21dPct": 3.91, "appealsRedressed30dPct": 2.02, "corruptionRedressalPct": 75.51, "avgDisposalDays": 48, "groPendencyOver100Pct": 0.34, "appealsFiledPct": 7.23, "feedbackResolvedPct": 29.97, "urgentResolutionPct": 19.35, "othersCategoryPct": 6.02, "grievancesPerGro": 10.52, "activeGrosPct": 61.60 },
+      "scores": { "atrWithin21d": 0.04, "appealsRedressed30d": 0.02, "corruptionRedressal": 0.76, "avgDisposalTime": null, "groPendencyOver100": 0.997, "appealsFiled": 0.93, "feedbackResolved": 0.30, "urgentResolution": 0.19, "categorisationAdequacy": 0.94, "grievancesPerGroNorm": 0.93, "activeGros": 0.62 },
+      "notes": { "avgTimeOver21Days": true, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-tribal-affairs": {
+      "group": "B", "graiRank": 19, "graiScore": 0.615,
+      "dimensions": { "efficiency": 0.244, "feedback": 0.138, "domain": 0.142, "orgCommitment": 0.091 },
+      "raw": { "broughtForward": 106, "receipts": 239, "resolvedWithinTimeline": 250, "resolvedWithAtrWithinTimeline": 174, "appealsBroughtForward": 21, "appealsReceipts": 39, "appealsResolved30d": 49, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 12, "grosMapped": 28, "grosPendingOver100Beyond21d": 0, "activeGros": 25, "resolvedAfterDedup": 279, "feedbackResolved": 3, "feedbackTotal": 49, "urgentBF": 5, "urgentReceipts": 6, "urgentResolved": 10, "othersCategory": 0 },
+      "indicators": { "atrWithin21dPct": 50.43, "appealsRedressed30dPct": 81.67, "corruptionRedressalPct": 0.00, "avgDisposalDays": 12, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 13.98, "feedbackResolvedPct": 6.12, "urgentResolutionPct": 90.91, "othersCategoryPct": 0.00, "grievancesPerGro": 8.54, "activeGrosPct": 89.29 },
+      "scores": { "atrWithin21d": 0.50, "appealsRedressed30d": 0.82, "corruptionRedressal": 0.00, "avgDisposalTime": 0.43, "groPendencyOver100": 1.000, "appealsFiled": 0.86, "feedbackResolved": 0.06, "urgentResolution": 0.91, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.95, "activeGros": 0.89 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    },
+    "ministry-of-textiles": {
+      "group": "B", "graiRank": 3, "graiScore": 0.744,
+      "dimensions": { "efficiency": 0.342, "feedback": 0.167, "domain": 0.150, "orgCommitment": 0.086 },
+      "raw": { "broughtForward": 12, "receipts": 72, "resolvedWithinTimeline": 62, "resolvedWithAtrWithinTimeline": 53, "appealsBroughtForward": 4, "appealsReceipts": 7, "appealsResolved30d": 8, "corruptionBF": 0, "corruptionReceipts": 0, "corruptionResolved": 0, "avgResolutionDays": 7, "grosMapped": 35, "grosPendingOver100Beyond21d": 0, "activeGros": 28, "resolvedAfterDedup": 63, "feedbackResolved": 2, "feedbackTotal": 9, "urgentBF": 0, "urgentReceipts": 1, "urgentResolved": 1, "othersCategory": 0 },
+      "indicators": { "atrWithin21dPct": 63.10, "appealsRedressed30dPct": 72.73, "corruptionRedressalPct": 100.00, "avgDisposalDays": 7, "groPendencyOver100Pct": 0.00, "appealsFiledPct": 11.11, "feedbackResolvedPct": 22.22, "urgentResolutionPct": 100.00, "othersCategoryPct": 0.00, "grievancesPerGro": 2.06, "activeGrosPct": 80.00 },
+      "scores": { "atrWithin21d": 0.63, "appealsRedressed30d": 0.73, "corruptionRedressal": 1.00, "avgDisposalTime": 0.67, "groPendencyOver100": 1.000, "appealsFiled": 0.89, "feedbackResolved": 0.22, "urgentResolution": 1.00, "categorisationAdequacy": 1.00, "grievancesPerGroNorm": 0.99, "activeGros": 0.80 },
+      "notes": { "avgTimeOver21Days": false, "noOnlineFeedback": false, "noAppeals": false }
+    }
+  }
+}

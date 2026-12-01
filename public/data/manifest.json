@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "2.1",
+  "site": "Public Accountability Hub",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "officialPortalUrl": "https://darpg.gov.in/",
+  "modules": {
+    "central": {
+      "id": "central",
+      "label": "Central Ministries",
+      "status": "live",
+      "latestPeriod": "2026-07",
+      "latestLabel": "July 2026",
+      "latestFile": "/data/central/2026-07.json",
+      "institutionsFile": "/data/institutions.json",
+      "seriesFile": "/data/series.json",
+      "categoriesFile": "/data/categories.json",
+      "recordCount": 90,
+      "years": {
+        "2026": [
+          {
+            "period": "2026-07",
+            "year": 2026,
+            "shortLabel": "Jul-26",
+            "label": "July 2026",
+            "reportNumber": 51,
+            "displayLabel": "July 2026 (Report No. 51)",
+            "source": "DARPG CPGRAMS Monthly Report – July 2026 (Report No. 51)",
+            "sourceUrl": "https://darpg.gov.in/",
+            "file": "/data/central/2026-07.json",
+            "recordCount": 90,
+            "lastUpdated": "2026-08-15T00:00:00Z",
+            "isLatest": true
+          }
+        ]
+      },
+      "periods": [
+        {
+          "period": "2026-07",
+          "year": 2026,
+          "shortLabel": "Jul-26",
+          "label": "July 2026",
+          "reportNumber": 51,
+          "displayLabel": "July 2026 (Report No. 51)",
+          "source": "DARPG CPGRAMS Monthly Report – July 2026 (Report No. 51)",
+          "sourceUrl": "https://darpg.gov.in/",
+          "file": "/data/central/2026-07.json",
+          "recordCount": 90,
+          "lastUpdated": "2026-08-15T00:00:00Z",
+          "isLatest": true
+        }
+      ],
+      "pendingArchivePeriods": [
+        { "period": "2026-08", "label": "August 2026", "status": "archive_sync_pending" },
+        { "period": "2026-06", "label": "June 2026 (Report No. 50)", "status": "archive_sync_pending" },
+        { "period": "2026-05", "label": "May 2026 (Report No. 49)", "status": "archive_sync_pending" },
+        { "period": "2025-12", "label": "December 2025", "status": "archive_sync_pending" }
+      ]
+    },
+    "states": {
+      "id": "states",
+      "label": "States & India Map",
+      "status": "partial_live",
+      "latestPeriod": "2026-07",
+      "latestLabel": "July 2026 — Verified State User Registrations Live (Grievance Split Sync Pending)",
+      "activeFile": "/data/states/placeholder.json",
+      "topoFile": "/data/maps/india-states.topo.json",
+      "sourceUrl": "https://darpg.gov.in/",
+      "recordCount": 36,
+      "years": {},
+      "periods": []
+    },
+    "rti": {
+      "id": "rti",
+      "label": "RTI Disclosures (CIC)",
+      "status": "awaiting_verified_dataset",
+      "latestPeriod": null,
+      "latestLabel": "Awaiting Verified Official Dataset",
+      "activeFile": "/data/rti/placeholder.json",
+      "sourceUrl": "https://cic.gov.in/",
+      "recordCount": 0,
+      "years": {},
+      "periods": []
+    },
+    "mplads": {
+      "id": "mplads",
+      "label": "MPLADS Public Funds (MoSPI)",
+      "status": "awaiting_verified_dataset",
+      "latestPeriod": null,
+      "latestLabel": "Awaiting Verified Official Dataset",
+      "activeFile": "/data/rti/placeholder.json",
+      "sourceUrl": "https://mplads.mospi.gov.in/",
+      "recordCount": 0,
+      "years": {},
+      "periods": []
+    }
+  }
+}

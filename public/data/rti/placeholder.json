@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "module": "rti",
+  "status": "awaiting_verified_dataset",
+  "statusLabel": "Auto-Sync Pipeline Ready — Awaiting Verified Dataset",
+  "reportPeriod": null,
+  "source": "Central Information Commission (CIC) Annual RTI Disclosures & Ministry of Statistics and Programme Implementation (MPLADS)",
+  "note": "No RTI or MPLADS figures are fabricated or estimated. Once verified official CIC RTI and MPLADS JSON releases are added to data/rti/ and indexed in data/manifest.json, this dashboard renders them automatically.",
+  "cicRti": {
+    "status": "awaiting_verified_dataset",
+    "period": null,
+    "summary": {
+      "requestsReceived": null,
+      "requestsDisposed": null,
+      "rejectionRatePct": null,
+      "firstAppealsFiled": null,
+      "secondAppealsPendingCic": null,
+      "penaltiesImposedInr": null
+    },
+    "publicAuthorities": []
+  },
+  "mplads": {
+    "status": "awaiting_verified_dataset",
+    "period": null,
+    "summary": {
+      "fundsAllocatedCrore": null,
+      "fundsReleasedCrore": null,
+      "expenditureCrore": null,
+      "utilizationPct": null,
+      "worksSanctioned": null,
+      "worksCompleted": null
+    },
+    "states": []
+  }
+}
